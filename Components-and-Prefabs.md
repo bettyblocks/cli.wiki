@@ -2,9 +2,11 @@ The Betty Blocks Component System consists of two main data structures: Prefabs 
 
 ## Prefabs
 
-A Prefab is something you can drag onto a Page inside the Page Builder. A Prefab is configured by a JavaScript object with predefined keys.
+A Prefab is something you can drag onto a Page inside the Page Builder. Prefabs appear in the sidebar of the Page Builder.
 
-This example configures a heading Prefab:
+![A category in the sidebar with several Prefabs.](https://github.com/bettyblocks/cli-wiki-images/raw/master/sidebar_category.png)
+
+A Prefab is configured by a JavaScript object with predefined keys. This example configures a heading Prefab, containing a single 'Heading' component:
 
 ```javascript
 (function Prefab() {
@@ -14,7 +16,7 @@ This example configures a heading Prefab:
     category: CONTENT,
     structure: [
       {
-        component: 'Heading',
+        name: 'Heading',
         options: [
           {
             label: 'Heading text',

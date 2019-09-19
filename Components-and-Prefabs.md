@@ -1,6 +1,6 @@
 The Betty Blocks Component System consists of two main data structures: Prefabs and Components.
 
-# Prefabs
+## Prefabs
 
 A Prefab is something you can drag onto a Page inside the Page Builder. A Prefab is configured by a JavaScript object with predefined keys.
 
@@ -36,13 +36,11 @@ These keys can be used to configure a Prefab:
 
 The name of the Prefab in the Page Builder sidebar.
 
-
-
 **`icon`**: `string`
 
 The icon in the Page Builder sidebar next to the Prefab name.
 
-## `category: string`
+**`category`**: `string`
 
 The category among which the Prefab will appear in the Page Builder sidebar.
 
@@ -56,47 +54,51 @@ The order of the first 6 categories cannot be changed. Custom categories are ord
 6. `FORM`
 7. Custom categories
 
-## `structure: object[]`
+**`structure`**: `object[]`
 
 An array of Component Configurations for the Components in the Prefab.
 
-# Component Configurations
+## Component Configurations
 
 Component Configurations appear in the `structure` of a Prefab, and recursively in the `descendants` of another Component Configuration.
 
-Each Configuration must contain the following keys:
+Each Component Configuration contains the following keys:
 
-## `name: string`
+**`name`**: `string`
 
 Name of the Component. Has to correspond to a name of a Component.
 
-## `options: object[]`
+**`options`**: `object[]`
 
-An array of Option objects. These represent the Options available within the Component.
+An array of Component Options. These represent the Options available within the Component.
 
-### `value: string`
+**`descendants`**: `object[]`
+
+An array of nested Component Configurations.
+
+## Component Options
+
+Each Component Option contains the following keys:
+
+**`value`**: `string`
 
 The default value of the Option.
 
-### `label: string`
+**`label`**: `string`
 
 The label shown in the Page Builder sidebar once the Component is selected.
 
-### `key: string`
+**`key`**: `string`
 
 The key referring to this Option inside a Component. For example, the value of the Option with key `titleText` will be available in a Betty Component as `options.titleText`.
 
-### `type: string`
+**`type`**: `string`
 
-The type of the [Option](#options). The type of the [Option](#options) will configure what data type the [Option](#options) will accept and return. Applications can show a different interface based on this type.
+The type of the Option. The type of the Option will configure what data type the Option will accept and return. Applications can show a different interface based on this type.
 
-## `descendants: object[]`
+## Component
 
-An array of nested [Component Configurations](#component-configuration).
-
-# Component
-
-A Component is essentially just a JavaScript object telling Betty Blocks how to render a part of your Page. A Component is always part of a [Prefab](#prefabs).
+A Component is essentially just a JavaScript object telling Betty Blocks how to render a part of your Page. A Component is always part of a Prefab.
 
 This example configures a heading Component:
 
@@ -121,26 +123,26 @@ This example configures a heading Component:
 })();
 ```
 
-## `name: string`
+**`name`**: `string`
 
-Name of the Component, used as a reference inside the structure of a [Prefab](#prefabs).
+Name of the Component, used as a reference inside the structure of a Prefab.
 
-## `type: string`
+**`type`**: `string`
 
 This sets the type of a Component. The type can be used in the `allowedTypes` of other Components to determine whether this type can be nested.
 
-## `allowedType: string[]`
+**`allowedType`**: `string[]`
 
 A list of types which the Component allows as children.
 
-## `orientation: 'HORIZONTAL' | 'VERTICAL'`
+**`orientation`**: `'HORIZONTAL' | 'VERTICAL'`
 
 States whether the drop indicator in the Page Builder will be shown vertically or horizontally when the Component is dragged or moved on the canvas.
 
-## `jsx: JSX`
+**`jsx`**: `JSX`
 
-The template of the Component. See [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html) and [JSX in depth](https://reactjs.org/docs/jsx-in-depth.html) to learn more about this templating language. Inside the JSX you can make use of [Component Helpers](#component-helpers).
+The template of the Component. See [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html) and [JSX in depth](https://reactjs.org/docs/jsx-in-depth.html) to learn more about this templating language. Inside the JSX you can make use of Component Helpers.
 
-## `styles: Function`
+**`styles`**: `Function`
 
-The styles scoped to the [Component](#components). See [CSS in JS](https://cssinjs.org/) to learn more about the framework.
+The styles scoped to the Component. See [CSS in JS](https://cssinjs.org/) to learn more about the framework.

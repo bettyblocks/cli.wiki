@@ -32,11 +32,13 @@ This example configures a heading Prefab:
 
 These keys can be used to configure a Prefab:
 
-## name: `string`
+**`name`**: `string`
 
 The name of the Prefab in the Page Builder sidebar.
 
-## `icon: string`
+
+
+**`icon`**: `string`
 
 The icon in the Page Builder sidebar next to the Prefab name.
 

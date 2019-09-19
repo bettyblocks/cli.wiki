@@ -78,7 +78,7 @@ An array of nested Component Configurations.
 
 ## Component Options
 
-Each Component Option contains the following keys:
+Component Options appear in the `options` of a Component Configuration. Each Component Option contains the following keys:
 
 **`value`**: `string`
 

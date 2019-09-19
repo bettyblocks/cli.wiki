@@ -12,8 +12,8 @@ A Prefab is configured by a JavaScript object with predefined keys. This example
 (function Prefab() {
   return {
     name: 'Hello World',
-    icon: HEADING_ICON,
-    category: CONTENT,
+    icon: 'HEADING_ICON',
+    category: 'CONTENT',
     structure: [
       {
         name: 'Heading',
@@ -122,7 +122,7 @@ This example configures a heading Component:
     name: 'Heading',
     type: 'HEADING',
     allowedTypes: [],
-    orientation: HORIZONTAL,
+    orientation: 'HORIZONTAL',
     jsx: (
       <div>
         <h1 className={classes.heading}>{options.text}</h1>

@@ -1,4 +1,4 @@
-# JSX
+## JSX
 
 Component markup is written in [JSX](https://facebook.github.io/jsx) syntax. This allows you combine HTML with JavaScript for interactivity.
 
@@ -20,7 +20,7 @@ We can add logic between brackets (`{}`) to conditionally render the title:
 
 For a more in-depth guide on how to use JSX, you can check out the [React documentation](https://reactjs.org/docs/introducing-jsx.html).
 
-# Styles
+## Styles
 
 Building Components without styling is boring; fortunately you can safely style your Components using the Component styles. If you're familiar with [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) you've probably encountered issues with scoping. To make sure styles don't interfere with each other, they are scoped to a Component. The following example will spice up the heading with some color:
 
@@ -42,7 +42,7 @@ The keys we define in our styles object will be translated to classes. These cla
 
 If you want to read more on how to use styles, see [the JSS documentation](https://cssinjs.org/jss-syntax).
 
-# Theme
+## Theme
 
 Adding theme support to your Components is a good practice. By doing this you allow the user to change the appearance of all Components used in the application at once. Themes are a safe and predictable way to apply global styling to your application. A theme variable can be applied by using the theme object inside of the styles:
 
@@ -56,7 +56,7 @@ Adding theme support to your Components is a good practice. By doing this you al
 
 See the [default theme](#default-theme) to see the keys you can use.
 
-# Options
+## Options
 
 Sometimes you want parts of your Components to be configurable by the no-code developer. You can leverage the Betty Blocks platform by using Options. Options will be visible in the Page Builder sidebar on Component selection, and can be used to configure all sorts of things. When building a heading Component, it makes sense to make the text configurable:
 

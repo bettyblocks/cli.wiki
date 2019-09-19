@@ -2,7 +2,7 @@ The Betty Blocks Component System consists of two main data structures: Prefabs 
 
 ## Prefabs
 
-A Prefab is something you can drag onto a Page inside the Page Builder. Prefabs appear in the sidebar of the Page Builder. The following screenshot shows four Prefabs in the category `NAVIGATION` in the sidebar of the Page Builder.
+A Prefab is something you can drag onto the canvas inside the Page Builder. Prefabs appear in the sidebar of the Page Builder. The following screenshot shows four Prefabs in the category `NAVIGATION` in the sidebar of the Page Builder.
 
 ![A category in the sidebar with several Prefabs.](https://github.com/bettyblocks/cli-wiki-images/raw/master/sidebar_category.png)
 
@@ -74,9 +74,9 @@ An array of Component Configurations for the Components in the Prefab.
 
 ## Component Configurations
 
-Component Configurations appear in the `structure` of a Prefab, and recursively in the `descendants` of another Component Configuration.
+Component Configurations are defined in the `structure` of a Prefab, and recursively in the `descendants` of another Component Configuration.
 
-Each Component Configuration contains the following keys:
+Each Component Configuration must contain the following keys:
 
 **`name`**: `string`
 
@@ -92,7 +92,11 @@ An array of nested Component Configurations.
 
 ## Component Options
 
-Component Options appear in the `options` of a Component Configuration. Each Component Option contains the following keys:
+Component Options appear in the Page Builder sidebar when a Component has been selected on the canvas. Component Options are defined in the `options` of a Component Configuration. The following screenshot shows four Prefabs in the category `NAVIGATION` in the sidebar of the Page Builder.
+
+![The options of the default data table.](https://github.com/bettyblocks/cli-wiki-images/raw/master/datatable_options.png)
+
+Each Component Option must contain the following keys:
 
 **`value`**: `string`
 

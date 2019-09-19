@@ -106,6 +106,10 @@ The default value of the Option.
 
 The label shown in the Page Builder sidebar once the Component is selected.
 
+In the following screenshot option labels have been marked Betty red.
+
+![Option labels as they appear in the Page Builder sidebar, marked Betty red.](https://github.com/bettyblocks/cli-wiki-images/raw/master/option_name_highlighted.png)
+
 **`key`**: `string`
 
 The key referring to this Option inside a Component. For example, the value of the Option with key `titleText` will be available in a Betty Component as `options.titleText`.

@@ -1,0 +1,144 @@
+The Betty Blocks Component System consists of two main data structures: Prefabs and Components.
+
+# Prefabs
+
+A Prefab is something you can drag onto a Page inside the Page Builder. A Prefab is configured by a JavaScript object with predefined keys.
+
+This example configures a heading Prefab:
+
+```javascript
+(function Prefab() {
+  return {
+    name: 'Hello World',
+    icon: HEADING_ICON,
+    category: CONTENT,
+    structure: [
+      {
+        component: 'Heading',
+        options: [
+          {
+            label: 'Heading text',
+            key: 'text',
+            value: 'Hello World',
+            type: 'TEXT',
+          },
+        ],
+        descendants: [],
+      },
+    ],
+  };
+})();
+```
+
+These keys can be used to configure a Prefab:
+
+## `name: string`
+
+The name of the Prefab in the Page Builder sidebar.
+
+## `icon: string`
+
+The icon in the Page Builder sidebar next to the Prefab name.
+
+## `category: string`
+
+The category among which the Prefab will appear in the Page Builder sidebar.
+
+The order of the first 6 categories cannot be changed. Custom categories are ordered alphabetically:
+
+1. `LAYOUT`
+2. `CONTENT`
+3. `DATA`
+4. `TABLE`
+5. `NAVIGATION`
+6. `FORM`
+7. Custom categories
+
+## `structure: object[]`
+
+An array of Component Configurations for the Components in the Prefab.
+
+# Component Configurations
+
+Component Configurations appear in the `structure` of a Prefab, and recursively in the `descendants` of another Component Configuration.
+
+Each Configuration must contain the following keys:
+
+## `name: string`
+
+Name of the Component. Has to correspond to a name of a Component.
+
+## `options: object[]`
+
+An array of Option objects. These represent the Options available within the Component.
+
+### `value: string`
+
+The default value of the Option.
+
+### `label: string`
+
+The label shown in the Page Builder sidebar once the Component is selected.
+
+### `key: string`
+
+The key referring to this Option inside a Component. For example, the value of the Option with key `titleText` will be available in a Betty Component as `options.titleText`.
+
+### `type: string`
+
+The type of the [Option](#options). The type of the [Option](#options) will configure what data type the [Option](#options) will accept and return. Applications can show a different interface based on this type.
+
+## `descendants: object[]`
+
+An array of nested [Component Configurations](#component-configuration).
+
+# Component
+
+A Component is essentially just a JavaScript object telling Betty Blocks how to render a part of your Page. A Component is always part of a [Prefab](#prefabs).
+
+This example configures a heading Component:
+
+```jsx
+(function Component() {
+  return {
+    name: 'Heading',
+    type: 'HEADING',
+    allowedTypes: [],
+    orientation: HORIZONTAL,
+    jsx: (
+      <div>
+        <h1 className={classes.heading}>{options.text}</h1>
+      </div>
+    ),
+    styles: B => theme => ({
+      heading: {
+        color: '#E9004C',
+      },
+    }),
+  };
+})();
+```
+
+## `name: string`
+
+Name of the Component, used as a reference inside the structure of a [Prefab](#prefabs).
+
+## `type: string`
+
+This sets the type of a Component. The type can be used in the `allowedTypes` of other Components to determine whether this type can be nested.
+
+## `allowedType: string[]`
+
+A list of types which the Component allows as children.
+
+## `orientation: 'HORIZONTAL' | 'VERTICAL'`
+
+States whether the drop indicator in the Page Builder will be shown vertically or horizontally when the Component is dragged or moved on the canvas.
+
+## `jsx: JSX`
+
+The template of the Component. See [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html) and [JSX in depth](https://reactjs.org/docs/jsx-in-depth.html) to learn more about this templating language. Inside the JSX you can make use of [Component Helpers](#component-helpers).
+
+## `styles: Function`
+
+The styles scoped to the [Component](#components). See [CSS in JS](https://cssinjs.org/) to learn more about the framework.

@@ -38,7 +38,7 @@ These keys can be used to configure a Prefab:
 
 The name of the Prefab in the Page Builder sidebar.
 
-In the following screenshot the Prefab names have been marked red.
+In the following screenshot the Prefab names have been marked Betty red.
 
 ![Prefab names as they appear in the Page Builder sidebar.](https://github.com/bettyblocks/cli-wiki-images/blob/master/name_highlighted.png)
 

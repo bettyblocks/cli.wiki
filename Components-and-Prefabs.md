@@ -64,7 +64,7 @@ The order of the first 6 categories cannot be changed. Custom categories are ord
 6. `FORM`
 ... Custom categories
 
-In the following screenshot the category has been marked red.
+In the following screenshot the category has been marked Betty red.
 
 ![A category name as it appears in the Page Builder sidebar.](https://github.com/bettyblocks/cli-wiki-images/raw/master/category_highlighted.png)
 

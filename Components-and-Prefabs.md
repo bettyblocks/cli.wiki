@@ -38,9 +38,17 @@ These keys can be used to configure a Prefab:
 
 The name of the Prefab in the Page Builder sidebar.
 
+In the following screenshot the Prefab names have been marked red.
+
+![Prefab names as they appear in the Page Builder sidebar.](https://github.com/bettyblocks/cli-wiki-images/blob/master/name_highlighted.png)
+
 **`icon`**: `string`
 
 The icon in the Page Builder sidebar next to the Prefab name.
+
+In the following screenshot the Prefab icons have been marked Betty red.
+
+![Icons as they appear in the Page Builder sidebar, marked red.](https://github.com/bettyblocks/cli-wiki-images/raw/master/icon_highlighted.png)
 
 **`category`**: `string`
 
@@ -54,11 +62,11 @@ The order of the first 6 categories cannot be changed. Custom categories are ord
 4. `TABLE`
 5. `NAVIGATION`
 6. `FORM`
-7. Custom categories
+... Custom categories
 
 In the following screenshot the category has been marked red.
 
-![](https://github.com/bettyblocks/cli-wiki-images/raw/master/category_highlighted.png)
+![A category name as it appears in the Page Builder sidebar.](https://github.com/bettyblocks/cli-wiki-images/raw/master/category_highlighted.png)
 
 **`structure`**: `object[]`
 

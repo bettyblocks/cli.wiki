@@ -32,7 +32,7 @@ This example configures a heading Prefab:
 
 These keys can be used to configure a Prefab:
 
-## `name: string`
+## name: `string`
 
 The name of the Prefab in the Page Builder sidebar.
 

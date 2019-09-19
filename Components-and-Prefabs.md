@@ -46,7 +46,7 @@ In the following screenshot the Prefab names have been marked Betty red.
 
 The icon in the Page Builder sidebar next to the Prefab name.
 
-In the following screenshot the Prefab icons have been marked Betty red.
+In the following screenshot the Prefab icons have been given a Betty red background.
 
 ![Icons as they appear in the Page Builder sidebar, marked red.](https://github.com/bettyblocks/cli-wiki-images/raw/master/icon_highlighted.png)
 

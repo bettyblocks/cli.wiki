@@ -62,7 +62,7 @@ The order of the first 6 categories cannot be changed. Custom categories are ord
 4. `TABLE`
 5. `NAVIGATION`
 6. `FORM`
-... Custom categories
+7. ... Custom categories
 
 In the following screenshot the category has been marked Betty red.
 

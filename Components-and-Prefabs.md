@@ -1,5 +1,7 @@
 The Betty Blocks Component System consists of two main data structures: Prefabs and Components.
 
+![The main component system concepts: components, cnofigurations, options and prefabs.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/concepts.png)
+
 ## Prefabs
 
 A Prefab is something you can drag onto the canvas inside the Page Builder. Prefabs appear in the sidebar of the Page Builder. The following screenshot shows four Prefabs in the category `NAVIGATION` in the sidebar of the Page Builder.

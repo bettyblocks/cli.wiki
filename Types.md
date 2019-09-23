@@ -1,6 +1,5 @@
-For those familiar with [TypeScript](https://www.typescriptlang.org/), these are the types of the Component System:
+// Prefab
 
-```typescript
 type Prefab = () => PrefabStructure;
 
 interface PrefabStructure {
@@ -10,18 +9,88 @@ interface PrefabStructure {
   structure: ComponentConfiguration[];
 }
 
+// Prefab: Component Configuration
+
 interface ComponentConfiguration {
   descendants: ComponentConfiguration[];
   name: string;
-  options: ComponentOption[];
+  options: Option[];
 }
 
-interface ComponentOption {
+// Prefab: Component Configuration: Component Option
+
+type Option = CustomOption | GenericOption | TextOption;
+
+// Prefab: Component Configuration: Component Option: Custom Option
+
+interface CustomOption {
+  configuration?: CustomOptionConfiguration;
   key: string;
   label: string;
-  type: string;
+  type: "CUSTOM";
   value: any;
 }
+
+interface CustomOptionConfiguration {
+  as: CustomOptionAs;
+  dataType: DataType;
+  allowedInput: AllowedInput;
+}
+
+interface AllowedInput {
+  name: string;
+  value: any;
+}
+
+type DataType =
+  | "boolean"
+  | "number"
+  | "string"
+  | "uuid"
+  | "boolean_list"
+  | "number_list"
+  | "string_list"
+  | "uuid_list";
+
+type CustomOptionAs = "BUTTONGROUP" | "DROPDOWN";
+
+// Prefab: Component Configuration: Component Option: Text Option
+
+interface TextOption {
+  configuration?: TextOptionConfiguration;
+  key: string;
+  label: string;
+  type: "TEXT";
+  value: any;
+}
+
+interface TextOptionConfiguration {
+  as: "MULTILINE";
+  dataType: "string";
+}
+
+// Prefab: Component Configuration: Component Option: Generic Option
+
+interface GenericOption {
+  key: string;
+  label: string;
+  type: GenericOptionType;
+  value: any;
+}
+
+type GenericOptionType =
+  | "COLOR"
+  | "ENDPOINT"
+  | "FILTER"
+  | "FONT"
+  | "MODEL"
+  | "NUMBER"
+  | "SIZE"
+  | "SIZES"
+  | "TEXT"
+  | "TOGGLE";
+
+// Component
 
 type Component = () => ComponentStructure;
 
@@ -30,18 +99,16 @@ interface ComponentStructure {
   jsx: JSX.Element;
   name: string;
   orientation: Orientation;
-  styles: B => Theme => Styles;
+  styles: (B: object) => (Theme: object) => object;
   type: string;
 }
 
-type Category =
-  CustomCategory
-  | DefaultCategory
+type Category = CustomCategory | DefaultCategory;
 
 type CustomCategory = string;
 
 type DefaultCategory =
-  "LAYOUT"
+  | "LAYOUT"
   | "CONTENT"
   | "DATA"
   | "TABLE"
@@ -124,4 +191,3 @@ type Icon =
   | "TitleIcon"
   | "UnorderedListIcon"
   | "UrlInputIcon";
-```

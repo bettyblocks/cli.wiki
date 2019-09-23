@@ -155,7 +155,7 @@ type Icon =
   | "UrlInputIcon";
 ```
 
-**`category`**: `string`
+**`category`**: `Category`
 
 The category among which the Prefab will appear in the Page Builder sidebar.
 
@@ -191,13 +191,25 @@ type DefaultCategory =
   | "FORM";
 ```
 
-**`structure`**: `object[]`
+**`structure`**: `ComponentConfiguration[]`
 
-An array of Component Configurations for the Components in the Prefab.
+An array of Component Configurations for the Components in the Prefab. Read more about Component Configurations in the next section.
 
 ## Component Configurations
 
 Component Configurations are defined in the `structure` of a Prefab, and recursively in the `descendants` of another Component Configuration.
+
+### Type
+
+```typescript
+interface ComponentConfiguration {
+  descendants: ComponentConfiguration[];
+  name: string;
+  options: ComponentOption[];
+}
+```
+
+### Keys
 
 Each Component Configuration must contain the following keys:
 
@@ -205,13 +217,13 @@ Each Component Configuration must contain the following keys:
 
 Name of the Component. Has to correspond to a name of a Component.
 
-**`options`**: `object[]`
-
-An array of Component Options. These represent the Options available within the Component.
-
 **`descendants`**: `object[]`
 
 An array of nested Component Configurations.
+
+**`options`**: `ComponentOption[]`
+
+An array of Component Options. These represent the Options available within the Component. Read more about Component Options in the next section.
 
 ## Component Options
 
@@ -219,9 +231,22 @@ Component Options appear in the Page Builder sidebar when a Component has been s
 
 ![The options of the default data table.](https://github.com/bettyblocks/cli-wiki-images/raw/master/datatable_options.png)
 
+### Type
+
+```typescript
+interface ComponentOption {
+  key: string;
+  label: string;
+  type: string;
+  value: any;
+}
+```
+
+### Keys
+
 Each Component Option must contain the following keys:
 
-**`value`**: `string`
+**`value`**: `any`
 
 The default value of the Option.
 
@@ -244,6 +269,25 @@ The type of the Option. The type of the Option will configure what data type the
 ## Component
 
 A Component is a function returning a JavaScript object telling Betty Blocks how to render a part of your Page. A Component is always part of a Prefab.
+
+### Type
+
+```typescript
+type Component = () => ComponentStructure;
+
+interface ComponentStructure {
+  allowedTypes: string[];
+  category: Category;
+  icon: Icon;
+  jsx: JSX.Element;
+  name: string;
+  orientation: Orientation;
+  styles: B => Theme => Styles;
+  type: string;
+}
+```
+
+### Example
 
 This example configures a heading Component:
 
@@ -268,6 +312,10 @@ This example configures a heading Component:
 })();
 ```
 
+### Keys
+
+The following keys are required:
+
 **`name`**: `string`
 
 Name of the Component, used as a reference inside the structure of a Prefab.
@@ -280,11 +328,17 @@ This sets the type of a Component. The type can be used in the `allowedTypes` of
 
 A list of types which the Component allows as children.
 
-**`orientation`**: `'HORIZONTAL' | 'VERTICAL'`
+**`orientation`**: `Orientation`
 
 States whether the drop indicator in the Page Builder will be shown vertically or horizontally when the Component is dragged or moved on the canvas.
 
-**`jsx`**: `JSX`
+Orientation is of the following type:
+
+```typescript
+type Orientation = "HORIZONTAL" | "VERTICAL";
+```
+
+**`jsx`**: `JSX.Element`
 
 The template of the Component. See [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html) and [JSX in depth](https://reactjs.org/docs/jsx-in-depth.html) to learn more about this templating language. Inside the JSX you can make use of Component Helpers.
 

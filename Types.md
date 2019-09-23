@@ -35,7 +35,7 @@ interface ComponentStructure {
 }
 
 type Category =
-  | CustomCategory
+  CustomCategory
   | DefaultCategory
 
 type CustomCategory = string;

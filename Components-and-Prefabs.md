@@ -350,6 +350,32 @@ The type is one of `"COLOR"`, `"CUSTOM"`, `"ENDPOINT"`, `"FILTER"`, `"FONT"`, `"
 
 ![An example of an endpoint option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/endpoint_option.png)
 
+`"FILTER"`:
+
+```javascript
+{
+  key: "filter",
+  label: "Filter",
+  type: "FILTER",
+  value: ""
+}
+```
+
+![An example of a filter option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/filter_option.png)
+
+`"MODEL"`:
+
+```javascript
+{
+  key: "model",
+  label: "Model",
+  type: "MODEL",
+  value: ""
+}
+```
+
+![An example of a model option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/model_option.png)
+
 `"SIZE"`:
 
 ```javascript
@@ -361,7 +387,7 @@ The type is one of `"COLOR"`, `"CUSTOM"`, `"ENDPOINT"`, `"FILTER"`, `"FONT"`, `"
 }
 ```
 
-![An example of an size option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/size_option.png)
+![An example of a size option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/size_option.png)
 
 ## Component
 

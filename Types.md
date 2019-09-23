@@ -4,15 +4,15 @@ For those familiar with [TypeScript](https://www.typescriptlang.org/), these are
 type Prefab = () => PrefabStructure;
 
 interface PrefabStructure {
-  category: "string";
-  icon: "string";
-  name: "string";
+  category: string;
+  icon: string;
+  name: string;
   structure: ComponentConfiguration[];
 }
 
 interface ComponentConfiguration {
   descendants: ComponentConfiguration[];
-  name: "string";
+  name: string;
   options: ComponentOption[];
 }
 
@@ -24,13 +24,29 @@ interface ComponentOption {
 }
 
 interface Component {
-  allowedTypes: [];
+  allowedTypes: string[];
   category: Category;
   icon: Icon;
   name: string;
-  orientation: "HORIZONTAL" | "VERTICAL";
+  orientation: Orientation;
   type: string;
 }
+
+type Category =
+  | CustomCategory
+  | DefaultCategory
+
+type CustomCategory = string;
+
+type DefaultCategory =
+  "LAYOUT"
+  | "CONTENT"
+  | "DATA"
+  | "TABLE"
+  | "NAVIGATION"
+  | "FORM";
+
+type Orientation = "HORIZONTAL" | "VERTICAL";
 
 type Icon =
   | "AccordionIcon"

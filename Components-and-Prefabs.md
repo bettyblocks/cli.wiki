@@ -159,8 +159,6 @@ type Icon =
 
 #### category
 
-See also [`category` in the context of a Component](#category-2)
-
 The category among which the Prefab will appear in the Page Builder sidebar.
 
 The order of the first 6 categories cannot be changed. Custom categories are ordered alphabetically:

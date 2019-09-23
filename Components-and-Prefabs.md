@@ -236,7 +236,7 @@ The descendants have type `ComponentConfiguration[]`.
 
 An array of Component Options. These represent the Options available within the Component. Read more about Component Options in the next section.
 
-Options have type `ComponentOption[]`.
+Options have type `Option[]`.
 
 ## Component Options
 
@@ -247,10 +247,30 @@ Component Options appear in the Page Builder sidebar when a Component has been s
 ### Type
 
 ```typescript
-interface ComponentOption {
+type Option = CustomOption | GenericOption | TextOption;
+
+// Prefab: Component Configuration: Component Option: Custom Option
+
+interface CustomOption {
+  configuration?: CustomOptionConfiguration;
   key: string;
   label: string;
-  type: string;
+  type: "CUSTOM";
+  value: any;
+}
+
+interface TextOption {
+  configuration?: TextOptionConfiguration;
+  key: string;
+  label: string;
+  type: "TEXT";
+  value: string;
+}
+
+interface GenericOption {
+  key: string;
+  label: string;
+  type: GenericOptionType;
   value: any;
 }
 ```

@@ -1,3 +1,4 @@
+```typescript
 // Prefab
 
 type Prefab = () => PrefabStructure;
@@ -191,3 +192,4 @@ type Icon =
   | "TitleIcon"
   | "UnorderedListIcon"
   | "UrlInputIcon";
+```

@@ -333,9 +333,9 @@ The type is one of `"COLOR"`, `"CUSTOM"`, `"ENDPOINT"`, `"FILTER"`, `"FONT"`, `"
 }
 ```
 
-![An example of a text option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/color_option.png)
+![An example of a color option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/color_option.png)
 
-![An example of a text option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/color_option_open.png)
+![An example of an expanded color option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/color_option_open.png)
 
 `"ENDPOINT"`:
 
@@ -361,7 +361,7 @@ The type is one of `"COLOR"`, `"CUSTOM"`, `"ENDPOINT"`, `"FILTER"`, `"FONT"`, `"
 }
 ```
 
-![An example of an endpoint option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/size_option.png)
+![An example of an size option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/size_option.png)
 
 ## Component
 

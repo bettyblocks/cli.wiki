@@ -309,7 +309,7 @@ The type is one of `"COLOR"`, `"CUSTOM"`, `"ENDPOINT"`, `"FILTER"`, `"FONT"`, `"
 
 #### Examples
 
-An example of an Option of type `"TEXT"`:
+`"TEXT"`:
 
 ```javascript
 {
@@ -321,6 +321,32 @@ An example of an Option of type `"TEXT"`:
 ```
 
 ![An example of a text option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/text_option.png)
+
+`"COLOR"`:
+
+```javascript
+{
+  key: "button_color",
+  label: "Button color",
+  type: "COLOR",
+  value: ""
+}
+```
+
+![An example of a text option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/color_option.png)
+
+`"ENDPOINT"`:
+
+```javascript
+{
+  key: "link_to",
+  label: "Link to",
+  type: "Endpoint",
+  value: ""
+}
+```
+
+![An example of an endpoint option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/endpoint_option.png)
 
 ## Component
 

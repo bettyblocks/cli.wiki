@@ -228,7 +228,7 @@ The name has type `string`.
 
 #### descendants
 
-An array of nested Component Configurations.
+An array of nested Component Configurations, as described in the current section.
 
 The descendants have type `ComponentConfiguration[]`.
 

@@ -219,7 +219,7 @@ Each Component Configuration must contain the following keys:
 
 #### name
 
-Name of the Component. Has to correspond to a name of a Component.
+Name of the Component. Has to correspond to the name of [one of the Components in the Component Set](#name-2).
 
 The name has type `string`.
 
@@ -336,7 +336,7 @@ The following keys are required:
 
 #### name
 
-Name of the Component, used as a reference inside the structure of a Prefab.
+Name of the Component, used as a reference inside the structure of a Prefab. This name is also used to [reference the Component in a Component Configuration](#name-1).
 
 The name has type `string`.
 

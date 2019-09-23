@@ -335,6 +335,8 @@ The type is one of `"COLOR"`, `"CUSTOM"`, `"ENDPOINT"`, `"FILTER"`, `"FONT"`, `"
 
 ![An example of a text option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/color_option.png)
 
+![An example of a text option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/color_option_open.png)
+
 `"ENDPOINT"`:
 
 ```javascript

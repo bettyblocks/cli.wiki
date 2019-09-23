@@ -61,7 +61,7 @@ This example configures a heading Prefab containing a single `Heading` Component
 
 ### Keys
 
-These keys can be used to configure a Prefab:
+The following keys are required:
 
 #### name
 
@@ -218,7 +218,7 @@ interface ComponentConfiguration {
 
 ### Keys
 
-Each Component Configuration must contain the following keys:
+The following keys are required:
 
 #### name
 
@@ -257,7 +257,7 @@ interface ComponentOption {
 
 ### Keys
 
-Each Component Option must contain the following keys:
+The following keys are required:
 
 #### value
 

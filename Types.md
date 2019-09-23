@@ -88,7 +88,6 @@ type GenericOptionType =
   | "NUMBER"
   | "SIZE"
   | "SIZES"
-  | "TEXT"
   | "TOGGLE";
 
 // Component

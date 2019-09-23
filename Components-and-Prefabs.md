@@ -350,6 +350,19 @@ The type is one of `"COLOR"`, `"CUSTOM"`, `"ENDPOINT"`, `"FILTER"`, `"FONT"`, `"
 
 ![An example of an endpoint option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/endpoint_option.png)
 
+`"SIZE"`:
+
+```javascript
+{
+  key: "thickness",
+  label: "Thickness",
+  type: "SIZE",
+  value: "S"
+}
+```
+
+![An example of an endpoint option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/size_option.png)
+
 ## Component
 
 A Component is a function returning a JavaScript object telling Betty Blocks how to render a part of your Page. A Component is always part of a Prefab.

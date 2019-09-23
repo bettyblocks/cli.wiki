@@ -179,7 +179,7 @@ The category has the following type:
 
 ```typescript
 type Category =
-  | CustomCategory
+  CustomCategory
   | DefaultCategory
 
 type CustomCategory = string;
@@ -241,17 +241,6 @@ Component Options appear in the Page Builder sidebar when a Component has been s
 
 ![The options of the default data table.](https://github.com/bettyblocks/cli-wiki-images/raw/master/datatable_options.png)
 
-A Component Option has the following type:
-
-```typescript
-interface ComponentOption {
-  key: string;
-  label: string;
-  type: string;
-  value: any;
-}
-```
-
 ### Type
 
 ```typescript
@@ -302,12 +291,8 @@ A Component is a function returning a JavaScript object telling Betty Blocks how
 ### Type
 
 ```typescript
-type Component = () => ComponentStructure;
-
 interface ComponentStructure {
   allowedTypes: string[];
-  category: Category;
-  icon: Icon;
   jsx: JSX.Element;
   name: string;
   orientation: Orientation;
@@ -353,13 +338,13 @@ The name has type `string`.
 
 #### type
 
-This sets the type of a Component. The type can be used in the `allowedTypes` of other Components to determine whether this type can be nested.
+This sets the type of a Component. The type can be used in [the `allowedTypes` of other Components](#allowedtypes) to determine whether this type can be nested.
 
 The type is a `string`.
 
 #### allowedTypes
 
-A list of types which the Component allows as children.
+A list of types which the Component allows as children. See also [the `type` key](#type-2)
 
 AllowedTypes has type `string[]`.
 

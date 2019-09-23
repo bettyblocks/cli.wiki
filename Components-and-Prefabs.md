@@ -305,11 +305,20 @@ The key has type `string`.
 
 The type of the Option. The type of the Option will configure what data type the Option will accept and return. Applications can show a different interface based on this type.
 
-The type is a `string`. The type determines the kind of input used for the Option inside the Page Builder.
+The type is one of `"COLOR"`, `"CUSTOM"`, `"ENDPOINT"`, `"FILTER"`, `"FONT"`, `"MODEL"`, `"NUMBER"`, `"SIZE"`, `"SIZES"`, `"TEXT"`, and `"TOGGLE"`. The type determines the kind of input used for the Option inside the Page Builder.
 
-##### text
+#### Examples
 
-An example of an Option of type `TEXT`:
+An example of an Option of type `"TEXT"`:
+
+```javascript
+{
+  key: "title",
+  label: "Title",
+  type: "TEXT",
+  value: ""
+}
+```
 
 ![An example of a text option.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/text_option.png)
 

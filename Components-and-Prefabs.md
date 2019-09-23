@@ -1,8 +1,11 @@
 The Betty Blocks Component System consists of two main data structures: Prefabs and Components. Prefabs consists of one or more Components. Components can be made configurable through Component Options.
-
 The End User only deals with Prefabs and its Options.
 
 ![The main component system concepts: components, configurations, options and prefabs.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/concepts.png)
+
+## Types
+
+For those familiar with TypeScript, these are the types: 
 
 ## Prefabs
 
@@ -15,23 +18,23 @@ A Prefab is configured by a JavaScript object with predefined keys. This example
 ```javascript
 (function Prefab() {
   return {
-    name: 'Hello World',
-    icon: 'HEADING_ICON',
-    category: 'CONTENT',
+    name: "Hello World",
+    icon: "HEADING_ICON",
+    category: "CONTENT",
     structure: [
       {
-        name: 'Heading',
+        name: "Heading",
         options: [
           {
-            label: 'Heading text',
-            key: 'text',
-            value: 'Hello World',
-            type: 'TEXT',
-          },
+            label: "Heading text",
+            key: "text",
+            value: "Hello World",
+            type: "TEXT"
+          }
         ],
-        descendants: [],
-      },
-    ],
+        descendants: []
+      }
+    ]
   };
 })();
 ```

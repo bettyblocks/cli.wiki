@@ -23,12 +23,16 @@ interface ComponentOption {
   value: any;
 }
 
-interface Component {
+type Component = () => ComponentStructure;
+
+interface ComponentStructure {
   allowedTypes: string[];
   category: Category;
   icon: Icon;
+  jsx: JSX.Element;
   name: string;
   orientation: Orientation;
+  styles: B => Theme => Styles;
   type: string;
 }
 

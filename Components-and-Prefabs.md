@@ -241,6 +241,17 @@ Component Options appear in the Page Builder sidebar when a Component has been s
 
 ![The options of the default data table.](https://github.com/bettyblocks/cli-wiki-images/raw/master/datatable_options.png)
 
+A Component Option has the following type:
+
+```typescript
+interface ComponentOption {
+  key: string;
+  label: string;
+  type: string;
+  value: any;
+}
+```
+
 ### Type
 
 ```typescript

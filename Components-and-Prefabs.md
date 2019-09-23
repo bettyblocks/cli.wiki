@@ -708,3 +708,106 @@ return (
 ```
 
 useState has type `<T>(T) => [T, () => void]`.
+
+#### useReducer()
+​
+Use `useReducer` when you have complex state logic. It is an alternative to `useState`.
+​
+```jsx
+const initialState = { count: 0 };
+​
+function reducer(state, action) {
+  switch (action.type) {
+    case 'increment':
+      return { count: state.count + 1 };
+    case 'decrement':
+      return { count: state.count - 1 };
+    default:
+      throw new Error('Specify a valid action type.');
+  }
+}
+​
+const [state, dispatch] = useReducer(reducer, initialState);
+​
+return (
+  <>
+    {state && <p>{state.count}</p>}
+    <button
+      type="button"
+      onClick={() => {
+        dispatch({ type: 'increment' });
+      }}
+    >
+      Count
+    </button>
+  </>
+);
+```
+​
+[Read more about the `useReducer` hook](https://reactjs.org/docs/hooks-reference.html#usereducer).
+​
+#### useRef()
+​
+Use `useRef` to manage a mutable JavaScript object for the full lifetime of a component. Refs are primarily used as a way to access the DOM via the `ref` attribute. However it has a lot more usecases.
+​
+```jsx
+const input = useRef(null);
+​
+const handleClick = () => {
+  input.current.focus();
+};
+​
+return (
+  <>
+    <input ref={input} type="text" />
+    <button type="button" onClick={handleClick}>
+      Focus input
+    </button>
+  </>
+);
+```
+​
+[Read more about the `useRef` hook](https://reactjs.org/docs/hooks-reference.html#useref).
+​
+#### useEffect()
+​
+Use `useEffect` to handle side effects in you components. It accepts a function which is executed after every complete render.
+​
+```jsx
+const [count, setCount] = useState(0);
+​
+useEffect(() => {
+  document.title = `You clicked ${count} times`;
+}, [count]);
+​
+return (
+  <>
+    <p>{count}</p>
+    <button
+      type="button"
+      onClick={() => {
+        setCount(prevCount => prevCount + 1);
+      }}
+    >
+      Count
+    </button>
+  </>
+);
+```
+​
+[Read more about the `useEffect` hook](https://reactjs.org/docs/hooks-reference.html#useeffect).
+​
+#### useCallback()
+​
+Use `useCallback` memoize a callback which will only be update when a specified dependency changes.
+​
+```jsx
+const memoizedCallback = useCallback(
+  () => {
+    doSomething(a, b);
+  },
+  [a, b, doSomething],
+);
+```
+​
+[Read more about the `useCallback` hook](https://reactjs.org/docs/hooks-reference.html#usecallback).

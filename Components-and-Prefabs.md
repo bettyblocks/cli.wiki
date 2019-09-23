@@ -5,7 +5,7 @@ The End User only deals with Prefabs and its Options.
 
 ## Types
 
-For those familiar with TypeScript, these are the types: 
+For those familiar with TypeScript, read more about [the types of the Component System](https://github.com/bettyblocks/cli/wiki/Types).
 
 ## Prefabs
 

@@ -60,7 +60,7 @@ This example configures a heading Prefab containing a single `Heading` Component
 
 These keys can be used to configure a Prefab:
 
-**`name`**: `string`
+#### name
 
 The name of the Prefab in the Page Builder sidebar.
 
@@ -68,7 +68,9 @@ In the following screenshot the Prefab names have been marked Betty red.
 
 ![Prefab names as they appear in the Page Builder sidebar.](https://github.com/bettyblocks/cli-wiki-images/blob/master/name_highlighted.png)
 
-**`icon`**: `Icon`
+The name has type `string`.
+
+#### icon
 
 The icon in the Page Builder sidebar next to the Prefab name.
 
@@ -76,7 +78,7 @@ In the following screenshot the Prefab icons have been given a Betty red backgro
 
 ![Icons as they appear in the Page Builder sidebar, marked red.](https://github.com/bettyblocks/cli-wiki-images/raw/master/icon_highlighted.png)
 
-The following icons are available:
+The icon has the following type:
 
 ```typescript
 type Icon =
@@ -155,7 +157,7 @@ type Icon =
   | "UrlInputIcon";
 ```
 
-**`category`**: `Category`
+#### category
 
 The category among which the Prefab will appear in the Page Builder sidebar.
 
@@ -191,9 +193,11 @@ type DefaultCategory =
   | "FORM";
 ```
 
-**`structure`**: `ComponentConfiguration[]`
+#### structure
 
 An array of Component Configurations for the Components in the Prefab. Read more about Component Configurations in the next section.
+
+The structure has type `ComponentConfiguration[]`.
 
 ## Component Configurations
 
@@ -213,17 +217,23 @@ interface ComponentConfiguration {
 
 Each Component Configuration must contain the following keys:
 
-**`name`**: `string`
+#### name
 
 Name of the Component. Has to correspond to a name of a Component.
 
-**`descendants`**: `object[]`
+The name has type `string`.
+
+#### descendants
 
 An array of nested Component Configurations.
 
-**`options`**: `ComponentOption[]`
+The descendants have type `ComponentConfiguration[]`.
+
+#### options
 
 An array of Component Options. These represent the Options available within the Component. Read more about Component Options in the next section.
+
+Options have type `ComponentOption[]`.
 
 ## Component Options
 
@@ -246,11 +256,13 @@ interface ComponentOption {
 
 Each Component Option must contain the following keys:
 
-**`value`**: `any`
+#### value
 
 The default value of the Option.
 
-**`label`**: `string`
+The value has `any` type.
+
+#### label
 
 The label shown in the Page Builder sidebar once the Component is selected.
 
@@ -258,13 +270,19 @@ In the following screenshot option labels have been marked Betty red.
 
 ![Option labels as they appear in the Page Builder sidebar, marked Betty red.](https://github.com/bettyblocks/cli-wiki-images/raw/master/option_name_highlighted.png)
 
-**`key`**: `string`
+The label has type `string`.
+
+#### key
 
 The key referring to this Option inside a Component. For example, the value of the Option with key `titleText` will be available in a Betty Component as `options.titleText`.
 
-**`type`**: `string`
+The key has type `string`.
+
+#### type
 
 The type of the Option. The type of the Option will configure what data type the Option will accept and return. Applications can show a different interface based on this type.
+
+The type is a `string`.
 
 ## Component
 
@@ -316,19 +334,25 @@ This example configures a heading Component:
 
 The following keys are required:
 
-**`name`**: `string`
+#### name
 
 Name of the Component, used as a reference inside the structure of a Prefab.
 
-**`type`**: `string`
+The name has type `string`.
+
+#### type
 
 This sets the type of a Component. The type can be used in the `allowedTypes` of other Components to determine whether this type can be nested.
 
-**`allowedType`**: `string[]`
+The type is a `string`.
+
+#### allowedTypes
 
 A list of types which the Component allows as children.
 
-**`orientation`**: `Orientation`
+AllowedTypes has type `string[]`.
+
+#### orientation
 
 States whether the drop indicator in the Page Builder will be shown vertically or horizontally when the Component is dragged or moved on the canvas.
 
@@ -338,10 +362,14 @@ Orientation is of the following type:
 type Orientation = "HORIZONTAL" | "VERTICAL";
 ```
 
-**`jsx`**: `JSX.Element`
+#### jsx
 
 The template of the Component. See [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html) and [JSX in depth](https://reactjs.org/docs/jsx-in-depth.html) to learn more about this templating language. Inside the JSX you can make use of Component Helpers.
 
-**`styles`**: `Function`
+Jsx has type `JSX.Element`.
+
+#### styles
 
 The styles scoped to the Component. See [CSS in JS](https://cssinjs.org/) to learn more about the framework.
+
+Styles has type `B => Theme => Styles`.

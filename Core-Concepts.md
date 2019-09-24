@@ -49,7 +49,7 @@ Adding theme support to your Components is a good practice. By doing this you al
 ```javascript
 {
   heading: {
-    color: theme.colors.default;
+    color: theme.colors.default
   }
 }
 ```
@@ -91,7 +91,7 @@ You can also use the `value` of your Options inside the styles. For example, to 
 ```javascript
 {
   heading: {
-    color: ({ options }) => options.color;
+    color: ({ options }) => options.color
   }
 }
 ```

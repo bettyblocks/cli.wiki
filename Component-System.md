@@ -4,14 +4,14 @@ The Betty Blocks Component System consists of two main data structures: Prefabs 
 
 The End User only deals with Prefabs and its Options.
 
-![The main component system concepts: components, configurations, options and prefabs.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/concepts.png)
-
 This is the recommended order of reading up on Component System concepts:
 
 * [Prefabs](https://github.com/bettyblocks/cli/wiki/Prefabs)
 * [Components](https://github.com/bettyblocks/cli/wiki/Components)
 * [Component Options](https://github.com/bettyblocks/cli/wiki/Component-Options)
 * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Component-Helpers)
+
+![The main component system concepts: components, configurations, options and prefabs.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/concepts.png)
 
 ## Types
 

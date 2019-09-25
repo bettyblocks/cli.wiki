@@ -59,6 +59,8 @@ $ bb components preview
 4. Paste your Component Set URL in the input field.
 5. Reload the page. Now your Components are loaded in the sidebar.
 
+![Setting up.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/setting_up.png)
+
 ### Publish the Component Set
 
 Currently we support publishing to [Azure Blob Storage](https://azure.microsoft.com/en-us/services/storage/blobs).

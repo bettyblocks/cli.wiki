@@ -38,113 +38,49 @@ See [the React Router documentation on the Link component](https://github.com/Re
 
 B.Link is a `Component`.
 
-## B.getRoute()
+## B.getEndpoint()
 
-Use `B.getRoute` to get the URL of a selected endpoint.
+Use `B.getEndpoint` to get a Betty Blocks endpoint.
 
 Use an [Option](#options) of type `ENDPOINT` to allow the builder to select an Endpoint:
 
 ```javascript
 {
   label: 'Link to an endpoint',
-  key: 'linkTo',
+  key: 'endpointId',
   value: null,
   type: 'ENDPOINT'
 }
 ```
 
-Pass the option value to `B.getRoute` to get a URL that can be used with the `B.Link` Component:
+Pass the option value to `B.getEndpoint` to get the endpoint that can be used with the `B.Link` Component:
 
 ```jsx
+const { getEndpoint, Link } = B;
+const { endpointId } = options;
+
+const endpoint = getEndpoint(endpointId);
+const endpointURL = endpoint ? endpoint.url : '';
+
 <div>
-  <B.Link to={B.getRoute(options.linkTo)}>Link to a page</B.Link>
+  <Link to={endpointURL}>Link to a page</Link>
 </div>
 ```
 
-B.getRoute has type `(id: string) => string`.
+B.getEndpoint has type `(id: string) => Endpoint`.
 
-## B.getVar()
+## B.getVariable()
 
-If you know the `id` of an Input Variable, use `B.getVar` to retrieve the value:
-
-```jsx
-<div>
-  <p>You are {B.getVar(id)} years old.</p>
-</div>
-```
-
-If the Variable with id `id` has name `age`, and the URL contains a parameter `age`, the value of this parameter will be rendered inside the JSX.
-
-B.getVar() has type `(id: string) => string`.
-
-## <B.Query>
-
-Use the `B.Query` Component to retrieve Betty Blocks Model data. To query data, you will need to provide a GraphQL query to the `B.Query` Component, along with the appropriate variables. Use `B.getModelQuery` to create such a query based on a Model.
-
-The Component must contain a function exposing three objects:
-
-- `loading` is a boolean indicating whether data is being retrieved.
-- `error?` is a either an `Error` or `undefined`.
-- `data` is `undefined`, or an object with two keys:
-  - `results` contains a key-value map from Model name to a list of Model records. A Model record is itself also a key-value map from Property name to value.
-  - `totalCount` contains the total number of Model records in the database.
-
-Use these objects to render data inside your JSX. In the following example, we want to render a list of values of a certain Property for each record of a given Model.
-
-```jsx
-<B.Query query={modelQuery}>
-  {({ loading, error, data }) => {
-    if (loading) {
-      return <span>Loading...</span>;
-    }
-
-    if (error) {
-      return <span>Something went wrong: {error.message} :(</span>;
-    }
-
-    const modelName = Object.keys(data)[0];
-    const { totalCount, results } = data[modelName];
-
-    return (
-      <div>
-        <p>There are {totalCount} records.</p>
-      </div>
-      <ul>
-        results.map({id} => <li key={id}>id</li>);
-      </ul>
-    );
-  }}
-</B.Query>
-```
-
-See [the Apollo GraphQL documentation on the queries](https://www.apollographql.com/docs/react/v2.5/essentials/queries/) for more information.
-
-B.Query is a `Component`.
-
-## B.getModelQuery()
-
-The Builder can specify a Model through a [Component Option](#options) of type `MODEL`. Pass the value of this [Option](#options) to `B.getModelQuery` to create a GraphQL query.
-
-The Model [Option](#options) listed in the [Prefab](#prefabs) might look like:
+If you know the `id` of an Input Variable, use `B.getVariable` to retrieve e.g. the name of a variable:
 
 ```javascript
-{
-  value: '',
-  label: 'Model',
-  key: 'model',
-  type: 'MODEL',
-}
+const { getVariable } = B;
+const { name } = getVariable(id);
 ```
 
-Passing the value to `B.getModelQuery` returns a GraphQL query:
+This helper is best used in combination with the `useParams` hook.
 
-```javascript
-const modelQuery = B.getModelQuery(options.model);
-```
-
-The query can be used to create a `B.Query` Component.
-
-B.getModelQuery has type `(id: string) => string`.
+B.getVariable() has type `(id: string) => Variable`.
 
 ## B.getProperty()
 
@@ -181,34 +117,82 @@ interface Property {
 }
 ```
 
-## useRouter()
+## <B.GetAll>
 
-Use `useRouter` to base the behavior of your [Component](#components) on history or the current URL. Calling `useRouter` returns an object with three keys:
+Use the `B.GetAll` Component to retrieve a list of Betty Blocks records. To query your data, you will need to provide a model ID.
+
+The Component must contain a function exposing three objects:
+
+- `loading` is a boolean indicating whether data is being retrieved.
+- `error?` is a either an `Error` or `undefined`.
+- `data` is `undefined`, or an object with two keys:
+  - `results` contains a list with Model records, a Model record itself a key-value map from Property name to value.
+  - `totalCount` contains the total number of Model records in the database.
+
+An example where we query a list of records using the `B.GetAll` component:
 
 ```jsx
-const { history, location, match } = useRouter();
+const { GetAll } = B;
+const { modelId } = options;
+
+<GetAll modelId={modelId}>
+  {({ loading, error, data }) => {
+    if (loading) {
+      return <span>Loading...</span>;
+    }
+
+    if (error) {
+      return <span>Something went wrong: {error.message} :(</span>;
+    }
+
+    const { totalCount, results } = data;
+
+    return (
+      <div>
+        <p>There are {totalCount} records.</p>
+        <ul>
+          results.map(row => <li key={row.id}>{row.name}</li>);
+        </ul>
+      </div>
+    );
+  }}
+</GetAll>
 ```
 
-- `history` returns an object with several useful methods that read and manipulate the history of the Application. [Read more about the `history` library](https://github.com/ReactTraining/history). Some of the more useful methods include:
-  - `history.push`
-  - `history.goBack`
-  - `history.goForward`
-- `location` contains information about the current location like path_name, hash, parameters, etc. [Read more about the `location` object](https://reacttraining.com/react-router/web/api/location).
-- `match` tells you how the current route matches the current URL. [Read more about the `match` object](https://reacttraining.com/react-router/web/api/match).
+GetAll is based on the Query component from Apollo React, see [the Apollo GraphQL documentation on the queries](https://www.apollographql.com/docs/react/v2.5/essentials/queries/) for more information.
+
+## useParams()
+
+The `useParams` hook can be used to fetch dynamic segments of the URL. Best combined with `getVariable()` and the `VARIABLE` option. The next example shows how to dynamically get the value from a `/orders/:id` endpoint URL.
+
+```jsx
+const { getVariable } = B;
+const { variableId } = options; 
+
+const variable = getVariable(variableId);
+
+if (variable) {
+  const params = useParams();
+  const value = params[variable.name];
+}
+```
 
 **Note:** this function only works within the runtime environment. In the builder environment it does nothing.
 
-useRouter has the following type:
+## useLocation()
 
-```typescript
-useRouter: () => RouterContext;
+The `useLocation` hook can be used to retrieve the current [location](https://developer.mozilla.org/en-US/docs/Web/API/Location) object.
 
-interface RouterContext {
-  history: History; // ('history' package)
-  location: Location; // ('react-router' package)
-  match: match; // ('react-router' package)
-}
-```
+**Note:** this function only works within the runtime environment. In the builder environment it does nothing.
+
+## useHistory()
+
+The `useHistory` hook returns an object with several useful methods that read and manipulate the history of the Application. [Read more about the `history` library](https://github.com/ReactTraining/history). Some of the more useful methods include:
+  - `history.push`
+  - `history.goBack`
+  - `history.goForward`
+
+**Note:** this function only works within the runtime environment. In the builder environment it does nothing.
 
 ## useState()
 

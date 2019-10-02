@@ -119,13 +119,13 @@ interface Property {
 
 ## <B.GetAll>
 
-Use the `B.GetAll` Component to retrieve a list of Betty Blocks records. To query your data, you will need to provide a model ID.
+Use the `B.GetAll` component to retrieve a list of Betty Blocks records. To query your data, you will need to provide a model ID.
 
-The Component must contain a function exposing three objects:
+The component must contain a function exposing the following keys:
 
 - `loading` is a boolean indicating whether data is being retrieved.
 - `error?` is a either an `Error` or `undefined`.
-- `data` is `undefined`, or an object with two keys:
+- `data?` is `undefined`, or an object with two keys:
   - `results` contains a list with Model records, a Model record itself a key-value map from Property name to value.
   - `totalCount` contains the total number of Model records in the database.
 
@@ -160,6 +160,79 @@ const { modelId } = options;
 ```
 
 GetAll is based on the Query component from Apollo React, see [the Apollo GraphQL documentation on the queries](https://www.apollographql.com/docs/react/v2.5/essentials/queries/) for more information.
+
+## <B.GetOne>
+
+Use the `B.GetOne` component to retrieve a single Betty Blocks records. To query your data, you will need to provide a model ID and a record ID.
+
+The component must contain a function exposing the following keys:
+
+- `loading` is a boolean indicating whether data is being retrieved.
+- `error?` is a either an `Error` or `undefined`.
+- `data?` is `undefined`, or an object with a Model record.
+
+An example where we query single record using the `B.GetOne` component:
+
+```jsx
+const { GetOne } = B;
+const { modelId } = options;
+
+<GetOne modelId={modelId} byId={1}>
+  {({ loading, error, data }) => {
+    if (loading) {
+      return <span>Loading...</span>;
+    }
+
+    if (error) {
+      return <span>Something went wrong: {error.message} :(</span>;
+    }
+
+    const { id } = data;
+
+    return (
+      <div>
+        <p>Fetched a record with ID: {id}.</p>
+      </div>
+    );
+  }}
+</GetOne>
+```
+
+GetOne is based on the Query component from Apollo React, see [the Apollo GraphQL documentation on the queries](https://www.apollographql.com/docs/react/v2.5/essentials/queries/) for more information.
+
+## <B.Property>
+
+The `B.Property` component can be used to render record values by property ID when in the scope of `B.GetOne` component. See the following example:
+
+```jsx
+// Our record
+{
+  id: 1,
+  name: "Betty"
+}
+
+// A parent component
+const { GetOne } = B;
+const { modelId } = options;
+
+return (
+  <GetOne modelId={modelId} byId={1}>
+    {({ loading, error, data }) => {
+      if (error || loading) {
+        return null;
+      }
+
+      return children;
+    }}
+  </GetOne>
+)
+
+// A child component
+const { Property } = B;
+const { propertyId } = options;
+
+return <Property id={propertyId} /> // will return 'Betty'
+```
 
 ## useParams()
 

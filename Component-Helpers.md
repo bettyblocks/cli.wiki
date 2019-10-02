@@ -234,13 +234,39 @@ const { propertyId } = options;
 return <Property id={propertyId} /> // will return 'Betty'
 ```
 
+## <B.Children>
+
+The `B.Children` component can be used to pass values as props down to its children. See the following example:
+
+```jsx
+// A parent component
+const { Children } = B;
+const [state, setState] = useState(false);
+
+<Children setState={setState}>
+  {children}
+</Children>
+
+// A child component
+const { setState } = parent;
+
+return <button type="button" onClick={() => setState(true)} />
+```
+
+`B.Children` also adds an index prop to its direct childern, e.g.:
+
+```jsx
+// A child component
+return <span>{index}<span>
+```
+
 ## useParams()
 
 The `useParams` hook can be used to fetch dynamic segments of the URL. Best combined with `getVariable()` and the `VARIABLE` option. The next example shows how to dynamically get the value from a `/orders/:id` endpoint URL.
 
 ```jsx
 const { getVariable } = B;
-const { variableId } = options; 
+const { variableId } = options;
 
 const variable = getVariable(variableId);
 

@@ -260,6 +260,10 @@ return <button type="button" onClick={() => setState(true)} />
 return <span>{index}<span>
 ```
 
+## B.env
+
+The `B.env` contains the environment. Value is `prod` in runtime mode and `dev` in the page builder.
+
 ## useParams()
 
 The `useParams` hook can be used to fetch dynamic segments of the URL. Best combined with `getVariable()` and the `VARIABLE` option. The next example shows how to dynamically get the value from a `/orders/:id` endpoint URL.

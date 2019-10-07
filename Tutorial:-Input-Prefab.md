@@ -4,15 +4,15 @@ In this tutorial we will create an input Component that can be used in the Betty
 
 To create our Component, we'll follow these steps:
 
-1. [Prepare the Prefab.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/_edit#1-prepare-the-prefab)
-2. Prepare the Component.
-3. Write the JSX.
-4. Add the Component to the Prefab.
-5. Allow the Component inside other Components.
-6. Test your Prefab.
-7. Customize Component Page Builder behavior.
-8. Add Component Options.
-9. Style the Component.
+1. [Prepare the Prefab.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#1-prepare-the-prefab)
+2. [Prepare the Component.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#2-prepare-the-component)
+3. [Write the JSX.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#3-write-the-jsx)
+4. [Add the Component to the Prefab.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#4-add-the-component-to-the-prefab)
+5. [Allow the Component inside other Components.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#5-allow-the-component-inside-other-components)
+6. [Test your Component.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#6-test-your-component)
+7. [Customize Component Page Builder behavior.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#7-customize-component-page-builder-behavior)
+8. [Add Component Options.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#8-add-component-options)
+9. [Style the Component.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#1-style-the-component)
 
 ## 1. Prepare the Prefab
 
@@ -182,7 +182,7 @@ Before we can use the Component inside the Page Builder, we'll need to specify w
 }
 ```
 
-## 6. Test the Prefab
+## 6. Test the Component
 
 Let's see the result of our work so far. Open the root directory of your Component Set in your shell, and tell `bb` to build and serve:
 
@@ -217,7 +217,7 @@ You might have noticed that you're able to type inside the input while designing
 
 What we're saying is that the input should be read-only when the Component is shown inside the Page Builder (as opposed to your Application).
 
-### 8. Add Component Options
+## 8. Add Component Options
 
 When we click the Component on the Page Builder canvas, the sidebar is empty. This is because we haven't added any Options.
 

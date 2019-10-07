@@ -16,4 +16,4 @@ This is the recommended order of reading up on Component System concepts:
 * Allow the End User to customize your components with [Component Options](https://github.com/bettyblocks/cli/wiki/Component-Options).
 * Use the API's described in [Component Helpers](https://github.com/bettyblocks/cli/wiki/Component-Helpers) to add functionality to your Components.
 * For those familiar with TypeScript, read more about [the types of the Component System](https://github.com/bettyblocks/cli/wiki/Types).
-
+* Read answers to [Frequently Asked Questions](https://github.com/bettyblocks/cli/wiki/FAQ)

@@ -17,3 +17,4 @@ This is the recommended order of reading up on Component System concepts:
 * Use the API's described in [Component Helpers](https://github.com/bettyblocks/cli/wiki/Component-Helpers) to add functionality to your Components.
 * For those familiar with TypeScript, read more about [the types of the Component System](https://github.com/bettyblocks/cli/wiki/Types).
 * Read answers to [Frequently Asked Questions](https://github.com/bettyblocks/cli/wiki/FAQ)
+* Learn how you can [build an input Component](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Prefab).

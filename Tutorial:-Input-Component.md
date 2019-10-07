@@ -4,11 +4,12 @@ In this tutorial we will create an input Component that can be used in the Betty
 
 To create our Component, we'll follow these steps:
 
-1. Prepare the Prefab.
+1. [Prepare the Prefab.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/_edit#1-prepare-the-prefab)
 2. Prepare the Component.
 3. Write the JSX.
-4. Add Component Options.
-5. Style the Component.
+4. Add the Component to the Prefab.
+5. Add Component Options.
+6. Style the Component.
 
 ## 1. Prepare the Prefab
 
@@ -22,10 +23,13 @@ Inside `./src/prefabs`, add a file called `input.js` containing the following:
 }))();
 ```
 
-This Prefab only contains a name, `Input`, which corresponds to the filename `input.js`. We'll add a couple more fields so that it can be used in the Page Builder.
+### Name
+
+The Prefab currently only contains a name, `Input`, which corresponds to the filename `input.js`. We'll add a couple more fields so that it can be used in the Page Builder.
+
+### Icon
 
 First off, let's choose the icon to represent this Prefab in the Page Builder sidebar. A list of available icons can be found [here](https://github.com/bettyblocks/cli/wiki/Prefabs#icon). Let's go with `"TextInputIcon"` for now:
-
 
 ```jsx
 (() => ({
@@ -33,3 +37,133 @@ First off, let's choose the icon to represent this Prefab in the Page Builder si
   icon: "TextInputIcon"
 }))();
 ```
+
+### Category
+
+We need to supply a [category](https://github.com/bettyblocks/cli/wiki/Prefabs#category) to determine how the Prefab will be grouped. For our input element, the `"FORM"` category makes sense:
+
+```jsx
+(() => ({
+  name: "Input",
+  icon: "TextInputIcon",
+  category: "FORM"
+}))();
+```
+
+### Structure
+
+The structure determines which Components belong to the Prefab, along with their options. For now, we add an empty list. We will return to this value after we've prepared the Component.
+
+```jsx
+(() => ({
+  name: "Input",
+  icon: "TextInputIcon",
+  category: "FORM",
+  structure: []
+}))();
+```
+
+## 2. Prepare the Component
+
+A Prefab without Components is literally useless. Let's fix this by adding a file called `input.js` to `./src/components` containing the following:
+
+```jsx
+(() => ({
+  name: "Input"
+}))();
+```
+
+### Name
+
+As with the Prefab, we start with just the name, which likewise mirrors the Component filename. This name can later be used to reference this Component inside the Prefab structure.
+
+### Type
+
+The type can be added to the list of allowed types in another Component. We recommend using the uppercased Component name as the value:
+
+```jsx
+(() => ({
+  name: "Input",
+  type: "INPUT"
+}))();
+```
+
+### Allowed Types
+
+It doesn't make much sense yet for our input Component to contain children, so let's go ahead and add an empty list.
+
+```jsx
+(() => ({
+  name: "Input",
+  type: "INPUT",
+  allowedTypes: []
+}))();
+```
+
+### Orientation
+
+In this case, we want our input Components to be stacked vertically, so let's go with a horizontal drop indicator:
+
+```jsx
+(() => ({
+  name: "Input",
+  type: "INPUT",
+  allowedTypes: [],
+  orientation: "HORIZONTAL"
+}))();
+```
+
+### Styles
+
+For now, add an empty curried function as the styles key. Don't worry for now if this looks funky to you, we'll come back to this later:
+
+```jsx
+(() => ({
+  name: "Input",
+  type: "INPUT",
+  allowedTypes: [],
+  orientation: "HORIZONTAL",
+  styles: () => () => ({})
+}))();
+```
+
+## 3. Write the JSX
+
+Now that our Prefab and Component are configured, let's get down to business and write the actual mark-up. Add JSX to the Component (`./src/components/input.js`) so it ends up looking like this:
+
+```jsx
+(() => ({
+  name: "Input",
+  type: "INPUT",
+  allowedTypes: [],
+  orientation: "HORIZONTAL",
+  styles: () => () => ({}),
+  jsx: <input type="text" />
+}))();
+```
+
+## 4. Add the Component to the Prefab
+
+To make the Component available inside the Page Builder, we add it to the Prefab we made earlier (`./src/prefabs/input.js`):
+
+```jsx
+(() => ({
+  name: "Input",
+  icon: "TextInputIcon",
+  category: "FORM",
+  structure: [
+    {
+      name: "Input",
+      options: [],
+      descendants: [],
+    },
+  ]
+}))();
+```
+
+### Structure
+
+The important part is that the name inside the first structure object (`"Input"`) matches the name in `./src/components/input.js`. Options and descendants have been left empty. We'll get to those in a bit.
+
+### Testing 1, 2, 3...
+

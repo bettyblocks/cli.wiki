@@ -249,3 +249,21 @@ Add an option to the Component Prefab (`./src/prefabs/input.js`) structure:
 If you drag the input Component on the canvas again and click it, you should see the placeholder option in the sidebar:
 
 ![The input Component on the canvas.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_3.png)
+
+...but it doesn't do anything. The value can be changed, but it isn't used. Go back to the Component (`./src/prefabs/input.js`) and change the JSX so it looks like this:
+
+```jsx
+  jsx: (
+    <input
+      type="text"
+      readOnly={B.env === 'dev'}
+      placeholder={options.placeholder}
+    />
+  ),
+```
+
+The placeholder attribute will now use the value of the option:
+
+![The input Component with the placeholder option.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_4.png)
+
+![The input Component on with placeholder.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_5.png)

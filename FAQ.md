@@ -2,6 +2,6 @@
 
 Currently, you can't. This is at the top of our backlog.
 
-## Why do new Components not reflect the changes I've made to my Set?
+## Why don't Components I drag onto the canvas reflect my changes?
 
 You need to rebuild your Component Set with `bb components build`, or better yet, enable hot-reloading with `yarn dev`. This way you're serving code that include your changes. If this still doesn't work, disable/clear your browser cache.

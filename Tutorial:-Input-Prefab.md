@@ -330,8 +330,8 @@ Change the Component (`./src/components/input.js`) mark-up accordingly:
         type="text"
         readOnly={B.env === 'dev'}
         placeholder={options.placeholder}
-        id={options.label}
         name={options.label}
+        id={options.label}
       />
     </label>
 ```

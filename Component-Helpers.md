@@ -163,7 +163,7 @@ GetAll is based on the Query component from Apollo React, see [the Apollo GraphQ
 
 ## <B.GetOne>
 
-Use the `B.GetOne` component to retrieve a single Betty Blocks records. To query your data, you will need to provide a model ID and a record ID.
+Use the `B.GetOne` component to retrieve a single Betty Blocks record. To query your data, you will need to provide a model ID and a record ID.
 
 The component must contain a function exposing the following keys:
 

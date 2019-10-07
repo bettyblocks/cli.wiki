@@ -8,8 +8,10 @@ To create our Component, we'll follow these steps:
 2. Prepare the Component.
 3. Write the JSX.
 4. Add the Component to the Prefab.
-5. Add Component Options.
-6. Style the Component.
+5. Allow the Component inside other Components.
+6. Test your Prefab.
+7. Add Component Options.
+8. Style the Component.
 
 ## 1. Prepare the Prefab
 
@@ -148,16 +150,16 @@ To make the Component available inside the Page Builder, we add it to the Prefab
 
 ```jsx
 (() => ({
-  name: "Input",
-  icon: "TextInputIcon",
-  category: "FORM",
+  name: 'Input',
+  icon: 'TextInputIcon',
+  category: 'FORM',
   structure: [
     {
-      name: "Input",
+      name: 'Input',
       options: [],
       descendants: [],
     },
-  ]
+  ],
 }))();
 ```
 
@@ -165,5 +167,34 @@ To make the Component available inside the Page Builder, we add it to the Prefab
 
 The important part is that the name inside the first structure object (`"Input"`) matches the name in `./src/components/input.js`. Options and descendants have been left empty. We'll get to those in a bit.
 
-### Testing 1, 2, 3...
+## 5. Allow the Component inside other Components
 
+Before we can use the Component inside the Page Builder, we'll need to specify which of the other Components may serve as a parent. We do this by adding the Component type to the list of allowed types in the desired parent Component, ie. this container Component:
+
+```jsx
+(() => ({
+  name: 'Container',
+  allowedTypes: [
+    'INPUT',
+  ],
+  // ommitted for brevity
+}
+```
+
+## 6. Test the Prefab
+
+Let's see the result of our work so far. Open the root directory of your Component Set in your shell, and tell `bb` to build and serve:
+
+```bash
+$ bb components build
+Built component set.
+
+$ bb components serve
+Serving "Your Awesome" Component Set at http://localhost:5001
+```
+
+Load your Component Set into the Page Builder as described [here](https://github.com/bettyblocks/cli/wiki/Usage#preview-components-in-the-page-builder). After refreshing the page, the input Prefab should be available in the sidebar. Now drag a container Prefab onto the canvas, and add an input Prefab by dragging it onto the container.
+
+If all went well, you should be seeing something like this:
+
+![The input Prefab on the canvas.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_1.png)

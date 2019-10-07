@@ -151,12 +151,12 @@ To make the Component available inside the Page Builder, we add it to the Prefab
 
 ```jsx
 (() => ({
-  name: 'Input',
-  icon: 'TextInputIcon',
-  category: 'FORM',
+  name: "Input",
+  icon: "TextInputIcon",
+  category: "FORM",
   structure: [
     {
-      name: 'Input',
+      name: "Input",
       options: [],
       descendants: [],
     },
@@ -176,7 +176,7 @@ Before we can use the Component inside the Page Builder, we'll need to specify w
 (() => ({
   name: 'Container',
   allowedTypes: [
-    'INPUT',
+    "INPUT",
   ],
   // omitted for brevity
 }
@@ -231,13 +231,13 @@ Add an option to the Component Prefab (`./src/prefabs/input.js`) structure:
   // omitted for brevity
   structure: [
     {
-      name: 'Input',
+      name: "Input",
       options: [
         {
-          key: 'placeholder',
-          label: 'Placeholder',
-          type: 'TEXT',
-          value: '',
+          key: "placeholder",
+          label: "Placeholder",
+          type: "TEXT",
+          value: "",
         },
       ],
       descendants: [],
@@ -246,11 +246,11 @@ Add an option to the Component Prefab (`./src/prefabs/input.js`) structure:
   // ...
 ```
 
-If you drag the input Component on the canvas again and click it, you should see the placeholder option in the sidebar:
+If you drag the input Component on the canvas again and click it, you should see the placeholder Option in the sidebar:
 
 ![The input Component on the canvas.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_3.png)
 
-...but it doesn't do anything. The value can be changed, but it isn't used. Go back to the Component (`./src/prefabs/input.js`) and change the JSX so it looks like this:
+Right now the Option doesn't do anything. The value can be changed, but it isn't used. Go back to the Component (`./src/prefabs/input.js`) and change the JSX so it looks like this:
 
 ```jsx
   jsx: (
@@ -262,8 +262,76 @@ If you drag the input Component on the canvas again and click it, you should see
   ),
 ```
 
-The placeholder attribute will now use the value of the option:
+The placeholder attribute will now use the value of the Option:
 
-![The input Component with the placeholder option.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_4.png)
+![The input Component with the placeholder Option.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_4.png)
+
+Leads to:
 
 ![The input Component on with placeholder.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_5.png)
+
+### Name
+
+Our input needs a name attribute in the context of a form. In `./src/prefabs/input.js`, add an Option, just like we did for placeholder:
+
+```jsx
+  // omitted for brevity
+        {
+          key: "name",
+          label: "Name",
+          type: "TEXT",
+          value: "",
+        },
+  // ...
+```
+
+Use the name Option value to set the name attribute in the Component (`./src/components/input.js`):
+
+```jsx
+    <input
+      type="text"
+      readOnly={B.env === 'dev'}
+      placeholder={options.placeholder}
+      name={options.name}
+    />
+```
+
+The effect of the name value is not immediately visible in the Application, but will come in handy later when we have to reference the input.
+
+### Label
+
+Let's add a label Option, so we can specify what our input field means. In `./src/prefabs/input.js`:
+
+```jsx
+  // omitted for brevity
+  structure: [
+    {
+      name: "Input",
+      options: [
+        {
+          key: "label",
+          label: "Label",
+          type: "TEXT",
+          value: "",
+        },
+      ],
+      descendants: [],
+    },
+  ],
+  // ...
+```
+
+Change the Component (`./src/components/input.js`) mark-up accordingly:
+
+```jsx
+    <label htmlFor={options.name}>
+      <span>{options.label}</span>
+      <input
+        type="text"
+        readOnly={B.env === 'dev'}
+        placeholder={options.placeholder}
+        id={options.label}
+        name={options.label}
+      />
+    </label>
+```

@@ -198,3 +198,7 @@ Load your Component Set into the Page Builder as described [here](https://github
 If all went well, you should be seeing something like this:
 
 ![The input Prefab on the canvas.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_1.png)
+
+After clicking the Play button, your Prefab will be rendered:
+
+![The input Prefab in the application.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_2.png)

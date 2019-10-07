@@ -10,8 +10,9 @@ To create our Component, we'll follow these steps:
 4. Add the Component to the Prefab.
 5. Allow the Component inside other Components.
 6. Test your Prefab.
-7. Add Component Options.
-8. Style the Component.
+7. Customize Component Page Builder behavior.
+8. Add Component Options.
+9. Style the Component.
 
 ## 1. Prepare the Prefab
 
@@ -177,7 +178,7 @@ Before we can use the Component inside the Page Builder, we'll need to specify w
   allowedTypes: [
     'INPUT',
   ],
-  // ommitted for brevity
+  // omitted for brevity
 }
 ```
 
@@ -193,12 +194,58 @@ $ bb components serve
 Serving "Your Awesome" Component Set at http://localhost:5001
 ```
 
-Load your Component Set into the Page Builder as described [here](https://github.com/bettyblocks/cli/wiki/Usage#preview-components-in-the-page-builder). After refreshing the page, the input Prefab should be available in the sidebar. Now drag a container Prefab onto the canvas, and add an input Prefab by dragging it onto the container.
+Load your Component Set into the Page Builder as described [here](https://github.com/bettyblocks/cli/wiki/Usage#preview-components-in-the-page-builder). After refreshing the page, the input Component should be available in the sidebar. Now drag a container Component onto the canvas, and add an input Component by dragging it onto the container.
 
 If all went well, you should be seeing something like this:
 
-![The input Prefab on the canvas.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_1.png)
+![The input Component on the canvas.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_1.png)
 
-After clicking the Play button, your Prefab will be rendered:
+After clicking the Play button, your Component will be rendered:
 
-![The input Prefab in the application.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_2.png)
+![The input Component in the application.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_2.png)
+
+## 7. Customize Component Page Builder behavior
+
+You might have noticed that you're able to type inside the input while designing your page, whereas you only want to enable this inside the actual Application you're building. Let's fix this inside the JSX of the input Component (`./src/components/input.js`) with the help of a [Component Helper](https://github.com/bettyblocks/cli/wiki/Component-Helpers):
+
+```jsx
+(() => ({
+  // omitted for brevity
+  jsx: <input type="text" readOnly={B.env === 'dev'} />
+}))();
+```
+
+What we're saying is that the input should be read-only when the Component is shown inside the Page Builder (as opposed to your Application).
+
+### 8. Add Component Options
+
+When we click the Component on the Page Builder canvas, the sidebar is empty. This is because we haven't added any Options.
+
+### Placeholder
+
+One thing we would like to make configurable is the placeholder text.
+
+Add an option to the Component Prefab (`./src/prefabs/input.js`) structure:
+
+```jsx
+  // omitted for brevity
+  structure: [
+    {
+      name: 'Input',
+      options: [
+        {
+          key: 'placeholder',
+          label: 'Placeholder',
+          type: 'TEXT',
+          value: '',
+        },
+      ],
+      descendants: [],
+    },
+  ],
+  // ...
+```
+
+If you drag the input Component on the canvas again and click it, you should see the placeholder option in the sidebar:
+
+![The input Component on the canvas.](https://github.com/bettyblocks/cli-wiki-images/raw/master/input_tut_3.png)

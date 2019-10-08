@@ -128,6 +128,7 @@ The component must contain a function exposing the following keys:
 - `data?` is `undefined`, or an object with two keys:
   - `results` contains a list with Model records, a Model record itself a key-value map from Property name to value.
   - `totalCount` contains the total number of Model records in the database.
+- `refetch?` is a function used to refetch the records.
 
 An example where we query a list of records using the `B.GetAll` component:
 
@@ -136,7 +137,7 @@ const { GetAll } = B;
 const { modelId } = options;
 
 <GetAll modelId={modelId}>
-  {({ loading, error, data }) => {
+  {({ loading, error, data, refetch }) => {
     if (loading) {
       return <span>Loading...</span>;
     }

@@ -29,45 +29,17 @@ The predefined `B.Link` Component creates a link to another Page.
 Render the link to the endpoint with the `B.Link` Component:
 
 ```jsx
+const { Link } = B;
+const { endpointId } = options;
+
 <div>
-  <B.Link to={url}>Link to a page</B.Link>
+  <Link endpointId={endpointId}>Link to a page</Link>
 </div>
 ```
 
 See [the React Router documentation on the Link component](https://github.com/ReactTraining/react-router/blob/master/packages/react-router-dom/docs/api/Link.md) for more information.
 
 B.Link is a `Component`.
-
-## B.getEndpoint()
-
-Use `B.getEndpoint` to get a Betty Blocks endpoint.
-
-Use an [Option](#options) of type `ENDPOINT` to allow the builder to select an Endpoint:
-
-```javascript
-{
-  label: 'Link to an endpoint',
-  key: 'endpointId',
-  value: null,
-  type: 'ENDPOINT'
-}
-```
-
-Pass the option value to `B.getEndpoint` to get the endpoint that can be used with the `B.Link` Component:
-
-```jsx
-const { getEndpoint, Link } = B;
-const { endpointId } = options;
-
-const endpoint = getEndpoint(endpointId);
-const endpointURL = endpoint ? endpoint.url : '';
-
-<div>
-  <Link to={endpointURL}>Link to a page</Link>
-</div>
-```
-
-B.getEndpoint has type `(id: string) => Endpoint`.
 
 ## B.getVariable()
 

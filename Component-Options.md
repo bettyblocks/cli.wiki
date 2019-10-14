@@ -1,73 +1,47 @@
-Component Options appear in the Page Builder sidebar when a Component has been selected on the canvas. Component Options are defined in the `options` of a Component Configuration. The following screenshot shows four Prefabs in the category `NAVIGATION` in the sidebar of the Page Builder.
+Component options appear in the sidebar of Page Builder when a component has been selected on the canvas. Component options can be defined in the prefab configuration of a component.
 
-![The options of the default data table.](https://github.com/bettyblocks/cli-wiki-images/raw/master/datatable_options.png)
+## Component option example
 
-## Type
+An example of a basic component option configuration is shown below:
 
-```typescript
-type Option = CustomOption | GenericOption | TextOption;
-
-// Prefab: Component Configuration: Component Option: Custom Option
-
-interface CustomOption {
-  configuration?: CustomOptionConfiguration;
-  key: string;
-  label: string;
-  type: 'CUSTOM';
-  value: any;
-}
-
-interface TextOption {
-  configuration?: TextOptionConfiguration;
-  key: string;
-  label: string;
-  type: 'TEXT';
-  value: string;
-}
-
-interface GenericOption {
-  key: string;
-  label: string;
-  type: GenericOptionType;
-  value: any;
+```javascript
+{
+  type: 'TEXT',
+  label: 'Title',
+  key: 'title',
+  value: 'Type your title here...'
 }
 ```
 
-## Keys
+## Component option fields
 
-The following keys are required:
+### Type
 
-### value
+The type of the option will configure what data type the option will accept and return. It also determines what visual interface will represent the option (textfield, checkbox, dropdown, etc.). In some cases the visual representation of the option can be configured.
 
-The default value of the Option.
+The type is one of Text, Number, Toggle, Color, Font, Size, Sizes, Endpoint, Model, Property, Properties, Filter, Variable or Custom. Subtypes include Multiline, Dropdown and Buttongroup.
 
-The value has `any` type.
+The type is a capitalized `string`.
 
-### label
+### Label
 
-The label shown in the Page Builder sidebar once the Component is selected.
-
-In the following screenshot option labels have been marked Betty red.
-
-![Option labels as they appear in the Page Builder sidebar, marked Betty red.](https://github.com/bettyblocks/cli-wiki-images/raw/master/option_name_highlighted.png)
+The label represents the option name shown in the sidebar of Page Builder once the component is selected.
 
 The label has type `string`.
 
-### key
+### Key
 
-The key referring to this Option inside a Component. For example, the value of the Option with key `titleText` will be available in a Betty Component as `options.titleText`.
+The key will refer to the option value inside a component. For example, the value of the option with key `title` will be available in a component as `options.title`.
 
 The key has type `string`.
 
-### type
+### Value
 
-The type of the Option. The type of the Option will configure what data type the Option will accept and return. Applications can show a different interface based on this type.
+The default value of the option.
 
-The type is one of Text, Number, Toggle, Color, Font, Size, Sizes, Endpoint, Model, Property, Properties, Filter, Variable or Custom. The type determines the kind of input used for the Option inside the Page Builder.
+The value has type `any`.
 
-## Examples
-
-### Setup CSS and theme styling helper
+## Setup CSS and theme styling helper
 
 ```javascript
 const style = new B.Styling(theme);
@@ -97,6 +71,8 @@ console.log(font, style.getFontFamily(font)); // Title3 Roboto, sans-serif
   }
 }))();
 ```
+
+# Reference
 
 ## Text
 

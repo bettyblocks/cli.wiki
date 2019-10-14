@@ -122,38 +122,20 @@ The type is an `array` of `objects` with a `name` and a `value`.
 
 Check the reference below for examples of these options.
 
-## Setup CSS and theme styling helper
+## Component option helper example
 
 ```javascript
 const style = new B.Styling(theme);
-console.log(size, style.getSpacing(size)); // M 0.5rem
-console.log(color, style.getColor(color)); // Primary rgba(63, 81, 181, 1)
-console.log(font, style.getFontFamily(font)); // Title3 Roboto, sans-serif
+console.log(size, '->', style.getSpacing(size)); // M -> 0.5rem
+console.log(color, '->', style.getColor(color)); // Primary -> rgba(63, 81, 181, 1)
+console.log(font, '->', style.getFontFamily(font)); // Title3 -> Roboto, sans-serif
 ```
 
-```javascript
-(() => ({
-  name: 'Custom',
-  icon: 'CustomIcon',
-  type: 'CUSTOM',
-  category: 'CUSTOM',
-  orientation: 'HORIZONTAL',
-  allowedTypes: [],
-  jsx: (() => {
-    return <section className={classes.root}>{options.content}</section>;
-  })(),
-  styles: B => theme => {
-    const style = new B.Styling(theme);
-    return {
-      root: {
-        color: ({ options: { color } }) => style.getColor(color)
-      }
-    };
-  }
-}))();
-```
+Check the 'Component option helper' section below for more detailed info.
 
-# Option reference
+## Option reference
+
+Overview of all the options.
 
 ## Text
 
@@ -636,3 +618,53 @@ Output: `'left'`;
 Type: `string`
 
 Output: `'€'`;
+
+## Component option helpers
+
+An option styling helper is available to automagically retrieve theme values from option data.
+
+### Setup styling helper and examples
+
+Setup of the style object and all possible methods.
+
+```javascript
+(() => ({
+  name: 'Custom',
+  icon: 'CustomIcon',
+  type: 'CUSTOM',
+  category: 'CUSTOM',
+  orientation: 'HORIZONTAL',
+  allowedTypes: [],
+  jsx: (() => {
+    return <section className={classes.root}>{options.content}</section>;
+  })(),
+  styles: B => theme => {
+    const style = new B.Styling(theme); // Setup of the style object
+    console.log(font, '->', style.getFont(font)); // Title1 -> { ... }
+    console.log(border, '->', style.getBorder(border)); // XS -> { ... }
+    return {
+      root: {
+        // Examples of all style getter methods
+        color: ({ options: { color } }) => style.getColor(color), // Primary -> rgba(63, 81, 181, 1)
+        margin: ({ options: { margin } }) => style.getSpacing(margin), // M -> 0.5rem
+        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Mobile'), // M -> 0.5rem
+        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Portrait'), // M -> 0.5rem
+        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Landscape'), // M -> 1rem
+        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Desktop'), // M -> 1rem
+        fontSize: ({ options: { font } }) => style.getFontSize(font), // Title3 -> 1.6875rem
+        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Mobile'), // Title3 -> 1.6875rem
+        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Portrait'), // Title3 -> 2.5rem
+        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Landscape'), // Title3 -> 2.75rem
+        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Desktop'), // Title3 -> 3rem
+        fontFamily: ({ options: { font } }) => style.getFontFamily(font), // Title3 -> Roboto, sans-serif
+        fontWeight: ({ options: { font } }) => style.getFontWeight(font), // Title3 -> 400
+        textTransform: ({ options: { font } }) => style.getTextTransform(font), // Title3 -> inherit
+        letterSpacing: ({ options: { font } }) => style.getLetterSpacing(font), // Title3 -> normal
+        borderSize: ({ options: { border } }) => style.getBorderSize(border), // M -> 0.125rem
+        borderRadius: ({ options: { border } }) => style.getBorderRadius(border), // M -> 0.125rem
+        width: ({ options: { icon } }) => style.getIconSize(icon), // M -> 3rem
+      }
+    };
+  }
+}))();
+```

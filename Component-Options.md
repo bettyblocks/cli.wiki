@@ -19,7 +19,7 @@ An example of a basic component option configuration is shown below:
 
 The type of the option will configure what data type the option will accept and return. It also determines what visual interface will represent the option (textfield, checkbox, dropdown, etc.). In some cases the visual representation of the option can be configured.
 
-The type is one of Text, Number, Toggle, Color, Font, Size, Sizes, Endpoint, Model, Property, Properties, Filter, Variable or Custom. Subtypes include Multiline, Dropdown and Buttongroup.
+The type is one of `TEXT`, `NUMBER`, `TOGGLE`, `COLOR`, `FONT`, `SIZE`, `SIZES`, `ENDPOINT`, `MODEL`, `PROPERTY`, `PROPERTIES`, `FILTER`, `VARIABLE` or `CUSTOM`. Subtypes include `MULTILINE`, `UNIT`, `DROPDOWN` and `BUTTONGROUP`.
 
 The type is a capitalized `string`.
 
@@ -162,7 +162,7 @@ Type: `string`
 
 Output: `Primary`
 
-Values:
+Definitions:
 
 ```javascript
 enum Style {
@@ -208,7 +208,7 @@ Type: `string`
 
 Output: `'Title3'`
 
-Values:
+Definitions:
 
 ```javascript
 enum Font {
@@ -267,7 +267,7 @@ Type: `string`
 
 Output: `'M'`
 
-Values:
+Definitions:
 
 ```javascript
 enum Magnitude {
@@ -283,7 +283,23 @@ Helper:
 
 ```javascript
 {
-  marginTop: ({ options: { size } }) => style.getSpacing(size)
+  margin: ({ options: { size } }) => style.getSpacing(size),
+  [`@media ${B.mediaMinWidth(480)}`]: {
+    fontSize: ({ options: { size } }) =>
+      style.getSpacing(size, 'Mobile')
+  },
+  [`@media ${B.mediaMinWidth(768)}`]: {
+    fontSize: ({ options: { size } }) =>
+      style.getSpacing(size, 'Portrait')
+  },
+  [`@media ${B.mediaMinWidth(1024)}`]: {
+    fontSize: ({ options: { size } }) =>
+      style.getSpacing(size, 'Landscape')
+  },
+  [`@media ${B.mediaMinWidth(1200)}`]: {
+    fontSize: ({ options: { size } }) =>
+      style.getSpacing(size, 'Desktop')
+  }
 }
 ```
 
@@ -337,14 +353,6 @@ Type: `string`
 
 Output: `'100%'`
 
-Helper:
-
-```javascript
-  {
-    width: ({ options: { width } }) => style.getSpacing(width)
-  }
-```
-
 ## Endpoint
 
 ![Endpoint option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/endpoint.jpg)
@@ -362,7 +370,7 @@ Type: `string`
 
 Output: `'381489cd23174a5d80dfc620628d68fc'`
 
-Value: `type id = string`
+Definitions: `type id = string`
 
 ## Model
 
@@ -381,7 +389,7 @@ Type: `string`
 
 Output: `'917e332a484249348d2dabadfc1506bf'`
 
-Value: `type id = string`
+Definitions: `type id = string`
 
 ## Property
 
@@ -403,7 +411,7 @@ Type: `string`
 
 Output: `'76c42fd76fa74227af392bdd6c7906e5'`
 
-Value: `type id = string`
+Definitions: `type id = string`
 
 ## Properties
 
@@ -425,7 +433,7 @@ Type: `Array<string>`
 
 Output: `'76c42fd76fa74227af392bdd6c7906e5'`
 
-Value: `type id = string`
+Definitions: `type id = string`
 
 ## Filter
 
@@ -447,7 +455,7 @@ Type: `[id, string, string]`
 
 Output: `['097941e0b9894decb9e19f0e336632b9', 'eq', 'green']`
 
-Value: `type id = string`
+Definitions: `type id = string`
 
 ## Variable
 
@@ -469,7 +477,7 @@ Type: `Array<Variable|string>`
 
 Output: `['Prefix text', { type: 'PROPERTY', id: '3b23a74b4fdf47d090ec2fb5d7128c76' }, 'Postfix text']`
 
-Value:
+Definitions:
 
 ```javascript
 interface Variable {

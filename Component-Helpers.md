@@ -207,6 +207,34 @@ const { propertyId } = options;
 return <Property id={propertyId} /> // will return 'Betty'
 ```
 
+## <B.Text>
+
+Use the `B.Text` component to interpolate properties with text when in the scope of the `B.GetOne` component. You can directly pass the component the value of a `VARIABLE` option.
+
+```jsx
+// A parent component
+const { GetOne } = B;
+const { modelId } = options;
+
+return (
+  <GetOne modelId={modelId} byId={1}>
+    {({ loading, error, data }) => {
+      if (error || loading) {
+        return null;
+      }
+
+      return children;
+    }}
+  </GetOne>
+)
+
+// A child component
+const { Text } = B;
+const { textAndProperties } = options;
+
+return <Text value={textAndProperties} />
+```
+
 ## <B.Children>
 
 The `B.Children` component can be used to pass values as props down to its children. See the following example:

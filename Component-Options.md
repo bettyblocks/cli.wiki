@@ -41,6 +41,87 @@ The default value of the option.
 
 The value has type `any`.
 
+## Advanced configuration
+
+Advanced configuration can be placed in a configuration object inside the option config:
+
+```javascript
+{
+  type: 'TEXT',
+  label: 'Content',
+  key: 'content',
+  value: 'Type your content here...',
+  configuration: {
+    as: 'MULTILINE'
+  }
+}
+```
+
+```javascript
+{
+  type: 'PROPERTY',
+  label: 'Property',
+  key: 'property',
+  value: '',
+  configuration: {
+    dependsOn: 'model'
+  }
+}
+```
+
+```javascript
+{
+  type: 'CUSTOM',
+  label: 'Currency',
+  key: 'currency',
+  value: '€',
+  configuration: {
+    as: 'BUTTONGROUP',
+    dataType: 'string',
+    allowedInput: [
+      {
+        name: 'Euro',
+        value: '€'
+      },
+      {
+        name: 'Pound',
+        value: '£'
+      },
+      {
+        name: 'Dollar',
+        value: '$'
+      }
+    ]
+  }
+}
+```
+
+### As
+
+The `As` field will render an alternative visual representation of the option. Text can be rendered multiline, size as a unit and custom options as a dropdown or buttongroup.
+
+The type is `string`.
+
+### DependsOn
+
+Configure this field if the option depends on another option. This option is needed to define a model for the property, properties, filter and variable options.
+
+The type is `string`.
+
+### DataType
+
+Output type of a custom option.
+
+The type is `string`.
+
+### AllowedInput
+
+The possible values for a custom option.
+
+The type is an `array` of `objects` with a `name` and a `value`.
+
+Check the reference below for examples of these options.
+
 ## Setup CSS and theme styling helper
 
 ```javascript
@@ -72,7 +153,7 @@ console.log(font, style.getFontFamily(font)); // Title3 Roboto, sans-serif
 }))();
 ```
 
-# Reference
+# Option reference
 
 ## Text
 

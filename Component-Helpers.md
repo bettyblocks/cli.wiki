@@ -248,7 +248,7 @@ const [state, setState] = useState(false);
   {children}
 </Children>
 
-// A child component
+// Direct child component
 const { setState } = parent;
 
 return <button type="button" onClick={() => setState(true)} />
@@ -257,7 +257,7 @@ return <button type="button" onClick={() => setState(true)} />
 `B.Children` also adds an index prop to its direct childern, e.g.:
 
 ```jsx
-// A child component
+// Direct child component
 return <span>{index}<span>
 ```
 

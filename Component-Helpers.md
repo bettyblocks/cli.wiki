@@ -235,6 +235,17 @@ const { textAndProperties } = options;
 return <Text value={textAndProperties} />
 ```
 
+## useText()
+
+Use the `useText` hook to access text from a `VARIABLE` option directly:
+
+```jsx
+const { textAndProperties } = options;
+const text = useText(textAndProperties);
+
+return <input value={text} />
+```
+
 ## <B.Children>
 
 The `B.Children` component can be used to pass values as props down to its children. See the following example:

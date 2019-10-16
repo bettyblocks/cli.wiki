@@ -9,3 +9,21 @@ You need to rebuild your Component Set with `bb components build`, or better yet
 ## How do I link to another Page in my Application?
 
 For now, see [the B.Link Component](https://github.com/bettyblocks/cli/wiki/Component-Helpers#blink). More detailed instructions are coming soon.
+
+## How can I see which version I'm on?
+
+In your shell:
+
+```bash
+$ bb --version
+22.28.1
+```
+
+## How do I upgrade the CLI to the most version?
+
+In your shell:
+
+```bash
+$ yarn global upgrade @betty-blocks/cli
+...
+```

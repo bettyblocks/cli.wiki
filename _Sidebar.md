@@ -11,5 +11,6 @@
 * [Tutorials](https://github.com/bettyblocks/cli/wiki/Tutorials)
   * [Input Component](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Component)
   * [Using external JavaScript libraries](https://github.com/bettyblocks/cli/wiki/Tutorial:-Using-external-JavaScript-libraries)
+  * [Protect your data](https://github.com/bettyblocks/cli/wiki/Tutorial:-Protect-your-data)
 * [FAQ](https://github.com/bettyblocks/cli/wiki/FAQ)
 * [Types](https://github.com/bettyblocks/cli/wiki/Types)

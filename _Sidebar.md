@@ -1,3 +1,5 @@
+### Table of contents
+
 * [Home](https://github.com/bettyblocks/cli/wiki)
 * [Usage](https://github.com/bettyblocks/cli/wiki/Usage)
 * [Core Concepts](https://github.com/bettyblocks/cli/wiki/Core-Concepts)

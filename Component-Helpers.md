@@ -95,7 +95,7 @@ Use the `B.GetAll` component to retrieve a list of Betty Blocks records. To quer
 
 - `modelId`: the id of a Betty Blocks model
 - `skip`: the offset of the records to be fetched, defaults to 0
-- `take` the amount of records to be fetched per page (max 50), defaults to 50
+- `take`: the amount of records to be fetched per page (max 50), defaults to 50
 
 The component must contain a function exposing the following keys:
 

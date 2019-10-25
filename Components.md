@@ -8,7 +8,7 @@ interface ComponentStructure {
   jsx: JSX.Element;
   name: string;
   orientation: Orientation;
-  styles: B => Theme => Styles;
+  styles: B => Styles;
   type: string;
 }
 ```
@@ -29,7 +29,7 @@ This example configures a heading Component:
         <h1 className={classes.heading}>{options.text}</h1>
       </div>
     ),
-    styles: B => theme => ({
+    styles: B => ({
       heading: {
         color: '#E9004C',
       },
@@ -80,4 +80,4 @@ Jsx has type `JSX.Element`.
 
 The styles scoped to the Component. See [CSS in JS](https://cssinjs.org/) to learn more about the framework.
 
-Styles has type `B => Theme => Styles`.
+Styles has type `B => Styles`.

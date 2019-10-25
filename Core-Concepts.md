@@ -42,20 +42,6 @@ The keys we define in our styles object will be translated to classes. These cla
 
 If you want to read more on how to use styles, see [the JSS documentation](https://cssinjs.org/jss-syntax).
 
-## Theme
-
-Adding theme support to your Components is a good practice. By doing this you allow the user to change the appearance of all Components used in the application at once. Themes are a safe and predictable way to apply global styling to your application. A theme variable can be applied by using the theme object inside of the styles:
-
-```javascript
-{
-  heading: {
-    color: theme.colors.default
-  }
-}
-```
-
-See the [default theme](#default-theme) to see the keys you can use.
-
 ## Options
 
 Sometimes you want parts of your Components to be configurable by the no-code developer. You can leverage the Betty Blocks platform by using Options. Options will be visible in the Page Builder sidebar on Component selection, and can be used to configure all sorts of things. When building a heading Component, it makes sense to make the text configurable:

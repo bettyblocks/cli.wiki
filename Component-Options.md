@@ -151,10 +151,10 @@ Check the reference below for examples of these options.
 ## Component option helper example
 
 ```javascript
-const style = new B.Styling(theme);
-console.log(size, '->', style.getSpacing(size)); // M -> 0.5rem
-console.log(color, '->', style.getColor(color)); // Primary -> rgba(63, 81, 181, 1)
-console.log(font, '->', style.getFontFamily(font)); // Title3 -> Roboto, sans-serif
+const { theme } = B;
+console.log(size, '->', theme.getSpacing(size)); // M -> 0.5rem
+console.log(color, '->', theme.getColor(color)); // Primary -> rgba(63, 81, 181, 1)
+console.log(font, '->', theme.getFontFamily(font)); // Title3 -> Roboto, sans-serif
 ```
 
 Check the 'Component option helper' section below for more detailed info.
@@ -276,7 +276,7 @@ Helper:
 
 ```javascript
 {
-  color: ({ options: { color } }) => style.getColor(color)
+  color: ({ options: { color } }) => theme.getColor(color)
 }
 ```
 
@@ -316,25 +316,25 @@ Helpers:
 
 ```javascript
 {
-  fontFamily: ({ options: { font } }) => style.getFontFamily(font),
-  fontSize: ({ options: { font } }) => style.getFontSize(font),
-  textTransform: ({ options: { font } }) => style.getTextTransform(font),
-  letterSpacing: ({ options: { font } }) => style.getLetterSpacing(font),
+  fontFamily: ({ options: { font } }) => theme.getFontFamily(font),
+  fontSize: ({ options: { font } }) => theme.getFontSize(font),
+  textTransform: ({ options: { font } }) => theme.getTextTransform(font),
+  letterSpacing: ({ options: { font } }) => theme.getLetterSpacing(font),
   [`@media ${B.mediaMinWidth(480)}`]: {
     fontSize: ({ options: { font } }) =>
-      style.getFontSize(font, 'Mobile')
+      theme.getFontSize(font, 'Mobile')
   },
   [`@media ${B.mediaMinWidth(768)}`]: {
     fontSize: ({ options: { font } }) =>
-      style.getFontSize(font, 'Portrait')
+      theme.getFontSize(font, 'Portrait')
   },
   [`@media ${B.mediaMinWidth(1024)}`]: {
     fontSize: ({ options: { font } }) =>
-      style.getFontSize(font, 'Landscape')
+      theme.getFontSize(font, 'Landscape')
   },
   [`@media ${B.mediaMinWidth(1200)}`]: {
     fontSize: ({ options: { font } }) =>
-      style.getFontSize(font, 'Desktop')
+      theme.getFontSize(font, 'Desktop')
   }
 }
 ```
@@ -372,22 +372,22 @@ Helper:
 
 ```javascript
 {
-  margin: ({ options: { size } }) => style.getSpacing(size),
+  margin: ({ options: { size } }) => theme.getSpacing(size),
   [`@media ${B.mediaMinWidth(480)}`]: {
     fontSize: ({ options: { size } }) =>
-      style.getSpacing(size, 'Mobile')
+      theme.getSpacing(size, 'Mobile')
   },
   [`@media ${B.mediaMinWidth(768)}`]: {
     fontSize: ({ options: { size } }) =>
-      style.getSpacing(size, 'Portrait')
+      theme.getSpacing(size, 'Portrait')
   },
   [`@media ${B.mediaMinWidth(1024)}`]: {
     fontSize: ({ options: { size } }) =>
-      style.getSpacing(size, 'Landscape')
+      theme.getSpacing(size, 'Landscape')
   },
   [`@media ${B.mediaMinWidth(1200)}`]: {
     fontSize: ({ options: { size } }) =>
-      style.getSpacing(size, 'Desktop')
+      theme.getSpacing(size, 'Desktop')
   }
 }
 ```
@@ -413,7 +413,7 @@ Helper:
 
 ```javascript
 const convertSizes = sizes =>
-  sizes.map(size => style.getSpacing(size)).join(' ');
+  sizes.map(size => theme.getSpacing(size)).join(' ');
 ```
 
 ```javascript
@@ -664,31 +664,31 @@ Setup of the style object and all possible methods.
   jsx: (() => {
     return <section className={classes.root}>{options.content}</section>;
   })(),
-  styles: B => theme => {
-    const style = new B.Styling(theme); // Setup of the style object
-    console.log(font, '->', style.getFont(font)); // Title1 -> { ... }
-    console.log(border, '->', style.getBorder(border)); // XS -> { ... }
+  styles: B => {
+    const { theme } = B // Get theme object
+    console.log(font, '->', theme.getFont(font)); // Title1 -> { ... }
+    console.log(border, '->', theme.getBorder(border)); // XS -> { ... }
     return {
       root: {
         // Examples of all style getter methods
-        color: ({ options: { color } }) => style.getColor(color), // Primary -> rgba(63, 81, 181, 1)
-        margin: ({ options: { margin } }) => style.getSpacing(margin), // M -> 0.5rem
-        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Mobile'), // M -> 0.5rem
-        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Portrait'), // M -> 0.5rem
-        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Landscape'), // M -> 1rem
-        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Desktop'), // M -> 1rem
-        fontSize: ({ options: { font } }) => style.getFontSize(font), // Title3 -> 1.6875rem
-        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Mobile'), // Title3 -> 1.6875rem
-        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Portrait'), // Title3 -> 2.5rem
-        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Landscape'), // Title3 -> 2.75rem
-        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Desktop'), // Title3 -> 3rem
-        fontFamily: ({ options: { font } }) => style.getFontFamily(font), // Title3 -> Roboto, sans-serif
-        fontWeight: ({ options: { font } }) => style.getFontWeight(font), // Title3 -> 400
-        textTransform: ({ options: { font } }) => style.getTextTransform(font), // Title3 -> inherit
-        letterSpacing: ({ options: { font } }) => style.getLetterSpacing(font), // Title3 -> normal
-        borderSize: ({ options: { border } }) => style.getBorderSize(border), // M -> 0.125rem
-        borderRadius: ({ options: { border } }) => style.getBorderRadius(border), // M -> 0.125rem
-        width: ({ options: { icon } }) => style.getIconSize(icon), // M -> 3rem
+        color: ({ options: { color } }) => theme.getColor(color), // Primary -> rgba(63, 81, 181, 1)
+        margin: ({ options: { margin } }) => theme.getSpacing(margin), // M -> 0.5rem
+        margin: ({ options: { margin } }) => theme.getSpacing(margin, 'Mobile'), // M -> 0.5rem
+        margin: ({ options: { margin } }) => theme.getSpacing(margin, 'Portrait'), // M -> 0.5rem
+        margin: ({ options: { margin } }) => theme.getSpacing(margin, 'Landscape'), // M -> 1rem
+        margin: ({ options: { margin } }) => theme.getSpacing(margin, 'Desktop'), // M -> 1rem
+        fontSize: ({ options: { font } }) => theme.getFontSize(font), // Title3 -> 1.6875rem
+        fontSize: ({ options: { font } }) => theme.getFontSize(font, 'Mobile'), // Title3 -> 1.6875rem
+        fontSize: ({ options: { font } }) => theme.getFontSize(font, 'Portrait'), // Title3 -> 2.5rem
+        fontSize: ({ options: { font } }) => theme.getFontSize(font, 'Landscape'), // Title3 -> 2.75rem
+        fontSize: ({ options: { font } }) => theme.getFontSize(font, 'Desktop'), // Title3 -> 3rem
+        fontFamily: ({ options: { font } }) => theme.getFontFamily(font), // Title3 -> Roboto, sans-serif
+        fontWeight: ({ options: { font } }) => theme.getFontWeight(font), // Title3 -> 400
+        textTransform: ({ options: { font } }) => theme.getTextTransform(font), // Title3 -> inherit
+        letterSpacing: ({ options: { font } }) => theme.getLetterSpacing(font), // Title3 -> normal
+        borderSize: ({ options: { border } }) => theme.getBorderSize(border), // M -> 0.125rem
+        borderRadius: ({ options: { border } }) => theme.getBorderRadius(border), // M -> 0.125rem
+        width: ({ options: { icon } }) => theme.getIconSize(icon), // M -> 3rem
       }
     };
   }

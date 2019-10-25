@@ -91,7 +91,11 @@ interface Property {
 
 ## <B.GetAll>
 
-Use the `B.GetAll` component to retrieve a list of Betty Blocks records. To query your data, you will need to provide a model ID.
+Use the `B.GetAll` component to retrieve a list of Betty Blocks records. To query your data, you will need to provide the following props:
+
+- `modelId`: the id of a Betty Blocks model
+- `skip`: the offset of the records to be fetched, defaults to 0
+- `take`: the amount of records to be fetched per page (max 50), defaults to 50
 
 The component must contain a function exposing the following keys:
 
@@ -108,7 +112,7 @@ An example where we query a list of records using the `B.GetAll` component:
 const { GetAll } = B;
 const { modelId } = options;
 
-<GetAll modelId={modelId}>
+<GetAll modelId={modelId} skip={0} take={15}>
   {({ loading, error, data, refetch }) => {
     if (loading) {
       return <span>Loading...</span>;

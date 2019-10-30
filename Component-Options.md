@@ -148,17 +148,6 @@ The type is an `array` of `objects` with a `name` and a `value`.
 
 Check the reference below for examples of these options.
 
-## Component option helper example
-
-```javascript
-const { theme } = B;
-console.log(size, '->', theme.getSpacing(size)); // M -> 0.5rem
-console.log(color, '->', theme.getColor(color)); // Primary -> rgba(63, 81, 181, 1)
-console.log(font, '->', theme.getFontFamily(font)); // Title3 -> Roboto, sans-serif
-```
-
-Check the 'Component option helper' section below for more detailed info.
-
 ## Option reference
 
 Overview of all the options.

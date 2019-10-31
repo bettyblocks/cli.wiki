@@ -654,7 +654,7 @@ Setup of the style object and all possible methods.
     return <section className={classes.root}>{options.content}</section>;
   })(),
   styles: B => theme => {
-    const style = new B.styling(theme);
+    const style = new B.Styling(theme);
 
     return {
       root: {

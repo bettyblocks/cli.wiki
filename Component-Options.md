@@ -653,31 +653,30 @@ Setup of the style object and all possible methods.
   jsx: (() => {
     return <section className={classes.root}>{options.content}</section>;
   })(),
-  styles: B => {
-    const { theme } = B // Get theme object
-    console.log(font, '->', theme.getFont(font)); // Title1 -> { ... }
-    console.log(border, '->', theme.getBorder(border)); // XS -> { ... }
+  styles: B => theme => {
+    const style = new B.styling(theme);
+
     return {
       root: {
         // Examples of all style getter methods
-        color: ({ options: { color } }) => theme.getColor(color), // Primary -> rgba(63, 81, 181, 1)
-        margin: ({ options: { margin } }) => theme.getSpacing(margin), // M -> 0.5rem
-        margin: ({ options: { margin } }) => theme.getSpacing(margin, 'Mobile'), // M -> 0.5rem
-        margin: ({ options: { margin } }) => theme.getSpacing(margin, 'Portrait'), // M -> 0.5rem
-        margin: ({ options: { margin } }) => theme.getSpacing(margin, 'Landscape'), // M -> 1rem
-        margin: ({ options: { margin } }) => theme.getSpacing(margin, 'Desktop'), // M -> 1rem
-        fontSize: ({ options: { font } }) => theme.getFontSize(font), // Title3 -> 1.6875rem
-        fontSize: ({ options: { font } }) => theme.getFontSize(font, 'Mobile'), // Title3 -> 1.6875rem
-        fontSize: ({ options: { font } }) => theme.getFontSize(font, 'Portrait'), // Title3 -> 2.5rem
-        fontSize: ({ options: { font } }) => theme.getFontSize(font, 'Landscape'), // Title3 -> 2.75rem
-        fontSize: ({ options: { font } }) => theme.getFontSize(font, 'Desktop'), // Title3 -> 3rem
-        fontFamily: ({ options: { font } }) => theme.getFontFamily(font), // Title3 -> Roboto, sans-serif
-        fontWeight: ({ options: { font } }) => theme.getFontWeight(font), // Title3 -> 400
-        textTransform: ({ options: { font } }) => theme.getTextTransform(font), // Title3 -> inherit
-        letterSpacing: ({ options: { font } }) => theme.getLetterSpacing(font), // Title3 -> normal
-        borderSize: ({ options: { border } }) => theme.getBorderSize(border), // M -> 0.125rem
-        borderRadius: ({ options: { border } }) => theme.getBorderRadius(border), // M -> 0.125rem
-        width: ({ options: { icon } }) => theme.getIconSize(icon), // M -> 3rem
+        color: ({ options: { color } }) => style.getColor(color), // Primary -> rgba(63, 81, 181, 1)
+        margin: ({ options: { margin } }) => style.getSpacing(margin), // M -> 0.5rem
+        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Mobile'), // M -> 0.5rem
+        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Portrait'), // M -> 0.5rem
+        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Landscape'), // M -> 1rem
+        margin: ({ options: { margin } }) => style.getSpacing(margin, 'Desktop'), // M -> 1rem
+        fontSize: ({ options: { font } }) => style.getFontSize(font), // Title3 -> 1.6875rem
+        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Mobile'), // Title3 -> 1.6875rem
+        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Portrait'), // Title3 -> 2.5rem
+        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Landscape'), // Title3 -> 2.75rem
+        fontSize: ({ options: { font } }) => style.getFontSize(font, 'Desktop'), // Title3 -> 3rem
+        fontFamily: ({ options: { font } }) => style.getFontFamily(font), // Title3 -> Roboto, sans-serif
+        fontWeight: ({ options: { font } }) => style.getFontWeight(font), // Title3 -> 400
+        textTransform: ({ options: { font } }) => style.getTextTransform(font), // Title3 -> inherit
+        letterSpacing: ({ options: { font } }) => style.getLetterSpacing(font), // Title3 -> normal
+        borderSize: ({ options: { border } }) => style.getBorderSize(border), // M -> 0.125rem
+        borderRadius: ({ options: { border } }) => style.getBorderRadius(border), // M -> 0.125rem
+        width: ({ options: { icon } }) => style.getIconSize(icon), // M -> 3rem
       }
     };
   }

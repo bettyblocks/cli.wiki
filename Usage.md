@@ -57,7 +57,7 @@ $ bb components preview
 2. Navigate to the page settings tab.
 3. Open `advanced`.
 4. Paste your Component Set URL in the input field.
-5. Reload the page. Now your Components are loaded in the sidebar.
+5. Click `Save` and reload the page. Now your Components are loaded in the sidebar.
 
 ![Setting up.](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/setting_up.png)
 

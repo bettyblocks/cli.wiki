@@ -265,7 +265,7 @@ Helper:
 
 ```javascript
 {
-  color: ({ options: { color } }) => theme.getColor(color)
+  color: ({ options: { color } }) => style.getColor(color)
 }
 ```
 
@@ -305,25 +305,25 @@ Helpers:
 
 ```javascript
 {
-  fontFamily: ({ options: { font } }) => theme.getFontFamily(font),
-  fontSize: ({ options: { font } }) => theme.getFontSize(font),
-  textTransform: ({ options: { font } }) => theme.getTextTransform(font),
-  letterSpacing: ({ options: { font } }) => theme.getLetterSpacing(font),
+  fontFamily: ({ options: { font } }) => style.getFontFamily(font),
+  fontSize: ({ options: { font } }) => style.getFontSize(font),
+  textTransform: ({ options: { font } }) => style.getTextTransform(font),
+  letterSpacing: ({ options: { font } }) => style.getLetterSpacing(font),
   [`@media ${B.mediaMinWidth(480)}`]: {
     fontSize: ({ options: { font } }) =>
-      theme.getFontSize(font, 'Mobile')
+      style.getFontSize(font, 'Mobile')
   },
   [`@media ${B.mediaMinWidth(768)}`]: {
     fontSize: ({ options: { font } }) =>
-      theme.getFontSize(font, 'Portrait')
+      style.getFontSize(font, 'Portrait')
   },
   [`@media ${B.mediaMinWidth(1024)}`]: {
     fontSize: ({ options: { font } }) =>
-      theme.getFontSize(font, 'Landscape')
+      style.getFontSize(font, 'Landscape')
   },
   [`@media ${B.mediaMinWidth(1200)}`]: {
     fontSize: ({ options: { font } }) =>
-      theme.getFontSize(font, 'Desktop')
+      style.getFontSize(font, 'Desktop')
   }
 }
 ```
@@ -361,22 +361,22 @@ Helper:
 
 ```javascript
 {
-  margin: ({ options: { size } }) => theme.getSpacing(size),
+  margin: ({ options: { size } }) => style.getSpacing(size),
   [`@media ${B.mediaMinWidth(480)}`]: {
     fontSize: ({ options: { size } }) =>
-      theme.getSpacing(size, 'Mobile')
+      style.getSpacing(size, 'Mobile')
   },
   [`@media ${B.mediaMinWidth(768)}`]: {
     fontSize: ({ options: { size } }) =>
-      theme.getSpacing(size, 'Portrait')
+      style.getSpacing(size, 'Portrait')
   },
   [`@media ${B.mediaMinWidth(1024)}`]: {
     fontSize: ({ options: { size } }) =>
-      theme.getSpacing(size, 'Landscape')
+      style.getSpacing(size, 'Landscape')
   },
   [`@media ${B.mediaMinWidth(1200)}`]: {
     fontSize: ({ options: { size } }) =>
-      theme.getSpacing(size, 'Desktop')
+      style.getSpacing(size, 'Desktop')
   }
 }
 ```
@@ -402,7 +402,7 @@ Helper:
 
 ```javascript
 const convertSizes = sizes =>
-  sizes.map(size => theme.getSpacing(size)).join(' ');
+  sizes.map(size => style.getSpacing(size)).join(' ');
 ```
 
 ```javascript

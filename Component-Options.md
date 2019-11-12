@@ -1,28 +1,29 @@
 ## Contents
 
-- [Component option example](#component-option-example)  
-- [Component option fields](#component-option-fields)  
-- [Advanced configuration](#advanced-configuration)  
-- [Component option helper example](#component-option-helper-example)  
-- [Option reference](#option-reference)  
-- [Text](#text)  
-- [Multiline](#multiline)  
-- [Number](#number)  
-- [Toggle](#toggle)  
-- [Color](#color)  
-- [Font](#font)  
-- [Size](#size)  
-- [Sizes](#sizes)  
-- [Unit](#unit)  
-- [Endpoint](#endpoint)  
-- [Model](#model)  
-- [Property](#property)  
-- [Properties](#properties)  
-- [Filter](#filter)  
-- [Variable](#variable)  
-- [Custom Dropdown](#custom-dropdown)  
-- [Custom Buttongroup](#custom-buttongroup)  
-- [Component option helpers](#component-option-helpers)  
+- [Component option example](#component-option-example)
+- [Component option fields](#component-option-fields)
+- [Advanced configuration](#advanced-configuration)
+- [Component option helper example](#component-option-helper-example)
+- [Option reference](#option-reference)
+  - [Text](#text)
+  - [Multiline](#multiline)
+  - [Number](#number)
+  - [Toggle](#toggle)
+  - [Color](#color)
+  - [Font](#font)
+  - [Size](#size)
+  - [Sizes](#sizes)
+  - [Unit](#unit)
+  - [Endpoint](#endpoint)
+  - [Model](#model)
+  - [Property](#property)
+  - [Properties](#properties)
+  - [Filter](#filter)
+  - [Variable](#variable)
+  - [Theme](#theme)
+  - [Custom Dropdown](#custom-dropdown)
+  - [Custom Buttongroup](#custom-buttongroup)
+  - [Component option helpers](#component-option-helpers)
 
 Component options appear in the sidebar of Page Builder when a component has been selected on the canvas. Component options can be defined in the prefab configuration of a component.
 
@@ -45,7 +46,7 @@ An example of a basic component option configuration is shown below:
 
 The type of the option will configure what data type the option will accept and return. It also determines what visual interface will represent the option (textfield, checkbox, dropdown, etc.). In some cases the visual representation of the option can be configured.
 
-The type is one of `TEXT`, `NUMBER`, `TOGGLE`, `COLOR`, `FONT`, `SIZE`, `SIZES`, `ENDPOINT`, `MODEL`, `PROPERTY`, `PROPERTIES`, `FILTER`, `VARIABLE` or `CUSTOM`. Subtypes include `MULTILINE`, `UNIT`, `DROPDOWN` and `BUTTONGROUP`.
+The type is one of `TEXT`, `NUMBER`, `TOGGLE`, `COLOR`, `FONT`, `SIZE`, `SIZES`, `ENDPOINT`, `MODEL`, `PROPERTY`, `PROPERTIES`, `FILTER`, `VARIABLE` `THEME` or `CUSTOM`. Subtypes include `MULTILINE`, `UNIT`, `DROPDOWN` and `BUTTONGROUP`.
 
 The type is a capitalized `string`.
 
@@ -596,6 +597,26 @@ interface Variable {
   id: string;
 }
 ```
+
+## Theme
+
+![Theme option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/theme.png)
+
+```javascript
+{
+  type: 'THEME',
+  label: 'Style',
+  key: 'style',
+  value: 'primary',
+  configuration: {
+    component: 'button'
+  }
+}
+```
+
+Type: `String<primary|secondary>`
+
+Output: `'primary'`
 
 ## Custom Dropdown
 

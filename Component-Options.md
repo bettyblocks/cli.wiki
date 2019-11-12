@@ -78,7 +78,8 @@ Advanced configuration can be placed in a configuration object inside the option
   key: 'content',
   value: 'Type your content here...',
   configuration: {
-    as: 'MULTILINE'
+    as: 'MULTILINE',
+    placeholder: 'Mobile number or email',
   }
 }
 ```
@@ -124,7 +125,7 @@ Advanced configuration can be placed in a configuration object inside the option
 
 ### As
 
-The `As` field will render an alternative visual representation of the option. Text can be rendered multiline, size as a unit and custom options as a dropdown or buttongroup.
+The `As` field will render an alternative visual representation of the option. Text and variable can be rendered multiline, size as a unit and custom options as a dropdown or buttongroup.
 
 The type is `string`.
 
@@ -147,6 +148,12 @@ The possible values for a custom option.
 The type is an `array` of `objects` with a `name` and a `value`.
 
 Check the reference below for examples of these options.
+
+### Placeholder
+
+The `Placeholder` field will render a placeholder in the text and variable option as shown in the sidebar. Placeholders can be used for specifying a short hint that describes the expected value.
+
+The type is `string`.
 
 ## Option reference
 

@@ -45,11 +45,16 @@ Serving "hello-world" component set at http://localhost:5001
 ### Preview Components locally
 
 // @TODO: The preview is not part of the CLI yet
+-->
+
+### Preview components in the Preview application
 
 ```bash
 $ bb components preview
 ```
--->
+You can now open the application by heading to `localhost:3001` in your web browser.
+This application will render the component set served on `localhost:5001`, the same way the Page Builder would do. 
+To view the latest changes to your component simply refresh the page.
 
 ### Preview Components in the Page Builder
 

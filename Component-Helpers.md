@@ -128,7 +128,7 @@ const { modelId } = options;
       <div>
         <p>There are {totalCount} records.</p>
         <ul>
-          results.map(row => <li key={row.id}>{row.name}</li>);
+          {results.map(row => <li key={row.id}>{row.name}</li>)}
         </ul>
       </div>
     );

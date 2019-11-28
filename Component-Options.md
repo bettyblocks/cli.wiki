@@ -123,6 +123,23 @@ Advanced configuration can be placed in a configuration object inside the option
 }
 ```
 
+```javascript
+{
+  type: 'ENDPOINT',
+  label: 'Page',
+  key: 'linkTo',
+  value: '',
+  configuration: {
+    condition: {
+      type: 'SHOW',
+      option: 'linkType',
+      comparator: 'EQ',
+      value: 'Internal',
+    },
+  },
+},
+```
+
 ### As
 
 The `As` field will render an alternative visual representation of the option. Text and variable can be rendered multiline, size as a unit and custom options as a dropdown or buttongroup.
@@ -154,6 +171,15 @@ Check the reference below for examples of these options.
 The `Placeholder` field will render a placeholder in the text and variable option as shown in the sidebar. Placeholders can be used for specifying a short hint that describes the expected value.
 
 The type is `string`.
+
+### Condition
+
+The condition object allows you to conditionally show/hide a component option based on another component options value.
+The condition objects is built of the following parts:
+type, which can either be 'SHOW' or 'HIDE'
+option, string referring to the key of the option you want to relate to
+comparator, which at this moment can only be 'EQ'
+value: the value you want to compare with
 
 ## Option reference
 

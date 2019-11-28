@@ -175,7 +175,7 @@ The type is `string`.
 ### Condition
 
 The condition object allows you to conditionally show/hide a component option based on another component options value.
-The condition objects is built of the following parts:
+The condition object consists of the following parts:
 - `type`, which can either be 'SHOW' or 'HIDE'
 - `option`, string referring to the key of the option you want to relate to
 - `comparator`, which at this moment can only be 'EQ'

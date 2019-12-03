@@ -16,7 +16,7 @@ In your shell:
 
 ```bash
 $ bb --version
-22.28.1
+22.31.0
 ```
 
 ## How do I upgrade the CLI to the most version?

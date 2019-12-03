@@ -1,6 +1,6 @@
 ## How can I load third-party JavaScript?
 
-Find out from [this tutorial](https://github.com/bettyblocks/cli/wiki/Tutorial:-Using-external-JavaScript-libraries).
+Find out from [this tutorial](https://github.com/bettyblocks/cli/wiki/Tutorial:-Using-libraries).
 
 ## Why don't Components I drag onto the canvas reflect my changes?
 

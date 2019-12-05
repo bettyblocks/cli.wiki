@@ -2,18 +2,14 @@ In this tutorial we will create a component which contains a list of data which 
 
 ## End result
 
-We'll be working towards the following end result:
-
-IMAGE
-
-Skip to the end(LINK) the see the full component code.
+Skip to the [end](#result) the see the end result and full component code.
 
 ## Steps
 
-1. Prefab and component(LINK)
-2. Data(LINK)
-3. Pagination(LINK)
-4. Bonus: Pagination with routing(LINK)
+1. [Prefab and componentend](#prefab-and-component)
+2. [Data](#data)
+3. [Pagination](#pagination)
+4. [Pagination with routing](#pagination-with-routing)
 
 ## Prefab and component
 
@@ -160,7 +156,7 @@ if (B.env === 'dev') {
 }
 ```
 
-We are only able to request data in the runtime environment. The data API is not available in the Page Builder. We can use the `B.env`(LINK) helper to check the current environment and show some dummy content.
+We are only able to request data in the runtime environment. The data API is not available in the Page Builder. We can use the [`B.env`](https://github.com/bettyblocks/cli/wiki/Component-Helpers#benv) helper to check the current environment and show some dummy content.
 
 ### Loading state
 
@@ -307,7 +303,7 @@ const [skip, setSkip] = useState(0);
 
 `take` represents the number of records returned in the response of a request. `take` can be a number between `0` and `50`. For example again this list of data lives in our database: `[1, 2, 3, 4, 5]`. Now we request data with `take: 2` in our variables object. The response we will get on our request will be: `[1, 2]`.
 
-We use the value of `take` to determine how many records we want to show on our pages. In the [first section](LINK) of this tutorial we have created an option for this. We will use this option to read value for `take`.
+We use the value of `take` to determine how many records we want to show on our pages. In the [first section](#prefab-and-component) of this tutorial we have created an option for this. We will use this option to read value for `take`.
 
 ```js
 const take = parseInt(options.take, 10);
@@ -488,9 +484,13 @@ When you follow all steps above, your component should look something like this:
 }))();
 ```
 
-The following GIF shows the result in the Page Builder and runtime:
+The following GIF shows the result in the Page Builder:
 
-IMAGE
+![GIF of user setting up the list component in the Page Builder](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_4.gif)
+
+The result in the runtime:
+
+![GIF of user using list component in the runtime](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_5.gif)
 
 ## Pagination with routing
 

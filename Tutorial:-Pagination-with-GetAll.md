@@ -2,7 +2,7 @@ In this tutorial we will create a component which contains a list of data which 
 
 ## End result
 
-Skip to the [end](#result) the see the end result and full component code.
+Skip to the [end](#result) the see the end result and full Component code.
 
 ## Steps
 
@@ -13,13 +13,13 @@ Skip to the [end](#result) the see the end result and full component code.
 
 ## Prefab and component
 
-Our goal is to show a list of data. To start of we need a prefab and a component.
+Our goal is to show a list of data. To start of we need a Prefab and a Component.
 
 ### Prefab
 
-The prefab configures two options:
-* model: to select a Betty model to load data from
-* take: to let the user decide how many records our data list should show per page
+The Prefab configures two Options:
+* model: to select a Betty Model to load data from;
+* take: to let the user decide how many records our data list should show per page.
 
 ```jsx
 (() => ({
@@ -51,7 +51,7 @@ The prefab configures two options:
 
 ### Component
 
-The component contains a simple html unordered list.
+The Component contains a simple HTML unordered list.
 
 ```jsx
 (() => ({
@@ -68,15 +68,15 @@ The component contains a simple html unordered list.
 }))();
 ```
 
-If we use this prefab in the Page Builder we should see something like the following:
+If we use this Prefab in the Page Builder we should see something like the following:
 
-![Page Builder page with list component](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_1.png)
+![Page Builder page with list Component](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_1.png)
 
-For more info about prefabs and components checkout [this](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Component) tutorial and these pages: [prefab](https://github.com/bettyblocks/cli/wiki/Prefabs) and [component](https://github.com/bettyblocks/cli/wiki/Components).
+For more info about Prefabs and Components checkout [this](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Component) tutorial and these pages: [prefab](https://github.com/bettyblocks/cli/wiki/Prefabs) and [component](https://github.com/bettyblocks/cli/wiki/Components).
 
 ## Data
 
-To show data using the data API we provide a component helper: [`GetAll`](https://github.com/bettyblocks/cli/wiki/Component-Helpers#bgetall). Replace the `jsx` in the component for the following piece of code:
+To show data using the data API we provide a Component helper: [`GetAll`](https://github.com/bettyblocks/cli/wiki/Component-Helpers#bgetall). Replace the `jsx` in the Component for the following piece of code:
 
 ```jsx
 <div>
@@ -136,11 +136,11 @@ We use the `GetAll` component to retrieve a list of data. All the `GetAll` compo
 
 In the background the `GetAll` component will use [ApolloClient](https://www.apollographql.com/docs/react/) to setup a GraphQL query and send it to our data API. In the progress of doing a request, the `GetAll` component provides us with three variabels:
 
-- `loading` -> either `true` or `false`
-- `error` -> either `undefined` or contains an error object
-- `data` -> either `undefined` or contains a data object
+* `loading`: either `true` or `false`;
+* `error`: either `undefined` or contains an error object;
+* `data`: either `undefined` or contains a data object.
 
-We can use these variables to handle states in our interface of our component.
+We can use these variables to handle states in our interface of our Component.
 
 ### Placeholder in dev environment
 
@@ -209,33 +209,33 @@ When the request succeeds we get a `data` object which contains the data of our 
 }
 ```
 
-In this example we destructure the results from the data object and use a JavaScript `map` function to loop over our results.
+In this example we destructure the results from the data object and use the JavaScript `map` method to loop over our results.
 
 ### Result
 
-Now, when we use the prefab in the Page Builder it looks something like this:
+Now, when we use the Prefab in the Page Builder it looks something like this:
 
-![Page Builder page with list component showing placeholder items](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_2.png)
+![Page Builder page with list Component showing placeholder items](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_2.png)
 
 And in runtime:
 
-![Runtime page with list component showing data](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_3.png)
+![Runtime page with list Component showing data](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_3.png)
 
 **NOTE:** When your data is not loading make sure you set up authentication correctly. Follow [this](https://github.com/bettyblocks/cli/wiki/Tutorial:-Protect-your-data) tutorial to find out how.
 
 ## Pagination
 
-For pagination we'll build some interface elements which we'll use to trigger functions which will send a new request with new variables to the server. In this case we will use skip, take and totalCount variables to keep track of the page we're currently at and use the refetch function provided by the `GetAll` component to send the new request and rerender our list.
+For pagination we'll build some interface elements which we'll use to trigger functions which will send a new request with new variables to the server. In this case we will use `skip`, `take` and `totalCount` variables to keep track of the page we're currently at and use the refetch function provided by the `GetAll` component to send the new request and re-render our list.
 
 **What we will build**
 
-* Previous and next buttons
-* Total amount of records indicator
+* Previous and next buttons.
+* Total amount of records indicator.
 * Page indicator (e.g. 1 of 5)
 
 ### Refetch function
 
-Besides `loading`, `error` and `data`, the `GetAll` component hands us a `refetch` variable as well. The refetch variable is a function which we can use to refetch our request where we can optionally provide new variables. Lets add a button which calls the `refetch` function after the `ul` which contains the data in our component:
+Besides `loading`, `error` and `data`, the `GetAll` component hands us a `refetch` variable as well. `refetch` is a function which we can use to re-fetch our request where we can optionally provide new variables. Let's add a button which calls the `refetch` function after the `ul` which contains the data in our Component:
 
 ```jsx
 const { results } = data;
@@ -259,7 +259,7 @@ return (
 );
 ```
 
-In this case when someone clicks the button, it will update the variables used in the last request, overwrite the `skip` variable and call the refetch function with the variables object. By default the variables object contains `skip` and `take` like this:
+In this case when someone clicks the button, it will update the variables used in the last request, overwrite the `skip` variable, and call the `refetch` function with the variables object. By default the variables object contains `skip` and `take` like this:
 
 ```javascript
 {
@@ -277,7 +277,7 @@ In our case the variables object will be updated like this:
 }
 ```
 
-Now when a user clicks the refetch button, a request will be send with the new variable object and the interface will rerender and show our updated list of data.
+Now when a user clicks the refetch button, a request will be sent with the new variable object and the interface will re-render and show our updated list of data.
 
 Read more about the `refetch` function [here](https://www.apollographql.com/docs/react/data/queries/#refetching).
 
@@ -291,7 +291,7 @@ Now that we now how the refetch function works we can start creating pagination.
 
 #### skip
 
-`skip` reperesents the number of records which need to be skipped when returning our data. For example this list of data lives in our database: `[1, 2, 3, 4, 5]`. Now we request data with `skip: 2` in our variables object. The response we will get on our request will be: `[3, 4, 5]`.
+`skip` represents the number of records which need to be skipped when returning our data. For example this list of data lives in our database: `[1, 2, 3, 4, 5]`. Now we request data with `skip: 2` in our variables object. The response we will get on our request will be: `[3, 4, 5]`.
 
 When a user triggers a page change we want to update the `skip` value and use it to request new data. We will keep track of this value in state like this:
 
@@ -303,7 +303,7 @@ const [skip, setSkip] = useState(0);
 
 `take` represents the number of records returned in the response of a request. `take` can be a number between `0` and `50`. For example again this list of data lives in our database: `[1, 2, 3, 4, 5]`. Now we request data with `take: 2` in our variables object. The response we will get on our request will be: `[1, 2]`.
 
-We use the value of `take` to determine how many records we want to show on our pages. In the [first section](#prefab-and-component) of this tutorial we have created an option for this. We will use this option to read value for `take`.
+We use the value of `take` to determine how many records we want to show on our pages. In the [first section](#prefab-and-component) of this tutorial we created an Option for this. We will use this Option to read value for `take`.
 
 ```js
 const take = parseInt(options.take, 10);
@@ -317,12 +317,12 @@ We use the value of `totalCount` to determine if there will be another page avai
 
 ### Controls
 
-Now we understand all the concepts, lets create the pagination. We will be creating the following elements:
+Now we understand all the concepts, let's create the pagination. We will create the following elements:
 
-* Previous button
-* Next button
-* Total count text
-* Current page text
+* previous button;
+* next button;
+* total count text;
+* current page text.
 
 #### Previous button
 
@@ -384,7 +384,7 @@ We want to show our users on which page they currently are and how many pages th
 
 ### Result
 
-When you follow all steps above, your component should look something like this:
+When you have followed all previous steps, your Component should look something like this:
 
 ```jsx
 (() => ({
@@ -486,11 +486,11 @@ When you follow all steps above, your component should look something like this:
 
 The following GIF shows the result in the Page Builder:
 
-![GIF of user setting up the list component in the Page Builder](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_4.gif)
+![GIF of user setting up the list Component in the Page Builder](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_4.gif)
 
 The result in the runtime:
 
-![GIF of user using list component in the runtime](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_5.gif)
+![GIF of user using list Component in the runtime](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_5.gif)
 
 ## Pagination with routing
 

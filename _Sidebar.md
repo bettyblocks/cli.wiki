@@ -13,5 +13,6 @@
   * [Protect your data](https://github.com/bettyblocks/cli/wiki/Tutorial:-Protect-your-data)
   * [Pagination with GetAll](https://github.com/bettyblocks/cli/wiki/Tutorial:-Pagination-with-GetAll)
   * [Using libraries](https://github.com/bettyblocks/cli/wiki/Tutorial:-Using-libraries)
+  * [Use CI/CD to release your components](https://github.com/bettyblocks/cli/wiki/%5BADVANCED%5D-Use-CI-CD-to-release-your-components)
 * [FAQ](https://github.com/bettyblocks/cli/wiki/FAQ)
 * [Types](https://github.com/bettyblocks/cli/wiki/Types)

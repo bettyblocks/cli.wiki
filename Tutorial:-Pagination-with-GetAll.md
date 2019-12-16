@@ -345,7 +345,7 @@ There's three things we need to do to make the previous button work:
 </button>
 ```
 
-#### Previous button
+#### Next button
 
 The next button is pretty much the same as the previous button. The only differences are that we should add `take` to the `skip` variable and we should check `skip + take >= totalCount` for the buttons disabled state.
 

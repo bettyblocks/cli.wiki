@@ -6,7 +6,7 @@ Skip to the [end](#result) the see the end result and full Component code.
 
 ## Steps
 
-1. [Prefab and componentend](#prefab-and-component)
+1. [Prefab and component](#prefab-and-component)
 2. [Data](#data)
 3. [Pagination](#pagination)
 4. [Pagination with routing](#pagination-with-routing)

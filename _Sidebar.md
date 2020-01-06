@@ -8,6 +8,7 @@
 * [Components](https://github.com/bettyblocks/cli/wiki/Components)
 * [Component Options](https://github.com/bettyblocks/cli/wiki/Component-Options)
 * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Component-Helpers)
+* [Conventions](https://github.com/bettyblocks/cli/wiki/Conventions)
 * [Tutorials](https://github.com/bettyblocks/cli/wiki/Tutorials)
   * [Input Component](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Component)
   * [Protect your data](https://github.com/bettyblocks/cli/wiki/Tutorial:-Protect-your-data)

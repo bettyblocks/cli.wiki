@@ -1,11 +1,15 @@
 ## Installation
 
-To install the CLI you will need [a recent version of Node.js](https://nodejs.org/en/).
+To install the CLI globally you will need [a recent version of Node.js](https://nodejs.org/en/).
 
 ```bash
 $ npm install -g @betty-blocks/cli
 ```
+## Update
 
+```bash
+ npm update -g @betty-blocks/cli
+```
 ## Development
 
 ### Create a new Component Set
@@ -18,6 +22,12 @@ $ npm install
 
 ### Start the development server
 
+**Important note:** this command will use the local version of the CLI used by your component set project. To see which version of the CLI the component set uses, please check the package.json file.
+To update the local version used by your current project to the latest version, please run:
+```bash
+npm update @betty-blocks/cli
+```
+To start the development server:
 ```bash
 $ npm run dev
 

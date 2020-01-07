@@ -29,3 +29,5 @@ The `FORM_COMPONENT` type can be added to all components that reside in a __form
 ### Content Component
 
 Components of type `CONTENT_COMPONENT` are regular components that make up the content of the page, like __title__, __text__, __image__ and __button__. Content components should not be able to contain other components. This type is added to the `allowedTypes` field of the __column__, __form__, __page content__, __data container__ and __data list__ components in the __default component set__.
+
+*__NOTE:__ This convention will only apply to newly created pages, existing pages will only adhere to the original rules*

@@ -21,5 +21,21 @@ $ bb components add @barry/blocks:1.3.0
 
 The `components add` command downloads and installs a distribution of the desired Component Set into the `betty-blocks` folder of your project, and registers it as a dependency inside `betty-blocks.yaml`.
 
-You can now reference the Components of the newly added Set inside your own Prefabs. References to these Components follow the convention outlined previously. If `@barry/blocks` contains a `Rhino` Component, refer to it inside your Prefab as follows:
+You can now reference the Components of the newly added Set inside your own Prefabs. References to these Components follow the convention outlined previously, omitting the version number. If `@barry/blocks` contains a `Rhino` Component, refer to it inside your Prefab as follows:
 
+```javascript
+(function Prefab() {
+  return {
+    name: "Rhino",
+    icon: "HEADING_ICON",
+    category: "CONTENT",
+    structure: [
+      {
+        name: "@barry/blocks/Rhino",
+        options: [],
+        descendants: []
+      }
+    ]
+  };
+})();
+```

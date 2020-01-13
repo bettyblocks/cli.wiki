@@ -23,6 +23,7 @@ This is the recommended order of reading up on Component System concepts:
 * Learn how you can build the [Components](https://github.com/bettyblocks/cli/wiki/Components) that make up the Prefabs.
 * Allow the End User to customize your components with [Component Options](https://github.com/bettyblocks/cli/wiki/Component-Options).
 * Use the API's described in [Component Helpers](https://github.com/bettyblocks/cli/wiki/Component-Helpers) to add functionality to your Components.
+* [Use other Component Sets and share your own](https://github.com/bettyblocks/cli/wiki/Sharing-Component-Sets).
 * For those familiar with TypeScript, read more about [the types of the Component System](https://github.com/bettyblocks/cli/wiki/Types).
 * Read answers to [Frequently Asked Questions](https://github.com/bettyblocks/cli/wiki/FAQ).
 * Learn how you can [build an input Component](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Component).

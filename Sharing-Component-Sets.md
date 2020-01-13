@@ -19,6 +19,8 @@ To install a particular version, ie. `1.3.0`:
 $ bb components add @barry/blocks:1.3.0
 ```
 
+### Component Set names
+
 Component Sets names consist of:
 
 - An at-sign (`@`);
@@ -36,6 +38,8 @@ Examples of valid Component Set names:
 - `@barry/blocks`,
 - `@barry/blocks:1.3.2`,
 - `@betty-blocks/layout`.
+
+### Using added Components
 
 The `components add` command downloads and installs a distribution of the desired Component Set into the `betty-blocks` folder of your project, and registers it as a dependency inside `betty-blocks.yaml`.
 

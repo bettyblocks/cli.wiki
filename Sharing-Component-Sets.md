@@ -19,6 +19,24 @@ To install a particular version, ie. `1.3.0`:
 $ bb components add @barry/blocks:1.3.0
 ```
 
+Component Sets names consist of:
+
+- An at-sign (`@`);
+- The Organization identifier (consisting of lowercase alphabet, `-`, and `_`);
+- A forward slash (`/`);
+- The name of the Component Set (consisting of lowercase alphabet, `-`, and `_`);
+
+And optionally:
+
+- A colon (`:`);
+- A semver version ("major.minor.patch", ie. `1.3.2`).
+
+Examples of valid Component Set names:
+
+- `@barry/blocks`,
+- `@barry/blocks:1.3.2`,
+- `@betty-blocks/layout`.
+
 The `components add` command downloads and installs a distribution of the desired Component Set into the `betty-blocks` folder of your project, and registers it as a dependency inside `betty-blocks.yaml`.
 
 You can now reference the Components of the newly added Set inside your own Prefabs. References to these Components follow the convention outlined previously, omitting the version number. If `@barry/blocks` contains a `Rhino` Component, refer to it inside your Prefab as follows:

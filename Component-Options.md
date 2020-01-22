@@ -472,7 +472,7 @@ Output: `'100%'`
 ```javascript
 {
   type: 'ENDPOINT',
-  label: 'Enpoint',
+  label: 'Endpoint',
   key: 'endpoint',
   value: ''
 }

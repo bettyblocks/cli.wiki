@@ -292,7 +292,7 @@ The component must contain a function exposing two arguments:
 
 An example where we mutate data with a simple form:
 
-```
+```jsx
 const { Action } = B;
 // See the ACTION option type on how to manage an actionId
 const { actionId } = options;
@@ -337,7 +337,7 @@ return (
 
 The `B.getActionInput` helper can be used to get input variable names of actions attached to a parent form. These variable names can be used to set variables of the mutation used in a parent form. See an example below:
 
-```
+```jsx
 // Direct parent form component
 const { Action, Children } = B;
 const { actionId } = options;

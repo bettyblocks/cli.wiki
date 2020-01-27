@@ -12,6 +12,7 @@
 - [B.Text](#btext)
 - [useText()](#usetext)
 - [B.Action](#baction)
+- [B.getActionInput](#bgetactioninput)
 - [B.Children](#bchildren)
 - [B.env](#benv)
 - [useParams()](#useparams)
@@ -331,6 +332,63 @@ return (
 ```
 
 `B.Action` is based on the `Mutation` components from Apollo React, see [the Apollo GraphQL documentation on mutations](https://www.apollographql.com/docs/react/v2.5/essentials/mutations/) for more information.
+
+## B.getActionInput()
+
+The `B.getActionInput` helper can be used to get input variable names of actions attached to a parent form. These variable names can be used to set variables of the mutation used in a parent form. See an example below:
+
+```
+// Direct parent form component
+const { Action, Children } = B;
+const { actionId } = options;
+const [formState, setFormState] = useState({});
+
+return (
+  <Action actionId={actionId}>
+    {(runAction, { loading, error, data }) => (
+      <form
+        onSubmit={event => {
+          event.preventDefault();
+
+          runAction({
+            variables: { input: formState },
+          });
+        }}
+      >
+        {error && <span>Error submitting your form</span>}
+
+        {data && <span>Succesfully submitted your form</span>}
+
+        <Children setFormState={setFormState} loading={loading}>
+          {children}
+        </Children>
+
+        <button type="submit" disabled={loading}>
+          Submit
+        </button>
+      </form>
+    )}
+  </Action>
+);
+
+// Direct child component
+const { getActionInput } = B;
+const { actionInputId } = options;
+const { loading, setFormState } = parent;
+const actionInput = getActionInput(actionInputId);
+
+return (
+  <input
+    type="text"
+    disabled={loading}
+    onChange={({ target: { value } }) => {
+      setFormState(prev => ({ ...prev, [actionInput.name]: value }));
+    }}
+  />
+);
+```
+
+The above example will mutate the parent components `formState`. When the form submits the `formState` is used to set the variables in the `runAction` mutation.
 
 ## <B.Children>
 

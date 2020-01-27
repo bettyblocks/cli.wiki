@@ -11,6 +11,7 @@
 - [B.Property](#bproperty)
 - [B.Text](#btext)
 - [useText()](#usetext)
+- [B.Action](#baction)
 - [B.Children](#bchildren)
 - [B.env](#benv)
 - [useParams()](#useparams)
@@ -273,6 +274,63 @@ const text = useText(textAndProperties);
 
 return <input value={text} />
 ```
+
+## <B.Action>
+
+Use the `B.Action` component to supply a mutation function which runs a Betty Blocks action when called. To run an action you need to provide the following props:
+
+- `actionId`: the id of a Betty Blocks action
+
+The component must contain a function exposing two arguments:
+
+- A function which you can use to run the Betty Blocks action
+- An object which contains the following keys:
+  - `loading`: a boolean indicating whether data is being retrieved
+  - `error?`: either `undefined` or an GraphQL error object
+  - `data?`: either `undefined` or the return value set on the Betty Blocks action
+
+An example where we mutate data with a simple form:
+
+```
+const { Action } = B;
+// See the ACTION option type on how to manage an actionId
+const { actionId } = options;
+const [formState, setFormState] = useState({});
+
+return (
+  <Action actionId={actionId}>
+    {(runAction, { loading, error, data }) => (
+      <form
+        onSubmit={event => {
+          event.preventDefault();
+
+          runAction({
+            variables: { input: formState },
+          });
+        }}
+      >
+        {error && <span>Error submitting your form</span>}
+
+        {data && <span>Succesfully submitted your form</span>}
+
+        <input
+          type="text"
+          name="first_name"
+          onChange={({ target: { value } }) => {
+            // keys should match with input variables set on target action
+            setFormState(prev => ({ ...prev, first_name: value }));
+          }}
+        />
+
+        <button type="submit" disabled={loading}>
+          Submit
+        </button>
+      </form>
+    )}
+  </Action>
+```
+
+`B.Action` is based on the `Mutation` components from Apollo React, see [the Apollo GraphQL documentation on mutations](https://www.apollographql.com/docs/react/v2.5/essentials/mutations/) for more information.
 
 ## <B.Children>
 

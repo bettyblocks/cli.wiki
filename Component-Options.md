@@ -598,6 +598,54 @@ interface Variable {
 }
 ```
 
+## Action
+
+![Action option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/action.png)
+
+```javascript
+{
+  label: 'Action',
+  key: 'actionId',
+  value: '',
+  type: 'ACTION',
+}
+```
+
+or
+
+```javascript
+{
+  label: 'Action',
+  key: 'actionId',
+  value: '',
+  type: 'ACTION',
+  configuration: {
+    apiVersion: 'v1',
+  },
+}
+```
+
+Type: `string`
+
+Output: `381489cd23174a5d80dfc620628d68fc`
+
+## Action input
+
+![Action input option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/action_input.png)
+
+```javascript
+{
+  label: 'Input variable',
+  key: 'actionInputId',
+  value: '',
+  type: 'ACTION_INPUT',
+}
+```
+
+Type: `string`
+
+Output: `381489cd23174a5d80dfc620628d68fc`
+
 ## Theme
 
 ![Theme option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/theme.png)

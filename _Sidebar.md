@@ -11,7 +11,6 @@
 * [Conventions](https://github.com/bettyblocks/cli/wiki/Conventions)
 * [Tutorials](https://github.com/bettyblocks/cli/wiki/Tutorials)
   * [Input Component](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Component)
-  * [Protect your data](https://github.com/bettyblocks/cli/wiki/Tutorial:-Protect-your-data)
   * [Pagination with GetAll](https://github.com/bettyblocks/cli/wiki/Tutorial:-Paginate-with-GetAll)
   * [Using libraries](https://github.com/bettyblocks/cli/wiki/Tutorial:-Use-libraries)
   * [Use CI/CD to release your components](https://github.com/bettyblocks/cli/wiki/%5BADVANCED%5D-Use-CI-CD-to-release-your-components)

@@ -20,6 +20,8 @@
   - [Properties](#properties)
   - [Filter](#filter)
   - [Variable](#variable)
+  - [Action](#action)
+  - [Action input](#action-input)
   - [Theme](#theme)
   - [Custom Dropdown](#custom-dropdown)
   - [Custom Buttongroup](#custom-buttongroup)

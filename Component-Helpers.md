@@ -50,16 +50,16 @@ Children have type `JSX.Element | JSX.Element[] | undefined`.
 
 ## <B.Link>
 
-The predefined `B.Link` Component creates a link to another Page.
+The predefined `B.Link` Component creates a link to another Page. Use it to link to another Betty endpoint by using the `ENDPOINT` option.
 
 Render the link to the endpoint with the `B.Link` Component:
 
 ```jsx
 const { Link } = B;
-const { endpointId } = options;
+const { endpoint } = options;
 
 <div>
-  <Link endpointId={endpointId}>Link to a page</Link>
+  <Link endpoint={endpoint}>Link to a page</Link>
 </div>
 ```
 

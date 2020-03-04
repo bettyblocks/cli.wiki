@@ -551,25 +551,25 @@ Definitions: `type id = string`
 
 ## Filter
 
-![Filter option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/filter.jpg)
+![Filter option](https://github.com/bettyblocks/cli-wiki-images/blob/master/filtermodal.png)
 
 ```javascript
 {
   type: 'FILTER',
   label: 'Filter',
   key: 'filter',
-  value: ['', 'eq', ''],
+  value: {},
   configuration: {
     dependsOn: 'model'
   }
 }
 ```
 
-Type: `[id, string, string]`
+Type: `{[property: string]: {[operator: string] : string | number | {}}`
 
-Output: `['097941e0b9894decb9e19f0e336632b9', 'eq', 'green']`
+Output: `{'097941e0b9894decb9e19f0e336632b9', {eq: 'green'}}`
 
-Definitions: `type id = string`
+Definitions:
 
 ## Variable
 

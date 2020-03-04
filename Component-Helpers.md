@@ -120,6 +120,7 @@ interface Property {
 Use the `B.GetAll` component to retrieve a list of Betty Blocks records. To query your data, you will need to provide the following props:
 
 - `modelId`: the id of a Betty Blocks model
+- `filter`: the filter object to add the filter to the request
 - `skip`: the offset of the records to be fetched, defaults to 0
 - `take`: the amount of records to be fetched per page (max 50), defaults to 50
 
@@ -136,9 +137,9 @@ An example where we query a list of records using the `B.GetAll` component:
 
 ```jsx
 const { GetAll } = B;
-const { modelId } = options;
+const { modelId, filter } = options;
 
-<GetAll modelId={modelId} skip={0} take={15}>
+<GetAll modelId={modelId} filter={filter} skip={0} take={15}>
   {({ loading, error, data, refetch }) => {
     if (loading) {
       return <span>Loading...</span>;
@@ -166,7 +167,7 @@ GetAll is based on the Query component from Apollo React, see [the Apollo GraphQ
 
 ## <B.GetOne>
 
-Use the `B.GetOne` component to retrieve a single Betty Blocks record. To query your data, you will need to provide a model ID and a record ID.
+Use the `B.GetOne` component to retrieve a single Betty Blocks record. To query your data, you will need to provide a model ID and a filter object.
 
 The component must contain a function exposing the following keys:
 
@@ -178,9 +179,9 @@ An example where we query single record using the `B.GetOne` component:
 
 ```jsx
 const { GetOne } = B;
-const { modelId } = options;
+const { modelId, filter } = options;
 
-<GetOne modelId={modelId} byId={1}>
+<GetOne modelId={modelId} filter={filter}>
   {({ loading, error, data }) => {
     if (loading) {
       return <span>Loading...</span>;

@@ -551,7 +551,9 @@ Definitions: `type id = string`
 
 ## Filter
 
-![Filter option](https://github.com/bettyblocks/cli-wiki-images/blob/master/filtermodal.png)
+![Filterbutton option](https://github.com/bettyblocks/cli-wiki-images/blob/master/filterbutton.png)
+
+![Filtermodal option](https://github.com/bettyblocks/cli-wiki-images/blob/master/filtermodal.png)
 
 ```javascript
 {

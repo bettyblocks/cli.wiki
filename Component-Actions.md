@@ -26,7 +26,7 @@ The define function signature looks like the following:
 
 `B.defineFunction(name: string, action: Function): void`
 
-This helper should be called in a `useEffect` hook to avoid redefining the action on every (re)render of the component, like so:
+This helper should be called in a `useEffect` hook to avoid redefining the action on every render of the component, like so:
 
 ```javascript
 useEffect(() => {
@@ -34,7 +34,7 @@ useEffect(() => {
 }, []);
 ```
 
-Make sure the root element of a component supports the triggers you want to enable, like a `<form />` element for the `Submit` trigger, and a `<input />` element for the `Change` trigger. Wrapping these elements in a parent, like a `<div />` or a `<section />` element won't work.
+Make sure the root element of a component supports the triggers you want to enable, like a `<form />` element for the `Submit` trigger, and an `<input />` element for the `Change` trigger. Wrapping these elements in a parent, like a `<div />` or a `<section />` element won't work.
 
 Only one action per component is supported at the moment, although multiple actions on the same page will work as long as all of the following conditions are met:
 - Only one custom action is defined on each component

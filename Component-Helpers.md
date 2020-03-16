@@ -24,17 +24,17 @@
 - [useEffect()](#useeffect)
 - [useCallback()](#usecallback)
 
-Component Helpers provide convenient objects and [Components](#components) that make it easier to integrate your [Components](#components) with the Betty Blocks platform. The following objects are available inside the JSX of a [Component](#components):
+Component Helpers provide convenient objects and Components that make it easier to integrate your Components with the Betty Blocks platform. The following objects are available inside the JSX of a Component:
 
 ## classes
 
-An object supplied by JSS to apply styling to elements. The keys and values are based on the `styles` object defined in the [Component](#components). [Read more about JSS](https://cssinjs.org/#react-jss-example).
+An object supplied by JSS to apply styling to elements. The keys and values are based on the `styles` object defined in the Component. [Read more about JSS](https://cssinjs.org/#react-jss-example).
 
 ## options
 
-An object containing the values of the [Options](#options). The [Options](#options) are defined inside the `options` of the [Prefab](#prefabs), and their values are supplied by the builder in the Page Builder sidebar.
+An object containing the values of the options. The options are defined inside the `options` of the prefab, and their values are supplied by the builder in the Page Builder sidebar.
 
-If an [Option](#options) with `name` `'titleText'` was defined in the [Prefab](#prefabs), its value may be used in JSX like so:
+If an option) with `name` `'titleText'` was defined in the prefab, its value may be used in JSX like so:
 
 ```jsx
 <h1>{options.titleText}</h1>
@@ -44,7 +44,7 @@ Options have type `{ [key: string]: any }`.
 
 ## children
 
-Marks the place to render child [Components](#components). [Read more about child components](https://reactjs.org/docs/react-api.html#reactchildren).
+Marks the place to render child components. [Read more about child components](https://reactjs.org/docs/react-api.html#reactchildren).
 
 Children have type `JSX.Element | JSX.Element[] | undefined`.
 
@@ -82,9 +82,9 @@ B.getVariable() has type `(id: string) => Variable`.
 
 ## B.getProperty()
 
-The Builder can specify a Property through a [Component Option](#options) of type `PROPERTY`. Pass the value of this [Option](#options) to `B.getProperty` to obtain information about the property:
+The Builder can specify a Property through a component option of type `PROPERTY`. Pass the value of this option to `B.getProperty` to obtain information about the property:
 
-The Property [Option](#options) listed in the [Prefab](#prefabs) might look like:
+The Property option listed in the prefab might look like:
 
 ```javascript
 {
@@ -127,7 +127,7 @@ Use the `B.GetAll` component to retrieve a list of Betty Blocks records. To quer
 The component must contain a function exposing the following keys:
 
 - `loading` is a boolean indicating whether data is being retrieved.
-- `error?` is a either an `Error` or `undefined`.
+- `error?` is either an `Error` or `undefined`.
 - `data?` is `undefined`, or an object with two keys:
   - `results` contains a list with Model records, a Model record itself a key-value map from Property name to value.
   - `totalCount` contains the total number of Model records in the database.
@@ -172,7 +172,7 @@ Use the `B.GetOne` component to retrieve a single Betty Blocks record. To query 
 The component must contain a function exposing the following keys:
 
 - `loading` is a boolean indicating whether data is being retrieved.
-- `error?` is a either an `Error` or `undefined`.
+- `error?` is either an `Error` or `undefined`.
 - `data?` is `undefined`, or an object with a Model record.
 
 An example where we query single record using the `B.GetOne` component:
@@ -313,7 +313,7 @@ return (
       >
         {error && <span>Error submitting your form</span>}
 
-        {data && <span>Succesfully submitted your form</span>}
+        {data && <span>Successfully submitted your form</span>}
 
         <input
           type="text"
@@ -358,7 +358,7 @@ return (
       >
         {error && <span>Error submitting your form</span>}
 
-        {data && <span>Succesfully submitted your form</span>}
+        {data && <span>Successfully submitted your form</span>}
 
         <Children setFormState={setFormState} loading={loading}>
           {children}
@@ -410,7 +410,7 @@ const { setState } = parent;
 return <button type="button" onClick={() => setState(true)} />
 ```
 
-`B.Children` also adds an index prop to its direct childern, e.g.:
+`B.Children` also adds an index prop to its direct children, e.g.:
 
 ```jsx
 // Direct child component
@@ -456,7 +456,7 @@ The `useHistory` hook returns an object with several useful methods that read an
 
 ## useState()
 
-Use `useState` to keep track of state within your [Component](#components). In the following example, a button toggles the state of a paragraph:
+Use `useState` to keep track of state within your component. In the following example, a button toggles the state of a paragraph:
 
 ```jsx
 const [enabled, setEnabled] = useState(false);
@@ -512,7 +512,7 @@ return (
 ​
 ## useRef()
 ​
-Use `useRef` to manage a mutable JavaScript object for the full lifetime of a component. Refs are primarily used as a way to access the DOM via the `ref` attribute. However it has a lot more usecases.
+Use `useRef` to manage a mutable JavaScript object for the full lifetime of a component. Refs are primarily used as a way to access the DOM via the `ref` attribute. However it has a lot more use-cases.
 ​
 ```jsx
 const input = useRef(null);

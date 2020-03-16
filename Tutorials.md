@@ -3,5 +3,6 @@ In tutorials we try to cover real world scenarios our advanced developers face o
 ## Tutorials
 
 * [Input Component](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Component)
-* [Using external JavaScript libraries](https://github.com/bettyblocks/cli/wiki/Tutorial:-Using-external-JavaScript-libraries)
-* [Protect your data](https://github.com/bettyblocks/cli/wiki/Tutorial:-Protect-your-data)
+* [Pagination with GetAll](https://github.com/bettyblocks/cli/wiki/Tutorial:-Paginate-with-GetAll)
+* [Using external JavaScript libraries](https://github.com/bettyblocks/cli/wiki/Tutorial:-Use-libraries)
+* [Use CI CD to release your components](https://github.com/bettyblocks/cli/wiki/%5BADVANCED%5D-Use-CI-CD-to-release-your-components)

@@ -44,7 +44,7 @@ The following keys are required:
 
 ### name
 
-Name of the Component, used as a reference inside the structure of a Prefab. This name is also used to [reference the Component in a Component Configuration](#name-1).
+Name of the Component, used as a reference inside the structure of a Prefab. This name is also used to reference the Component in a Component Configuration.
 
 The name has type `string`.
 

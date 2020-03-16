@@ -9,10 +9,9 @@ To create our Component, we'll follow these steps:
 3. [Write the JSX.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#3-write-the-jsx)
 4. [Add the Component to the Prefab.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#4-add-the-component-to-the-prefab)
 5. [Allow the Component inside other Components.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#5-allow-the-component-inside-other-components)
-6. [Test your Component.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#6-test-your-component)
+6. [Test your Component.](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Component#6-test-the-component)
 7. [Customize Component Page Builder behavior.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#7-customize-component-page-builder-behavior)
 8. [Add Component Options.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#8-add-component-options)
-9. [Style the Component.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#1-style-the-component)
 
 ## 1. Prepare the Prefab
 

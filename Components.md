@@ -50,13 +50,13 @@ The name has type `string`.
 
 ### type
 
-This sets the type of a Component. The type can be used in [the `allowedTypes` of other Components](#allowedtypes) to determine whether this type can be nested.
+This sets the type of a Component. The type can be used in the `allowedTypes` of other Components to determine whether this type can be nested.
 
 The type is a `string`.
 
 ### allowedTypes
 
-A list of types which the Component allows as children. See also [the `type` key](#type-2)
+A list of types which the Component allows as children. See also the `type` key.
 
 AllowedTypes has type `string[]`.
 
@@ -72,7 +72,7 @@ type Orientation = "HORIZONTAL" | "VERTICAL";
 
 ### jsx
 
-The template of the Component. See [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html) and [JSX in depth](https://reactjs.org/docs/jsx-in-depth.html) to learn more about this templating language. Inside the JSX you can make use of [Component Helpers](#component-helpers).
+The template of the Component. See [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html) and [JSX in depth](https://reactjs.org/docs/jsx-in-depth.html) to learn more about this templating language. Inside the JSX you can make use of Component Helpers.
 
 Jsx has type `JSX.Element`.
 

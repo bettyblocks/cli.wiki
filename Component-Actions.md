@@ -36,10 +36,7 @@ useEffect(() => {
 
 Make sure the root element of a component supports the triggers you want to enable, like a `<form />` element for the `Submit` trigger, and an `<input />` element for the `Change` trigger. Wrapping these elements in a parent, like a `<div />` or a `<section />` element won't work.
 
-Only one action per component is supported at the moment, although multiple actions on the same page will work as long as all of the following conditions are met:
-- Only one custom action is defined on each component
-- Only one action is linked to each source component
-- Only one action is linked to each target component
+Multiple actions and function definitions per component are now supported! :-)
 
 ## Examples
 

@@ -38,6 +38,8 @@ Make sure the root element of a component supports the triggers you want to enab
 
 Multiple actions and function definitions per component are now supported! :-)
 
+Function arguments and return values are ignored at the moment.
+
 ## Examples
 
 ### Default Toggle

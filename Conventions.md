@@ -7,7 +7,6 @@ The __default component set__ supports the following standardized types:
 * `BODY_COMPONENT`;
 * `LAYOUT_COMPONENT`;
 * `CONTAINER_COMPONENT`;
-* `FORM_COMPONENT`;
 * `CONTENT_COMPONENT`.
 
 ### Body Component
@@ -22,12 +21,8 @@ The `LAYOUT_COMPONENT` type is added to components that are part of a layout, fo
 
 The `CONTAINER_COMPONENT` type is added to components that can contain other components, specifically the `BODY_COMPONENT`, `CONTENT_COMPONENT` and other components of the type `CONTAINER_COMPONENT`. In the __default component set__ the `CONTAINER_COMPONENT` type is added to the `allowedTypes` field of the __column__, __form__, __page content__, __data container__ and __data list__ components.
 
-### Form Component
-
-The `FORM_COMPONENT` type can be added to all components that reside in a __form__, like the __checkbox__, __dropdown__ and __submit__ components. This type is added to the `allowedTypes` field of the __form__ component in the __default component set__.
-
 ### Content Component
 
-Components of type `CONTENT_COMPONENT` are regular components that make up the content of the page, like __title__, __text__, __image__ and __button__. Content components should not be able to contain other components. This type is added to the `allowedTypes` field of the __column__, __form__, __page content__, __data container__ and __data list__ components in the __default component set__.
+Components of type `CONTENT_COMPONENT` are regular components that make up the content of the page, like __title__, __text__, __image__ and __button__ or __form components__. Content components should not be able to contain other components. This type is added to the `allowedTypes` field of the __column__, __form__, __page content__, __data container__ and __data list__ components in the __default component set__.
 
-*__NOTE:__ This convention will only apply to newly created pages, existing pages will only adhere to the original rules.*
+*__NOTE:__ This convention will only apply to newly created sets, existing sets may adhere to the original rules.*

@@ -10,7 +10,7 @@
 - [B.GetOne](#bgetone)
 - [B.Property](#bproperty)
 - [B.Text](#btext)
-- [useText()](#usetext)
+- [B.useText()](#busetext)
 - [B.Action](#baction)
 - [B.getActionInput](#bgetactioninput)
 - [B.Children](#bchildren)
@@ -266,13 +266,14 @@ const { textAndProperties } = options;
 return <Text value={textAndProperties} />
 ```
 
-## useText()
+## B.useText()
 
-Use the `useText` hook to access text from a `VARIABLE` option directly:
+Use the `B.useText` hook to access text from a `VARIABLE` option directly:
 
 ```jsx
-const { textAndProperties } = options;
-const text = useText(textAndProperties);
+const { useText } = B;
+const { textVariablesAndProperties } = options;
+const text = useText(textVariablesAndProperties);
 
 return <input value={text} />
 ```

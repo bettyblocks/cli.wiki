@@ -440,6 +440,33 @@ if (variable) {
 
 **Note:** this function only works within the runtime environment. In the builder environment it does nothing.
 
+## useFilter()
+
+Use `useFilter` when you want to change the value of a `FILTER` option before passing it to the `GetAll` or `GetOne` helper. For example:
+
+```jsx
+// Component
+const { GetAll, useFilter } = B;
+const { modelId, filter } = options;
+
+const resolvedFilter = useFilter(filter);
+
+const customFilter = {
+  ...resolvedFilter,
+  property: {
+	  eq: "foo"
+  }
+}
+
+<GetAll modelId={modelId} rawFilter={customFilter}>
+  {({ data }) => {
+  	return ...;
+  }}
+</GetAll>
+```
+
+**NOTE:** Once the value of the `FILTER` option is resolved by the `useFilter` helper it should be passed to the `rawFilter` prop, instead of the `filter` prop, of `Getall` and `GetOne`.
+
 ## useLocation()
 
 The `useLocation` hook can be used to retrieve the current [location](https://developer.mozilla.org/en-US/docs/Web/API/Location) object.

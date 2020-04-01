@@ -15,6 +15,7 @@
 - [B.getActionInput](#bgetactioninput)
 - [B.Children](#bchildren)
 - [B.env](#benv)
+- [useFilter()](#usefilter)
 - [useParams()](#useparams)
 - [useLocation()](#uselocation)
 - [useHistory()](#usehistory)

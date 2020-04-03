@@ -455,13 +455,13 @@ const resolvedFilter = useFilter(filter);
 const customFilter = {
   ...resolvedFilter,
   property: {
-	  eq: "foo"
+    eq: "foo"
   }
 }
 
 <GetAll modelId={modelId} rawFilter={customFilter}>
   {({ data }) => {
-  	return ...;
+    return ...;
   }}
 </GetAll>
 ```

@@ -24,13 +24,13 @@ Custom actions can be defined by using the `B.defineFunction` helper in the JSX 
 
 The define function signature looks like the following:
 
-`B.defineFunction(name: string, action: Function): void`
+`B.defineFunction(name: string, action: (e: Event) => void): void`
 
 This helper should be called in a `useEffect` hook to avoid redefining the action on every render of the component, like so:
 
 ```javascript
 useEffect(() => {
-  B.defineFunction('Increment', () => setAmount(n => n + 1));
+  B.defineFunction('Increment', e => setAmount(n => n + 1));
 }, []);
 ```
 
@@ -38,7 +38,9 @@ Make sure the root element of a component supports the triggers you want to enab
 
 Multiple actions and function definitions per component are now supported! :-)
 
-Function arguments and return values are ignored at the moment.
+Whenever you attach something like a `Change` or `Click` to call a defineFunction, the original event will be available as the first argument in your function.
+
+Return values are ignored at the moment.
 
 ## Examples
 

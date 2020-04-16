@@ -146,3 +146,92 @@ Return values are ignored at the moment.
   }),
 }))();
 ```
+
+### Custom Filter on GetAll with event
+
+#### Prefab
+
+```javascript
+(() => ({
+  name: 'List',
+  icon: 'SelectIcon',
+  category: 'CONTENT',
+  structure: [
+    {
+      name: 'List',
+      options: [
+        {
+          type: 'MODEL',
+          label: 'Model',
+          key: 'model',
+          value: '',
+        },
+        {
+          type: 'PROPERTY',
+          label: 'Filter property',
+          key: 'filterProperty',
+          value: '',
+        }
+      ],
+      descendants: [],
+    },
+  ],
+}))();
+```
+
+#### Component
+
+```javascript
+(() => ({
+  name: 'List',
+  type: 'LIST',
+  icon: 'SelectIcon',
+  allowedTypes: [],
+  orientation: 'HORIZONTAL',
+  jsx: (() => {
+    const { filterProperty, model } = options;
+    const { GetAll } = B;
+
+    const [filter, setFilter] = useState({});
+
+    useEffect(() => {
+      B.defineFunction('Filter', event => {
+        const properties = Array.isArray(filterProperty)
+          ? filterProperty
+          : [filterProperty];
+
+        const rawFilter = properties.reduceRight(
+          (acc, curr) => ({
+            [curr]: acc,
+          }),
+          { eq: event.target.value },
+        );
+
+        setFilter({
+          ...filter,
+          ...rawFilter,
+        });
+      });
+    }, []);
+
+    return (
+      <div>
+        <ul>
+          <GetAll modelId={model} filter={filter} skip={0} take={50}>
+            {({ data }) => {
+              if (data && data.results) {
+                return data.results.map(item => <li>{item.name}</li>);
+              }
+
+              return '';
+            }}
+          </GetAll>
+        </ul>
+      </div>
+    );
+  })(),
+  styles: (() => ({}))(),
+}))();
+```
+
+Put an input on the page and configure an interaction to call the Filter function onChange on this List component.

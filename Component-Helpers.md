@@ -15,7 +15,7 @@
 - [B.getActionInput](#bgetactioninput)
 - [B.Children](#bchildren)
 - [B.env](#benv)
-- [useFilter()](#usefilter)
+- [B.useFilter()](#busefilter)
 - [useParams()](#useparams)
 - [useLocation()](#uselocation)
 - [useHistory()](#usehistory)
@@ -441,9 +441,9 @@ if (variable) {
 
 **Note:** this function only works within the runtime environment. In the builder environment it does nothing.
 
-## useFilter()
+## B.useFilter()
 
-Use `useFilter` when you want to change the value of a `FILTER` option before passing it to the `GetAll` or `GetOne` helper. For example:
+Use `B.useFilter` when you want to change the value of a `FILTER` option before passing it to the `GetAll` or `GetOne` helper. For example:
 
 ```jsx
 // Component

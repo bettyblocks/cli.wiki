@@ -1,6 +1,6 @@
-Component actions enable interaction between components by defining custom functions in target components that can be called by source components.
+Component interactions enable interaction between components by defining custom functions in target components that can be called by source components.
 
-Actions are initiated by triggers (events). The following triggers are supported at the moment:
+Interactions are initiated by triggers (events). The following triggers are supported at the moment:
 
 - `Click`
 - `Change`
@@ -11,22 +11,20 @@ Actions are initiated by triggers (events). The following triggers are supported
 The `Success` trigger is only supported in the context of the `Login` action. This will be expanded on in the future.
 
 Two types of actions are supported at the moment:
-- Default actions, provided by the platform
-- Custom actions, provided by a component set
+- Default interactions, provided by the platform
+- Custom interactions, provided by a component set
 
 The following default actions are provided at the moment:
 - `Toggle`
 - `Login`
 
-Default actions are linked to component options. See the examples below.
+Default interactions are linked to component options. See the examples below.
 
-Custom actions can be defined by using the `B.defineFunction` helper in the JSX body of a component.
+Custom interactions can be defined by using the `B.defineFunction` helper in the JSX body of a component.
 
-The define function signature looks like the following:
+The `B.defineFunction` signature looks as follows: `(name: string, interaction: (e: Event) => void): void`.
 
-`B.defineFunction(name: string, action: (e: Event) => void): void`
-
-This helper should be called in a `useEffect` hook to avoid redefining the action on every render of the component, like so:
+This helper should be called in a `useEffect` hook to avoid redefining the interaction on every render of the component, like so:
 
 ```javascript
 useEffect(() => {
@@ -34,11 +32,11 @@ useEffect(() => {
 }, []);
 ```
 
-Make sure the root element of a component supports the triggers you want to enable, like a `<form />` element for the `Submit` trigger, and an `<input />` element for the `Change` trigger. Wrapping these elements in a parent, like a `<div />` or a `<section />` element won't work.
+Make sure the root element of a component supports the triggers you want to enable, like a `<form />` element for the `Submit` trigger and an `<input />` element for the `Change` trigger. Wrapping these elements in a parent, like a `<div />` or a `<section />` element won't work.
 
-Multiple actions and function definitions per component are now supported! :-)
+Multiple interactions and function definitions per component are now supported! :-)
 
-Whenever you attach something like a `Change` or `Click` to call a defineFunction, the original event will be available as the first argument in your function.
+Whenever you attach something like a `Change` or `Click` to call a `B.defineFunction` the original event will be available as the first argument in your function.
 
 Return values are ignored at the moment.
 

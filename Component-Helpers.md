@@ -423,24 +423,6 @@ return <span>{index}<span>
 
 The `B.env` contains the environment. Value is `prod` in runtime mode and `dev` in the page builder.
 
-## useParams()
-
-The `useParams` hook can be used to fetch dynamic segments of the URL. Best combined with `getVariable()` and the `VARIABLE` option. The next example shows how to dynamically get the value from a `/orders/:id` endpoint URL.
-
-```jsx
-const { getVariable } = B;
-const { variableId } = options;
-
-const variable = getVariable(variableId);
-
-if (variable) {
-  const params = useParams();
-  const value = params[variable.name];
-}
-```
-
-**Note:** this function only works within the runtime environment. In the builder environment it does nothing.
-
 ## B.useFilter()
 
 Use `B.useFilter` when you want to change the value of a `FILTER` option before passing it to the `GetAll` or `GetOne` helper. For example:
@@ -467,6 +449,24 @@ const customFilter = {
 ```
 
 **NOTE:** Once the value of the `FILTER` option is resolved by the `useFilter` helper it should be passed to the `rawFilter` prop, instead of the `filter` prop, of `Getall` and `GetOne`.
+
+## useParams()
+
+The `useParams` hook can be used to fetch dynamic segments of the URL. Best combined with `getVariable()` and the `VARIABLE` option. The next example shows how to dynamically get the value from a `/orders/:id` endpoint URL.
+
+```jsx
+const { getVariable } = B;
+const { variableId } = options;
+
+const variable = getVariable(variableId);
+
+if (variable) {
+  const params = useParams();
+  const value = params[variable.name];
+}
+```
+
+**Note:** this function only works within the runtime environment. In the builder environment it does nothing.
 
 ## useLocation()
 

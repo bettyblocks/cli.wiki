@@ -15,6 +15,7 @@
 - [B.getActionInput](#bgetactioninput)
 - [B.Children](#bchildren)
 - [B.env](#benv)
+- [B.useEndpoint()](#buseendpoint)
 - [B.useFilter()](#busefilter)
 - [useParams()](#useparams)
 - [useLocation()](#uselocation)
@@ -422,6 +423,21 @@ return <span>{index}<span>
 ## B.env
 
 The `B.env` contains the environment. Value is `prod` in runtime mode and `dev` in the page builder.
+
+## B.useEndpoint()
+
+Use `B.useEndpoint` to transform the value of an `ENDPOINT` option into a path.
+
+The following example shows how to use `useEndpoint` together with `useHistory`:
+
+```jsx
+const { useEndpoint } = B;
+const { endpoint } = options;
+const history = useHistory();
+
+history.push(useEndpoint(endpoint));
+```
+
 
 ## B.useFilter()
 

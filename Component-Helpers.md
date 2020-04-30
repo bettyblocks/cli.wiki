@@ -9,6 +9,7 @@
 - [B.GetAll](#bgetall)
 - [B.GetOne](#bgetone)
 - [B.Property](#bproperty)
+- [B.useProperty()](#buseproperty)
 - [B.Text](#btext)
 - [B.useText()](#busetext)
 - [B.Action](#baction)
@@ -239,6 +240,10 @@ const { propertyId } = options;
 
 return <Property id={propertyId} /> // will return 'Betty'
 ```
+
+## B.useProperty()
+
+`B.useProperty` is the hook variant of the `B.Property` component. It can be used inside the scope of a `B.GetOne` component to resolve a fetched value.
 
 ## <B.Text>
 

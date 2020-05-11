@@ -27,7 +27,7 @@
   - [Custom Buttongroup](#custom-buttongroup)
   - [Component option helpers](#component-option-helpers)
 
-Component options appear in the sidebar of Page Builder when a component has been selected on the canvas. Component options can be defined in the prefab configuration of a component.
+Component options appear in the sidebar of Page Builder when a component has is on the canvas. Component options are in the prefab configuration of a component.
 
 ## Component option example
 
@@ -46,17 +46,17 @@ An example of a basic component option configuration is shown below:
 
 ### Type
 
-The type of the option will configure what data type the option will accept and return. It also determines what visual interface will represent the option (textfield, checkbox, dropdown, etc.). In some cases the visual representation of the option can be configured.
+The type of option will configure what data type the option will accept and return. It also determines what visual interface will represent the option (text field, checkbox, dropdown, etc.). In some cases, the visual representation of the option is configurable.
 
-The type is one of `TEXT`, `NUMBER`, `TOGGLE`, `COLOR`, `FONT`, `SIZE`, `SIZES`, `ENDPOINT`, `MODEL`, `PROPERTY`, `PROPERTIES`, `FILTER`, `VARIABLE` `THEME` or `CUSTOM`. Subtypes include `MULTILINE`, `UNIT`, `DROPDOWN` and `BUTTONGROUP`.
+The type is one of `ACTION`, `TEXT`, `NUMBER`, `TOGGLE`, `COLOR`, `FONT`, `SIZE`, `SIZES`, `ENDPOINT`, `MODEL`, `PROPERTY`, `PROPERTIES`, `FILTER`, `VARIABLE` `THEME` or `CUSTOM`. Subtypes include `MULTILINE`, `UNIT`, `DROPDOWN` and `BUTTONGROUP`.
 
-The type is a capitalized `string`.
+The type is a capitalized `string.`
 
 ### Label
 
 The label represents the option name shown in the sidebar of Page Builder once the component is selected.
 
-The label has type `string`.
+The label has type `string.`
 
 ### Key
 
@@ -145,19 +145,19 @@ Advanced configuration can be placed in a configuration object inside the option
 
 ### As
 
-The `As` field will render an alternative visual representation of the option. Text and variable can be rendered multiline, size as a unit and custom options as a dropdown or buttongroup.
+The `As` field will render an alternative visual representation of the option. Text and variable can be rendered multiline, size as a unit, and custom options as a dropdown or button group.
 
 The type is `string`.
 
 ### DependsOn
 
-Configure this field if the option depends on another option. This option is needed to define a model for the property, properties, filter and variable options.
+Configure this field if the option depends on another option. This option is needed to define a model for the property, properties, filter, and variable options.
 
 The type is `string`.
 
 ### DataType
 
-Output type of a custom option.
+The output type of a custom option.
 
 The type is `string`.
 
@@ -171,7 +171,7 @@ Check the reference below for examples of these options.
 
 ### Placeholder
 
-The `Placeholder` field will render a placeholder in the text and variable option as shown in the sidebar. Placeholders can be used for specifying a short hint that describes the expected value.
+The `Placeholder` field will render a placeholder in the text and variable option, as shown in the sidebar. You can use placeholders to specify a short hint that describes the expected value.
 
 The type is `string`.
 
@@ -179,10 +179,10 @@ The type is `string`.
 
 The condition object allows you to conditionally show/hide a component option based on another component option's value.
 The condition object consists of the following parts:
-- `type`, which can either be 'SHOW' or 'HIDE'
-- `option`, string referring to the key of the option that you want to relate to
-- `comparator`, which at this moment can only be 'EQ'
-- `value`, the value you want to compare to
+- `type`, which can either be 'SHOW' or 'HIDE.'
+- `option`, string referring to the key of the option that you want to relate.
+- `comparator`, which at this moment can only be 'EQ.'
+- `value`, the value you want to compare.
 
 ## Option reference
 
@@ -238,9 +238,9 @@ Output: `'Type your content here...'`
 }
 ```
 
-Type: `number`
+Type: `number`.
 
-Output: `27`
+Output: `27`.
 
 ## Toggle
 
@@ -255,7 +255,7 @@ Output: `27`
 }
 ```
 
-Type: `boolean`
+Type: `boolean`.
 
 Output: `true`
 
@@ -272,9 +272,9 @@ Output: `true`
 }
 ```
 
-Type: `string`
+Type: `string`.
 
-Output: `Primary`
+Output: `Primary`.
 
 Definitions:
 
@@ -318,9 +318,9 @@ Helper:
 }
 ```
 
-Type: `string`
+Type: `string`.
 
-Output: `'Title3'`
+Output: `'Title3'`.
 
 Definitions:
 
@@ -480,7 +480,7 @@ Output: `'100%'`
 }
 ```
 
-Type: `string`
+Type: `string`.
 
 Output: `'381489cd23174a5d80dfc620628d68fc'`
 
@@ -499,11 +499,11 @@ Definitions: `type id = string`
 }
 ```
 
-Type: `string`
+Type: `string`.
 
-Output: `'917e332a484249348d2dabadfc1506bf'`
+Output: `'917e332a484249348d2dabadfc1506bf'`.
 
-Definitions: `type id = string`
+Definitions: `type id = string`.
 
 ## Property
 
@@ -703,9 +703,9 @@ Type: `string`
 
 Output: `'left'`;
 
-## Custom Buttongroup
+## Custom Button Group
 
-![Custom buttongroup option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/custom-buttongroup.jpg)
+![Custom button group option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/custom-buttongroup.jpg)
 
 ```javascript
 {
@@ -740,7 +740,7 @@ Output: `'€'`;
 
 ## Component option helpers
 
-An option styling helper is available to automagically retrieve theme values from option data.
+An option styling helper is available to retrieve theme values from option data automagically.
 
 ### Setup styling helper and examples
 

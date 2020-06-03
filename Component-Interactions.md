@@ -68,6 +68,8 @@ const handleClick = event => {
 };
 ```
 
+It is advised to use custom triggers only in combination with custom functions. In addition it is advised to use custom triggers only in the react function body, instead of inlined at JSX level, like the examples below. But of course that's the best practice for any code.
+
 ## Examples
 
 Examples of interactions and triggers

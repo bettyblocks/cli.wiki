@@ -1,24 +1,20 @@
 Component interactions enable interaction between components by defining custom functions in target components that can be called by source components.
 
-Interactions are initiated by triggers (events). The following triggers are supported at the moment:
-
-- `Click`
-- `Change`
-- `Focus`
-- `Blur`
-- `Submit`
-
-The `Success` trigger is only supported in the context of the `Login` action. This will be expanded on in the future.
+## Interaction Types
 
 Two types of actions are supported at the moment:
-- Default interactions, provided by the platform
+- Standard interactions, provided by the platform
 - Custom interactions, provided by a component set
 
-The following default actions are provided at the moment:
+### Standard Interactions
+
+The following standard actions are provided at the moment:
 - `Toggle`
 - `Login`
 
-Default interactions are linked to component options. See the examples below.
+Standard interactions are linked to component options. See the examples below.
+
+### Custom Interactions
 
 Custom interactions can be defined by using the `B.defineFunction` helper in the JSX body of a component.
 
@@ -40,7 +36,41 @@ Whenever you attach something like a `Change` or `Click` to call a `B.defineFunc
 
 Return values are ignored at the moment.
 
+## Triggers
+
+Interactions are initiated by triggers (events).
+
+Two types of actions are supported at the moment:
+- Standard triggers, provided by the platform
+- Custom triggers, provided by a component set
+
+### Standard triggers
+
+The following standard triggers are supported at the moment:
+
+- `Click`
+- `Change`
+- `Focus`
+- `Blur`
+- `Submit`
+
+The `Success` trigger is only supported in the context of the `Login` action. This will be expanded on in the future.
+
+### Custom Triggers
+
+Custom triggers can be triggered by using the `B.triggerEvent` helper in the JSX body of a component.
+
+The `B.triggerEvent` signature looks as follows: `(name: string, data?: any): void`.
+
+```javascript
+const handleClick = event => {
+  B.triggerEvent("CustomClick", event);
+};
+```
+
 ## Examples
+
+Examples of interactions and triggers
 
 ### Default Toggle
 
@@ -141,6 +171,30 @@ Return values are ignored at the moment.
     hide: {
       display: 'none',
     },
+  }),
+}))();
+```
+### Custom Trigger
+
+```javascript
+(() => ({
+  name: "Button",
+  type: "BUTTON",
+  icon: "ButtonIcon",
+  orientation: "VERTICAL",
+  allowedTypes: [],
+  jsx: (() => {
+    const handleClick = event => {
+      B.triggerEvent("CustomClick", event);
+    };
+    return (
+      <button onClick={handleClick} className={classes.root}>
+        Button
+      </button>
+    );
+  })(),
+  styles: () => () => ({
+    root: {},
   }),
 }))();
 ```

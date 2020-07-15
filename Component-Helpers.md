@@ -18,6 +18,7 @@
 - [B.env](#benv)
 - [B.useEndpoint()](#buseendpoint)
 - [B.useFilter()](#busefilter)
+- [B.useFileUpload()](#busefileupload)
 - [useParams()](#useparams)
 - [useLocation()](#uselocation)
 - [useHistory()](#usehistory)
@@ -470,6 +471,35 @@ const customFilter = {
 ```
 
 **NOTE:** Once the value of the `FILTER` option is resolved by the `useFilter` helper it should be passed to the `rawFilter` prop, instead of the `filter` prop, of `Getall` and `GetOne`.
+
+## B.useFileUpload()
+
+Use `B.useFileUpload` for uploading files. Files will be temporarily stored before you submit a form.
+
+```jsx
+// Component
+const { useFileUpload } = B;
+
+const [uploadFile, { data, loading, error } = {}] = useFileUpload({
+  options: {
+    variables: {
+      fileList: [...],
+      mimeType: [...],
+    },
+    onError: errorData => {
+      ...
+    },
+    onCompleted: uploadData => {
+      ...
+    },
+  },
+});
+```
+
+The returned value will be an array of objects with the keys `name` and `url`.
+When one of the files failed, the reason will be shown in the url field.
+
+**NOTE:** When the user is behind authentication the rate limiting and max file size is increased.
 
 ## useParams()
 

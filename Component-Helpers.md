@@ -7,6 +7,7 @@
 - [B.getVariable()](#bgetvariable)
 - [B.getProperty()](#bgetproperty)
 - [B.GetAll](#bgetall)
+- [B.GetMe](#bgetme)
 - [B.GetOne](#bgetone)
 - [B.Property](#bproperty)
 - [B.useProperty()](#buseproperty)
@@ -168,6 +169,41 @@ const { modelId, filter } = options;
 ```
 
 GetAll is based on the Query component from Apollo React, see [the Apollo GraphQL documentation on the queries](https://www.apollographql.com/docs/react/v2.5/essentials/queries/) for more information.
+
+## <B.GetMe>
+
+Use the `B.GetMe` component to retrieve data of a logged in user. To query your data, you will need to provide an `authenticationProfileId`.
+
+The component must contain a function exposing the following keys:
+
+- `loading` is a boolean indicating whether data is being retrieved.
+- `error?` is either an `Error` or `undefined`.
+- `data?` is `undefined`, or an object with a Model record.
+
+An example where we query user data using the `B.GetMe` component:
+
+```jsx
+const { GetMe } = B;
+const { authenticationProfileId } = options;
+
+<B.GetMe authenticationProfileId={authenticationProfileId}>
+  {({ loading, error, data }) => {
+    if (loading) {
+      return <span>Loading...</span>;
+    }
+
+    if (error) {
+      return <span>Something went wrong: {error.message} :(</span>;
+    }
+
+    const { id } = data;
+
+    return <p>Fetched a record with ID: {id}.</p>;
+  }}
+</B.GetMe>
+```
+
+GetMe is based on the Query component from Apollo React, see [the Apollo GraphQL documentation on the queries](https://www.apollographql.com/docs/react/v2.5/essentials/queries/) for more information.
 
 ## <B.GetOne>
 

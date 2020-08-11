@@ -51,7 +51,7 @@ function multiply({ x, y }: { x: number; y: number }): number {
 }
 ```
 
-As the name implies, this function multiplies two numbers, `x` and `y` linked to the options of a source component. The return value is also a number, which will be linked to the option of a target component.
+As the name implies, this function multiplies two numbers, `x` and `y`, linked to the options of a source component. The return value is also a number, which will be linked to the option of a target component.
 
 The following types and corresponding options are supported at the moment:
 
@@ -105,6 +105,33 @@ const handleClick = event => {
 ```
 
 It is advised to use custom triggers only in combination with custom functions. In addition it is advised to use custom triggers only in the react function body, instead of inlined at JSX level, like the examples below. But of course that's the best practice for any code.
+
+### Use Options
+
+With the `useOptions` React hook it is possible to mutate options inside a component:
+
+```javascript
+const [, setOptions] = useOptions();
+
+useEffect(() =>
+  setOptions({
+    key1: 'value1',
+    key2: 'value2',
+    key3: 'value3',
+    ...
+  }),
+[]);
+```
+
+The options hook also supplies the options itself, but this is redundant because the options are already injected into the component implicitly:
+
+```javascript
+const [opts, setOpts] = useOptions();
+
+const setName = name => setOpts({ name });
+
+console.log(opts);
+```
 
 ## Examples
 
@@ -253,6 +280,22 @@ function subtotal({
 }): number {
   return quantity * price;
 }
+```
+
+### Use Options
+
+#### Update name with interaction on change
+
+```javascript
+const [, setOptions] = useOptions();
+
+useEffect(() =>
+  B.defineFunction('UpdateName', event =>
+    setOptions({
+      name: event.currentTarget.value,
+    }),
+  ),
+[]);
 ```
 
 ### Custom Filter on GetAll with event

@@ -237,6 +237,24 @@ Examples of interactions and triggers
 }))();
 ```
 
+### Global Subtotal
+
+#### Interaction
+
+File `interactions/subtotal.ts`, content:
+
+```typescript
+function subtotal({
+  quantity,
+  price,
+}: {
+  quantity: number;
+  price: number;
+}): number {
+  return quantity * price;
+}
+```
+
 ### Custom Filter on GetAll with event
 
 #### Prefab

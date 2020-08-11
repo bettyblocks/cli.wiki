@@ -1,10 +1,11 @@
-Component interactions enable interaction between components by defining custom functions in target components that can be called by source components.
+Component interactions enable communication between components by defining functions in either a file the component set or inside a target component of the set. These functions can subsequently be called by source components.
 
 ## Interaction Types
 
-Two types of actions are supported at the moment:
+Three types of interactions are supported at the moment:
 - Standard interactions, provided by the platform
-- Custom interactions, provided by a component set
+- Custom interactions, provided by a target component
+- Global interactions, provided by a component set
 
 ### Standard Interactions
 
@@ -28,13 +29,48 @@ useEffect(() => {
 }, []);
 ```
 
-Make sure the root element of a component supports the triggers you want to enable, like a `<form />` element for the `Submit` trigger and an `<input />` element for the `Change` trigger. Wrapping these elements in a parent, like a `<div />` or a `<section />` element won't work.
-
-Multiple interactions and function definitions per component are now supported! :-)
+Make sure the root element of a component supports the triggers you want to enable, like a `<form />` element for the `Submit` trigger and an `<input />` element for the `Change` trigger. Wrapping these elements in a parent, like a `<div />` or a `<section />` element won't work. These shortcomings can be mitigated by making use of custom triggers.
 
 Whenever you attach something like a `Change` or `Click` to call a `B.defineFunction` the original event will be available as the first argument in your function.
 
 Return values are ignored at the moment.
+
+### Global Interactions
+
+Global Interactions reside in the `interactions` directory of your component set, next to the `components` and `prefabs` directories.
+
+Just like standard interactions, global interactions are linked to options.
+
+Global interactions are written in TypeScript and look as follows:
+
+File `interactions/multiply.ts`, content:
+
+```typescript
+function multiply({ x, y }: { x: number; y: number }): number {
+  return x * y;
+}
+```
+
+As the name implies, this function multiplies two numbers, `x` and `y` linked to the options of a source component. The return value is also a number, which will be linked to the option of a target component.
+
+The following types and corresponding options are supported at the moment:
+
+- Type `boolean` connects to options of the type `TOGGLE`
+- Type `number` connects to options of the type `NUMBER`
+- Type `string` connects to options of the type `TEXT` and `VARIABLE`
+
+These types will be extended in the future, to support more kinds of options.
+
+Besides the types mentioned above, global interactions can also recieve arguments of the type `Event`, like so:
+
+```typescript
+function multiply({ x, y, e }: { x: number; y: number, e: Event }): number {
+  console.log(e);
+  return x * y;
+}
+```
+
+These events are suplied by the trigger (click, change, ...).
 
 ## Triggers
 

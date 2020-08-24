@@ -59,7 +59,7 @@ The following helper functions are available in custom functions:
 
 * `request(url, options)` - execute an HTTP or HTTPS request: **async**
 
-## Build your project
+## 3. Build your project
 
 The `build` command is for debugging purposes really because (at default) publishing custom code will trigger building the project first. It builds the project using [webpack](https://webpack.js.org/) under the hood and whenever a build has failed, you can use the `build` command to view the webpack output.
 
@@ -79,7 +79,7 @@ Entrypoint main = custom.js
 Done.
 ```
 
-## Publish the custom code to your application
+## 4. Publish the custom code to your application
 
 The `publish` command does the following:
 

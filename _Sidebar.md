@@ -9,6 +9,7 @@
 * [Component Options](https://github.com/bettyblocks/cli/wiki/Component-Options)
 * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Component-Helpers)
 * [Component Interactions](https://github.com/bettyblocks/cli/wiki/Component-Interactions)
+* [Custom Functions](https://github.com/bettyblocks/cli/wiki/Custom-Functions)
 * [Conventions](https://github.com/bettyblocks/cli/wiki/Conventions)
 * [Tutorials](https://github.com/bettyblocks/cli/wiki/Tutorials)
   * [Input Component](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Component)

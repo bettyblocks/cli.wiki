@@ -83,9 +83,9 @@ Done.
 
 The `publish` command does the following:
 
-1. Builds the project using [webpack](https://webpack.js.org/) unless passed the `-s` or `--skip` flag
+1. Builds the project using [webpack](https://webpack.js.org/) **unless** passed the `-s` or `--skip` flag
 2. Grooms the `functions.json` file
-3. Bumps the revision number if passed the `-b` or `--bump` flag
+3. Bumps the revision number **if** passed the `-b` or `--bump` flag
 4. Updates the custom functions meta data conforming the `functions.json` file
 5. Uploads the webpack bundle
 6. Compiles "new runtime" actions

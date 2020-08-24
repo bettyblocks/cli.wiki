@@ -14,8 +14,8 @@ In order to use custom functions within your Betty Blocks application, please fo
 
 1. [Install the CLI](https://github.com/bettyblocks/cli/wiki/Custom-Functions/#1-install-the-cli)
 2. [Initialize the custom functions project](https://github.com/bettyblocks/cli/wiki/Custom-Functions/#2-initialize-the-custom-functions-project)
-3. [Build your project](https://github.com/bettyblocks/cli/wiki/Custom-Functions/#3-build-your-project)
-4. [Publish the custom code to your application](https://github.com/bettyblocks/cli/wiki/Custom-Functions/#4-publish-the-custom-code-to-your-application)
+3. [Build your project](https://github.com/bettyblocks/cli/wiki/Custom-Functions/build-your-project)
+4. [Publish the custom code to your application](https://github.com/bettyblocks/cli/wiki/Custom-Functions/publish-the-custom-code-to-your-application)
 
 ## 1. Install the CLI
 
@@ -59,7 +59,7 @@ The following helper functions are available in custom functions:
 
 * `request(url, options)` - execute an HTTP or HTTPS request: **async**
 
-## 3. Build your project
+## Build your project
 
 The `build` command is for debugging purposes really because (at default) publishing custom code will trigger building the project first. It builds the project using [webpack](https://webpack.js.org/) under the hood and whenever a build has failed, you can use the `build` command to view the webpack output.
 
@@ -79,7 +79,7 @@ Entrypoint main = custom.js
 Done.
 ```
 
-## 4. Publish the custom code to your application
+## Publish the custom code to your application
 
 The `publish` command does the following:
 

@@ -16,8 +16,8 @@
   - [Unit](#unit)
   - [Endpoint](#endpoint)
   - [Model](#model)
+  - [Authentication profile](#authentication-profile)
   - [Property](#property)
-  - [Properties](#properties)
   - [Filter](#filter)
   - [Variable](#variable)
   - [Action](#action)
@@ -469,7 +469,7 @@ Output: `'100%'`
 
 ## Endpoint
 
-![Endpoint option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/endpoint.jpg)
+![Endpoint option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/endpoint.png)
 
 ```javascript
 {
@@ -488,7 +488,7 @@ Definitions: `type id = string`
 
 ## Model
 
-![Model option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/model.jpg)
+![Model option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/model.png)
 
 ```javascript
 {
@@ -505,9 +505,28 @@ Output: `'917e332a484249348d2dabadfc1506bf'`.
 
 Definitions: `type id = string`.
 
+## Authentication profile
+
+![Model option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/authentication-profile.png)
+
+```javascript
+{
+  type: 'AUTHENTICATION_PROFILE',
+  label: 'Auth profile',
+  key: 'authProfile',
+  value: ''
+}
+```
+
+Type: `string`.
+
+Output: `'917e332a484249348d2dabadfc1506bf'`.
+
+Definitions: `type id = string`.
+
 ## Property
 
-![Property option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/property.jpg)
+![Property option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/property.png)
 
 ```javascript
 {
@@ -522,28 +541,6 @@ Definitions: `type id = string`.
 ```
 
 Type: `string`
-
-Output: `'76c42fd76fa74227af392bdd6c7906e5'`
-
-Definitions: `type id = string`
-
-## Properties
-
-![Properties option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/properties.jpg)
-
-```javascript
-{
-  type: 'PROPERTIES',
-  label: 'Properties',
-  key: 'properties',
-  value: [],
-  configuration: {
-    dependsOn: 'model'
-  }
-}
-```
-
-Type: `Array<string>`
 
 Output: `'76c42fd76fa74227af392bdd6c7906e5'`
 
@@ -573,7 +570,7 @@ Definitions:
 
 ## Variable
 
-![Variable option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/variable.jpg)
+![Variable option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/variable.png)
 
 ```javascript
 {

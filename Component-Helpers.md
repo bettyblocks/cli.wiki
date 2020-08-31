@@ -186,7 +186,7 @@ An example where we query user data using the `B.GetMe` component:
 const { GetMe } = B;
 const { authenticationProfileId } = options;
 
-<B.GetMe authenticationProfileId={authenticationProfileId}>
+<GetMe authenticationProfileId={authenticationProfileId}>
   {({ loading, error, data }) => {
     if (loading) {
       return <span>Loading...</span>;
@@ -200,7 +200,7 @@ const { authenticationProfileId } = options;
 
     return <p>Fetched a record with ID: {id}.</p>;
   }}
-</B.GetMe>
+</GetMe>
 ```
 
 GetMe is based on the Query component from Apollo React, see [the Apollo GraphQL documentation on the queries](https://www.apollographql.com/docs/react/v2.5/essentials/queries/) for more information.

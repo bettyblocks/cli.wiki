@@ -123,7 +123,7 @@ interface Property {
 
 ## B.getCustomModelAttribute()
 
-If you know the `id` of an custom model attribute, use `B.getCustomModelAttribute` to retrieve e.g. the name of the custom model attribute:
+If you know the `id` of a custom model attribute, use `B.getCustomModelAttribute` to retrieve e.g. the name of the custom model attribute:
 
 ```javascript
 const { getCustomModelAttribute } = B;

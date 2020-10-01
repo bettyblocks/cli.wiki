@@ -647,6 +647,8 @@ Output: `381489cd23174a5d80dfc620628d68fc`
 
 ## Formdata
 
+![Formdata option](https://user-images.githubusercontent.com/11158471/94785946-a6b6a280-03d0-11eb-9da5-f5d18a2395f2.png)
+
 ```javascript
 {
   value: {

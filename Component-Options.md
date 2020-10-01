@@ -23,6 +23,7 @@
   - [Action](#action)
   - [Action input](#action-input)
   - [Formdata](#formdata)
+  - [Custom model attribute](#custommodelattribute)
   - [Theme](#theme)
   - [Custom Dropdown](#custom-dropdown)
   - [Custom Buttongroup](#custom-buttongroup)
@@ -668,6 +669,51 @@ Output: `381489cd23174a5d80dfc620628d68fc`
 ```
 
 This option is used by our form. It generates a custom model, action, and custom model variable, to handle the form data. Model ID is filled when the user chose to base the form on a model.
+
+Type: `FormDataOptionValue`
+
+Output:
+```javascript
+{
+  customModelId: "d3adec164baf46ed963bf118aab6ddb0",
+  actionId: "d73083735ea74c26bc1322ae7df8159d",
+  modelId: "6c719d701ccc4f1d8f71b541ee682a0f",
+  variableId: "3f0dc6d53986477796b0162912948a46"
+}
+```
+
+## CustomModelAttribute
+
+![Custom model attribute option](https://user-images.githubusercontent.com/11158471/94787136-298c2d00-03d2-11eb-9fbb-60e831dce95f.png)
+
+```javascript
+{
+  value: { label: ['Label'] },
+  label: 'Label',
+  key: 'customModelAttribute',
+  type: 'CUSTOM_MODEL_ATTRIBUTE',
+  configuration: {
+    allowedTypes: ['string'],
+  },
+},
+```
+
+We use this option in our form fields.
+The label in the value is used to set the default label value for the form field.
+`allowedTypes` is used for describing the type of data that can be send with the form field.
+We support `string`, `decimal`, `integer`, `date`, `date_time`, `file` and `boolean` here.
+
+After generating the custom model attribute, the value of this option will be extended with the id of this custom model attribute.
+
+Type: `CustomModelAttributeOptionValue`
+
+Output:
+```javascript
+{
+  id: "d3adec164baf46ed963bf118aab6ddb0",
+  label: ["Label"],
+}
+```
 
 ## Theme
 

@@ -645,6 +645,27 @@ Type: `string`
 
 Output: `381489cd23174a5d80dfc620628d68fc`
 
+## Formdata
+
+```javascript
+{
+  value: {
+    customModelId: null,
+    actionId: null,
+    modelId: null,
+    variableId: null,
+  },
+  label: 'Action',
+  key: 'formData',
+  type: 'FORM_DATA',
+  configuration: {
+    apiVersion: 'v1',
+  },
+},
+```
+
+This option is used by our form. It generates a custom model, action, and custom model variable, to handle the form data. Model ID is filled when the user chose to base the form on a model.
+
 ## Theme
 
 ![Theme option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/theme.png)

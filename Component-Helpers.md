@@ -6,6 +6,7 @@
 - [B.Link](#blink)
 - [B.getVariable()](#bgetvariable)
 - [B.getProperty()](#bgetproperty)
+- [B.getCustomModelAttribute()](#bgetcustommodelattribute)
 - [B.GetAll](#bgetall)
 - [B.GetMe](#bgetme)
 - [B.GetOne](#bgetone)
@@ -119,6 +120,19 @@ interface Property {
   name: string;
 }
 ```
+
+## B.getCustomModelAttribute()
+
+If you know the `id` of an custom model attribute, use `B.getCustomModelAttribute` to retrieve e.g. the name of the custom model attribute:
+
+```javascript
+const { getCustomModelAttribute } = B;
+const { name } = getCustomModelAttribute(id);
+```
+
+In our set, we use this name for the value of the name attributes of form fields.
+
+B.getCustomModelAttribute() has type `(id: string) => CustomModelAttribute`.
 
 ## <B.GetAll>
 

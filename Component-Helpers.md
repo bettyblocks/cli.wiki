@@ -130,7 +130,7 @@ const { getCustomModelAttribute } = B;
 const { name } = getCustomModelAttribute(id);
 ```
 
-In our set, we use this name for the value of the name attributes of form fields.
+In our set, we use this name for the value of the name attributes of form fields in order to send form data with the expected keys in a custom model.
 
 B.getCustomModelAttribute() has type `(id: string) => CustomModelAttribute`.
 

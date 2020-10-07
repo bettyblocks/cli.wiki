@@ -21,12 +21,12 @@ Custom interactions can be defined by using the `B.defineFunction` helper in the
 
 The `B.defineFunction` signature looks as follows: `(name: string, interaction: (e: Event) => void): void`.
 
-This helper should be called in a `useEffect` hook to avoid redefining the interaction on every render of the component, like so:
+~~This helper should be called in a `useEffect` hook to avoid redefining the interaction on every render of the component, like so:~~
 
 ```javascript
-useEffect(() => {
+/* useEffect(() => {
   B.defineFunction('Increment', e => setAmount(n => n + 1));
-}, []);
+}, []); */
 ```
 
 **UPDATE:** You no longer have to use defineFunction inside a useEffect. Using `B.defineFunction` within a useEffect can cause a stale closure in some cases. E.g. You are using options inside your defineFunction that are updated dynamically. You can still use B.defineFunction from within a useEffect, this has no negative effects if it's already working for you.

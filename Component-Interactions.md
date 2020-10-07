@@ -29,6 +29,12 @@ useEffect(() => {
 }, []);
 ```
 
+**UPDATE:** You no longer have to use defineFunction inside a useEffect. Using `B.defineFunction` within a useEffect can cause a stale closure in some cases. E.g. You are using options inside your defineFunction that are updated dynamically. You can still use B.defineFunction from within a useEffect, this has no negative effects if it's already working for you.
+
+```javascript
+B.defineFunction('Increment', e => setAmount(n => n + 1));
+```
+
 Make sure the root element of a component supports the triggers you want to enable, like a `<form />` element for the `Submit` trigger and an `<input />` element for the `Change` trigger. Wrapping these elements in a parent, like a `<div />` or a `<section />` element won't work. These shortcomings can be mitigated by making use of custom triggers.
 
 Whenever you attach something like a `Change` or `Click` to call a `B.defineFunction` the original event will be available as the first argument in your function.

@@ -6,7 +6,7 @@ Custom functions (also referred as custom code) enable application builders to e
 
 ## Can I use NPM packages?
 
-Yes **but not all** of them. As custom functions are labelled as untrusted code, they will be executed in an isolated environment. There certain restrictions in what you can do within the code (e.g. using the file system is not allowed).
+Yes **but not all** of them. As custom functions are labelled as untrusted code, they will be executed in an isolated environment. There are certain restrictions in what you can and cannot do within the code (e.g. using the file system is not allowed).
 
 ## Getting started
 

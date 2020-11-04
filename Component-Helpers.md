@@ -18,6 +18,7 @@
 - [B.getActionInput](#bgetactioninput)
 - [B.Children](#bchildren)
 - [B.env](#benv)
+- [B.InteractionScope](#binteractionscope)
 - [B.useEndpoint()](#buseendpoint)
 - [B.useFilter()](#busefilter)
 - [B.useFileUpload()](#busefileupload)
@@ -493,6 +494,24 @@ const history = useHistory();
 
 history.push(useEndpoint(endpoint));
 ```
+
+## <B.InteractionScope>
+
+In the case that you are going to render multiple instances of a **component from a component set**, it is important that you wrap that component in an interaction scope.
+
+This is necessary when you use React's `React.createElement` api on unknown components or if you render the children of your component in a loop.
+
+```jsx
+const itemComponents = items.map(item => (
+    <B.InteractionScope>
+        <div className="ListItem">{children}</div>
+    </B.InteractionScope>
+);
+
+return <div className="MyList">{itemComponents}</div>;
+```
+
+This is done so that each component has unique access to interaction events, otherwise multiple components will override each other until only one component has access.
 
 
 ## B.useFilter()

@@ -220,6 +220,6 @@ The descendants have type `ComponentConfiguration[]`.
 
 #### options
 
-An array of Component Options. These represent the Options available within the Component. Read more about Component Options in the next section.
+An array of Component Options. These represent the Options available within the Component. [Read more about Component Option](https://github.com/bettyblocks/cli/wiki/Component-Options).
 
 Options have type `Option[]`.

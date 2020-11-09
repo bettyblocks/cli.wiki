@@ -182,6 +182,10 @@ type DefaultCategory =
   | "FORM";
 ```
 
+#### beforeCreate
+
+A React component which will be rendered in a pop-up when the user drags the prefab on the canvas. Read [configurable prefabs](https://github.com/bettyblocks/cli/wiki/Configurable-Prefabs) for more info on how to use it.
+
 #### structure
 
 An array of Component Configurations for the Components in the Prefab. Read more about Component Configurations in the next section.

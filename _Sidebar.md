@@ -6,6 +6,7 @@
 * [Component System](https://github.com/bettyblocks/cli/wiki/Component-System)
 * [Prefabs](https://github.com/bettyblocks/cli/wiki/Prefabs)
   * [Component Options](https://github.com/bettyblocks/cli/wiki/Component-Options)
+  * [Configurable Prefabs](https://github.com/bettyblocks/cli/wiki/Configurable-Prefabs)
 * [Components](https://github.com/bettyblocks/cli/wiki/Components)
   * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Component-Helpers)
 * [Component Interactions](https://github.com/bettyblocks/cli/wiki/Component-Interactions)

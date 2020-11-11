@@ -76,7 +76,7 @@ Use it to select a model from the current application.
 | disabled | `boolean` | `false` | Disable all interactions with component.
 | fill | `boolean` | `false` | Fill the component width to its parent.
 | onChange | `(modelId: string) => void` | | Function which executes when a model is selected in the model selector.
-| size | `"small" | "medium" | "large"` | `"large"` | Size of the model selector.
+| size | `"small" \| "medium" \| "large"` | `"large"` | Size of the model selector.
 | value | `string` | | A model id used to show the selected model in the model selector.
 
 Example usage:
@@ -108,8 +108,8 @@ Use it to select a model from the current application.
 | Props | type | default | description
 | :--- | :--- | :--- | :---
 | modelId | `string` | | Model id of a model to add to the current scope of models to select properties from.
-| onChange | `(property: (string | Property)[]) => void` | | Function which executes when a property is selected in one of the property selectors.
-| value | `(string | Property)[]` | | An array of properties used to show the selected properties in the properties selector.
+| onChange | `(property: (string \| Property)[]) => void` | | Function which executes when a property is selected in one of the property selectors.
+| value | `(string \| Property)[]` | | An array of properties used to show the selected properties in the properties selector.
 
 Example usage:
 

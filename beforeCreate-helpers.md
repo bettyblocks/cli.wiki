@@ -103,13 +103,13 @@ Screenshot:
 
 ### PropertiesSelector
 
-Use it to select a model from the current application.
+Use it to select properties from the current page scope in the application.
 
 | Props | type | default | description
 | :--- | :--- | :--- | :---
 | modelId | `string` | | Model id of a model to add to the current scope of models to select properties from.
-| onChange | `(property: (string \| Property)[]) => void` | | Function which executes when a property is selected in one of the property selectors.
-| value | `(string \| Property)[]` | | An array of properties used to show the selected properties in the properties selector.
+| onChange* | `(property: (string \| Property)[]) => void` | | Function which executes when a property is selected in one of the property selectors.
+| value* | `(string \| Property)[]` | | An array of properties used to show the selected properties in the properties selector.
 
 Example usage:
 

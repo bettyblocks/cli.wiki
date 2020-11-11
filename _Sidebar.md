@@ -7,6 +7,7 @@
 * [Prefabs](https://github.com/bettyblocks/cli/wiki/Prefabs)
   * [Component Options](https://github.com/bettyblocks/cli/wiki/Component-Options)
   * [beforeCreate](https://github.com/bettyblocks/cli/wiki/beforecreate)
+  * [beforeCreate helpers](https://github.com/bettyblocks/cli/wiki/beforecreate-helpers)
 * [Components](https://github.com/bettyblocks/cli/wiki/Components)
   * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Component-Helpers)
 * [Component Interactions](https://github.com/bettyblocks/cli/wiki/Component-Interactions)

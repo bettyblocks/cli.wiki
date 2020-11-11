@@ -65,6 +65,36 @@ A collection of components we chose to expose. The components help to keep to th
 
 ### Header
 
+A layout helper component to get a header which complies to the Betty Blocks style guide.
+
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| title | `string` | | Title of the header.
+| subtitle | `string` | | Subtitle of the header.
+| onClose | `() => void` | | Function which is executed when the close icon in the header is clicked.
+
+
+Example usage:
+
+```jsx
+({ close, components : { Header } }) => {
+  return (
+    <Header
+      title="Configure component"
+      subtitle="Message to support the title"
+      onClose={close}
+    />
+  );
+}
+```
+
+Screenshot:
+
+
+![Header helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-header.png)
+
+
 ### Heading
 
 ### ModelSelector

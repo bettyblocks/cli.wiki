@@ -63,16 +63,42 @@ A collection of components we chose to expose. The components help to keep to th
 
 ### Footer
 
+A layout helper component to get a pop-up footer which complies to the Betty Blocks style guide.
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| onClose | `() => void` | | Function which is executed when the cancel button is clicked.
+| onSave | `() => void` | | Function which is executed when the save button is clicked.
+
+
+Example usage:
+
+```jsx
+({ close, components : { Footer }, save }) => {
+  return (
+    <Footer
+      onClose={close}
+      onSave={() => {
+        save(newPrefab);
+      }}
+    />
+  );
+}
+```
+
+Screenshot:
+
+![Footer helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-footer.png)
+
 ### Header
 
-A layout helper component to get a header which complies to the Betty Blocks style guide.
-
+A layout helper component to get a pop-up header which complies to the Betty Blocks style guide.
 
 | Props | type | default | description
 | :--- | :--- | :--- | :---
 | title | `string` | | Title of the header.
 | subtitle | `string` | | Subtitle of the header.
-| onClose | `() => void` | | Function which is executed when the close icon in the header is clicked.
+| onClose | `() => void` | | Function which is executed when the close icon is clicked.
 
 
 Example usage:
@@ -91,9 +117,7 @@ Example usage:
 
 Screenshot:
 
-
 ![Header helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-header.png)
-
 
 ### Heading
 

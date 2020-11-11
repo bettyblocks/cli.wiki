@@ -71,7 +71,7 @@ A collection of components we chose to expose. The components help to keep to th
 
 Use it to select a model from the current application.
 
-| Props    | type      | default         | description
+| Props | type | default | description
 | :--- | :--- | :--- | :---
 | disabled | `boolean` | `false` | Disable all interactions with component.
 | fill | `boolean` | `false` | Fill the component width to its parent.
@@ -102,6 +102,36 @@ Screenshot:
 ![ModelSelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-modelselector.png)
 
 ### PropertiesSelector
+
+Use it to select a model from the current application.
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| modelId | `string` | | Model id of a model to add to the current scope of models to select properties from.
+| onChange | `(property: (string | Property)[]) => void` | | Function which executes when a property is selected in one of the property selectors.
+| value | `(string | Property)[]` | | An array of properties used to show the selected properties in the properties selector.
+
+Example usage:
+
+```jsx
+({ components : { PropertiesSelector } }) => {
+  const [properties, setProperties] = React.useState(['']);
+
+  return (
+    <PropertiesSelector
+      onChange={value => {
+        setProperties(value);
+      }}
+      value={properties}
+    />
+  );
+}
+
+```
+
+Screenshot:
+
+![PropertiesSelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-propertiesselector.png)
 
 ### Text
 

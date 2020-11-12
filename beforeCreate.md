@@ -1,3 +1,5 @@
+This is a guide on the basics of `beforeCreate`. For an api reference for every exposed prop check [this page](https://github.com/bettyblocks/cli/wiki/beforecreate-helpers).
+
 ## Contents
 
 * [Basics](#basics)

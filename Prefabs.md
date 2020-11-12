@@ -184,7 +184,7 @@ type DefaultCategory =
 
 #### beforeCreate
 
-A React component which will be rendered in a pop-up when the user drags the prefab on the canvas. Read [configurable prefabs](https://github.com/bettyblocks/cli/wiki/Configurable-Prefabs) for more info on how to use it.
+A React component which will be rendered in a pop-up when the user drags the prefab on the canvas. Read [configurable prefabs](https://github.com/bettyblocks/cli/wiki/beforecreate) for more info on how to use it.
 
 #### structure
 

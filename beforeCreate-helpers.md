@@ -10,11 +10,9 @@ beforeCreate helpers provide convenient functions and Components that make it ea
   * [Button](#button)
   * [ButtonGroup](#buttongroup)
   * [ButtonGroupButton](#buttongroupbutton)
-  * [CheckBox](#checkbox)
   * [Content](#content)
   * [DeleteButton](#deletebutton)
   * [DestructiveButton](#destructivebutton)
-  * [Dropdown](#dropdown)
   * [Field](#field)
   * [Footer](#footer)
   * [Header](#header)
@@ -164,8 +162,6 @@ Screenshot:
 
 ![Button group button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-buttongroup.png)
 
-### CheckBox
-
 ### Content
 
 A layout helper component which applies spacing to comply to the Betty Blocks style guide.
@@ -239,8 +235,6 @@ Example:
 Screenshot:
 
 ![Desctructive button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-destructive.png)
-
-### Dropdown
 
 ### Field
 
@@ -323,6 +317,27 @@ Screenshot:
 ![Header helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-header.png)
 
 ### Heading
+
+`Heading` is a component from the Grommet framework. Use it to display titles which comply to the Betty Blocks style guide.
+
+Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/heading
+
+Most important props:
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| level | `"1" \| "2" \| "3" \| "4" \| "5" \| "6" \| "7"` | `"1"` | Level for the html heading element to be used.
+| size | `"small" \| "medium" \| "large" \| "xlarge"` | `"medium"` | Size of the text
+
+Example:
+
+```jsx
+<Heading size="xlarge">Hello world</Heading>
+```
+
+Screenshot:
+
+![Header helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-heading.png)
 
 ### ModelSelector
 

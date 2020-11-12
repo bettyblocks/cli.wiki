@@ -444,7 +444,7 @@ Most important props:
 Example:
 
 ```jsx
-({ components : { PropertiesSelector } }) => {
+({ components : { TextInput } }) => {
   const [state, setState] = React.useState('');
 
   return (

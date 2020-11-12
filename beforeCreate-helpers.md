@@ -43,7 +43,70 @@ A collection of components we chose to expose. The components help to keep to th
 
 ### Box
 
+`Box` is a powerfull component from the Grommet framework. Use it to easily set up layouts.
+
+Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/box
+
 ### Button
+
+`Button` is a component from the Grommet framework.
+
+Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/button
+
+We recommend only the usage of the following props:
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| color | `"blue" \| "orange" \| "purple" \| "turquoise"` | `"turquoise"` | Color of the button. Also applies to hover, focus and active styling
+| disabled | `boolean` | `false` | Disable all interactions with component
+| label | `string` | `""` | Button label
+| onClick | `() => void` | | Function executed when the button is clicked
+| plain | `boolean` | `false` | Property to create an outline button
+| primary | `boolean` | `false` | Property to create a primary button
+| size | `"small" \| "medium" \| "large"` | `"medium"` | Size of the button
+
+Examples:
+
+**Primary button**:
+
+```jsx
+<Button
+  label="Button label"
+  onClick={() => {}}
+  primary
+/>
+```
+
+Screenshot:
+
+[Primary button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-primary.png)
+
+**Secondary button**:
+
+```jsx
+<Button
+  label="Button label"
+  onClick={() => {}}
+/>
+```
+
+Screenshot:
+
+[Secondary button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-secondary.png)
+
+**Tertiary button**:
+
+```jsx
+<Button
+  label="Button label"
+  onClick={() => {}}
+  plain
+/>
+```
+
+Screenshot:
+
+[Tertiary button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-tertiary.png)
 
 ### ButtonGroup
 

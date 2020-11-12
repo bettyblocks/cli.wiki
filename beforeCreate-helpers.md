@@ -132,7 +132,61 @@ Example usage:
 
 ### DeleteButton
 
+`DeleteButton` is a component from the Grommet framework which we extended and changed styles to make it comply to the delete button in the Betty Blocks style guides.
+
+Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/button
+
+We recommend only the usage of the following props:
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| disabled | `boolean` | `false` | Disable all interactions with component
+| label | `string` | `""` | Button label
+| onClick | `() => void` | | Function executed when the button is clicked
+| size | `"small" \| "medium" \| "large"` | `"medium"` | Size of the button
+
+Example:
+
+```jsx
+<DeleteButton
+  label="Button text"
+  onClick={() => {}}
+/>
+```
+
+Screenshot:
+
+![Delete button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-delete.png)
+
+**NOTE:** This is the hover state of the delete button. The normal state is the same as the secondary button.
+
 ### DestructiveButton
+
+`DestructiveButton` is a component from the Grommet framework which we extended and changed styles to make it comply to the destructive button in the Betty Blocks style guides.
+
+Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/button
+
+We recommend only the usage of the following props:
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| disabled | `boolean` | `false` | Disable all interactions with component
+| label | `string` | `""` | Button label
+| onClick | `() => void` | | Function executed when the button is clicked
+| size | `"small" \| "medium" \| "large"` | `"medium"` | Size of the button
+
+Example:
+
+```jsx
+<DestructiveButton
+  label="Button text"
+  onClick={() => {}}
+/>
+```
+
+Screenshot:
+
+![Desctructive button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-destructive.png)
 
 ### Dropdown
 

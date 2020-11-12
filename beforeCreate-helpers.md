@@ -337,7 +337,7 @@ Example:
 
 Screenshot:
 
-![Header helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-heading.png)
+![Heading helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-heading.png)
 
 ### ModelSelector
 
@@ -405,6 +405,26 @@ Screenshot:
 ![PropertiesSelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-propertiesselector.png)
 
 ### Text
+
+`Text` is a component from the Grommet framework. Use it to display text which complies to the Betty Blocks style guide.
+
+Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/text
+
+Most important props:
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| size | `"xsmall" \| "small" \| "medium" \| "large"` | `"medium"` | Size of the text
+
+Example:
+
+```jsx
+<Text>Hello world</Text>
+```
+
+Screenshot:
+
+![Text helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-text.png)
 
 ### TextInput
 

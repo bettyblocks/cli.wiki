@@ -79,7 +79,7 @@ Examples:
 
 Screenshot:
 
-[Primary button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-primary.png)
+![Primary button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-primary.png)
 
 **Secondary button**:
 
@@ -92,7 +92,7 @@ Screenshot:
 
 Screenshot:
 
-[Secondary button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-secondary.png)
+![Secondary button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-secondary.png)
 
 **Tertiary button**:
 
@@ -106,7 +106,7 @@ Screenshot:
 
 Screenshot:
 
-[Tertiary button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-tertiary.png)
+![Tertiary button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-button-tertiary.png)
 
 ### ButtonGroup
 

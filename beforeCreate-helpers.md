@@ -71,7 +71,7 @@ Examples:
 
 ```jsx
 <Button
-  label="Button label"
+  label="Button text"
   onClick={() => {}}
   primary
 />
@@ -85,7 +85,7 @@ Screenshot:
 
 ```jsx
 <Button
-  label="Button label"
+  label="Button text"
   onClick={() => {}}
 />
 ```
@@ -98,7 +98,7 @@ Screenshot:
 
 ```jsx
 <Button
-  label="Button label"
+  label="Button text"
   onClick={() => {}}
   plain
 />

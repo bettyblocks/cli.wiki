@@ -53,6 +53,20 @@ A collection of components we chose to expose. The components help to keep to th
 
 ### Content
 
+A layout helper component which applies spacing to comply to the Betty Blocks style guide.
+
+Example usage:
+
+```jsx
+({ components : { Content } }) => {
+  return (
+    <Content>
+      Your content here...
+    </Content>
+  );
+}
+```
+
 ### DeleteButton
 
 ### DestructiveButton

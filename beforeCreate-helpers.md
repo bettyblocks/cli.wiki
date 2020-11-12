@@ -110,7 +110,59 @@ Screenshot:
 
 ### ButtonGroup
 
+A button group with the functionality of a radio button group. Use it together with [ButtonGroupButton](#buttongroupbutton).
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| color | `"purple" \| "turquoise" \| "blue" \| "orange"` | `"turquoise"` | Color of the button group. Also applies to hover, focus and active styling
+| fill | `boolean` | `false` | Fill the component width to its parent.
+| onChange* | `(event: React.ChangeEvent<HTMLInputElement>) => void` | | Function which executes when a button is selected in the button group
+| value | `string` | | Value of the button group button which should be shown as active
+| size | `"small" \| "medium" \| "large"` | `"medium"` | Size of the button group
+
+Example:
+
+See [ButtonGroupButton](#buttongroupbutton) for a usage example.
+
+Screenshot:
+
+See [ButtonGroupButton](#buttongroupbutton) for a screenshot.
+
 ### ButtonGroupButton
+
+A button group button to use inside a [ButtonGroup](#buttongroup).
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| disabled | `boolean` | `false` | Disable all interactions with component
+| label | `string` | | Label of the button group button
+| name* | `string` | | Should be the same string as other button group buttons in the current button group to make the radio button functionality work
+| value | `string` | | Unique string which is available in [ButtonGroup](#buttongroup)'s callback function's argument as `event.target.value`
+
+Example:
+
+```jsx
+({ components : { ButtonGroup, ButtonGroupButton } }) => {
+  const [state, setState] = React.useState('a');
+
+  return (
+    <ButtonGroup
+      onChange={({ target: { value } }) => {
+        setState(value);
+      }}
+      value={state}
+    >
+      <ButtonGroupButton label="Option a" value="a" name="options" />
+      <ButtonGroupButton label="Option b" value="b" name="options" />
+      <ButtonGroupButton label="Option c" value="c" name="options" />
+    </ButtonGroup>
+  );
+}
+```
+
+Screenshot:
+
+![Button group button](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-buttongroup.png)
 
 ### CheckBox
 
@@ -299,7 +351,6 @@ Example usage:
     />
   );
 }
-
 ```
 
 Screenshot:

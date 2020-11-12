@@ -1,4 +1,6 @@
-beforeCreate helpers provide convenient functions and Components that make it easier to configure your Prefabs with the beforeCreate pop-up. The following props are available inside the beforeCreate component:
+`beforeCreate` helpers provide convenient functions and Components that make it easier to configure your Prefabs with the `beforeCreate` pop-up. For a basic explanation of `beforeCreate` check [this page](https://github.com/bettyblocks/cli/wiki/beforecreate).
+
+The following props are available inside the beforeCreate component:
 
 ## Contents
 

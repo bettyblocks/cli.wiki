@@ -21,7 +21,6 @@ beforeCreate helpers provide convenient functions and Components that make it ea
   * [PropertiesSelector](#propertiesselector)
   * [Text](#text)
   * [TextInput](#textinput)
-  * [Toggle](#toggle)
 
 ## prefab
 

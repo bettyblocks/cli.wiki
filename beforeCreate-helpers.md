@@ -397,7 +397,6 @@ Example usage:
     />
   );
 }
-
 ```
 
 Screenshot:
@@ -427,5 +426,45 @@ Screenshot:
 ![Text helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-text.png)
 
 ### TextInput
+
+`TextInput` is a component from the Grommet framework. Use it to display text inputs which comply to the Betty Blocks style guide.
+
+Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/textinput
+
+Most important props:
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| disabled | `boolean` | `false` | Disable all interactions with component
+| name | `string` | | The name of the text input for when in a form
+| onChange | `(event: React.ChangeEvent<HTMLInputElement>) => void` | | Function which executes when text is changed in the text input
+| placeholder | `string` | | Text input placeholder text
+| size | `"medium" \| "large"` | `"medium"` | Size of the text input
+
+Example:
+
+```jsx
+({ components : { PropertiesSelector } }) => {
+  const [state, setState] = React.useState('');
+
+  return (
+    <TextInput
+      placeholder="Placeholder..."
+      value={state}
+      onChange={({ target: { value } }) => {
+        setState(value)
+      }}
+    />
+  );
+}
+```
+
+Screenshot:
+
+![Text input helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-textinput-1.png)
+
+Focussed:
+
+![Text input helper active](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-textinput-2.png)
 
 ### Toggle

@@ -75,6 +75,26 @@ Example usage:
 
 ### Field
 
+A layout helper component to wrap around input components to add a label and spacing which both comply to the Betty Blocks style guide.
+
+Example usage:
+
+```jsx
+({ components : { Content, Field, ModelSelector } }) => {
+  return (
+    <Content>
+      <Field label="Model">
+        <ModelSelector ... />
+      </Field>
+    </Content>
+  );
+}
+```
+
+Screenshot:
+
+![Field helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-field.png)
+
 ### Footer
 
 A layout helper component to get a pop-up footer which complies to the Betty Blocks style guide.

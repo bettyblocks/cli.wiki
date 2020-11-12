@@ -466,5 +466,3 @@ Screenshot:
 Focussed:
 
 ![Text input helper active](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-textinput-2.png)
-
-### Toggle

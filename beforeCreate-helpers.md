@@ -30,7 +30,7 @@ An object which contains the original prefab.
 
 ## save
 
-A function which accepts a (mutated) prefab as an argument. When called the `beforeCreate` pop-up will close and the prefab will be added to the canvas.
+A function that accepts a (mutated) prefab as an argument. When called the `beforeCreate` pop-up will close and the prefab will be added to the canvas.
 
 ## close
 
@@ -38,17 +38,17 @@ A function which closes the pop-up and prevents the prefab from being dropped on
 
 ## components
 
-A collection of components we made available for you to use. The components help to keep to the Betty Blocks style guide and give read access to meta data. Here is a list in alphabetical order containing every component we expose, their API and an example on how to use them:
+A collection of components we made available for you to use. The components help to keep to the Betty Blocks style guide and give read access to metadata. Here is a list in alphabetical order containing every component we expose, their API, and an example on how to use them:
 
 ### Box
 
-`Box` is a powerful component from the Grommet framework. Use it to easily set up layouts.
+`Box` is a powerful component of the Grommet framework. Use it to easily set up layouts.
 
 Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/box
 
 ### Button
 
-`Button` is a component from the Grommet framework.
+`Button` is a component of the Grommet framework.
 
 Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/button
 
@@ -165,7 +165,7 @@ Screenshot:
 
 ### Content
 
-A layout helper component which applies spacing to comply to the Betty Blocks style guide.
+A layout helper component that applies spacing to comply with the Betty Blocks style guide.
 
 Example usage:
 
@@ -181,7 +181,7 @@ Example usage:
 
 ### DeleteButton
 
-`DeleteButton` is a component from the Grommet framework which we extended and changed styles to make it comply to the delete button in the Betty Blocks style guides.
+`DeleteButton` is a component from the Grommet framework which we extended and changed styles to make it comply with the delete button in the Betty Blocks style guides.
 
 Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/button
 
@@ -211,7 +211,7 @@ Screenshot:
 
 ### DestructiveButton
 
-`DestructiveButton` is a component from the Grommet framework which we extended and changed styles to make it comply to the destructive button in the Betty Blocks style guides.
+`DestructiveButton` is a component from the Grommet framework which we extended and changed styles to make it comply with the destructive button in the Betty Blocks style guides.
 
 Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/button
 
@@ -239,7 +239,7 @@ Screenshot:
 
 ### Field
 
-A layout helper component to wrap around input components to add a label and spacing which both comply to the Betty Blocks style guide.
+A layout helper component to wrap around input components to add a label and spacing which both comply with the Betty Blocks style guide.
 
 Example usage:
 
@@ -261,7 +261,7 @@ Screenshot:
 
 ### Footer
 
-A layout helper component to get a pop-up footer which complies to the Betty Blocks style guide.
+A layout helper component to get a pop-up footer that complies with the Betty Blocks style guide.
 
 | Props | type | default | description
 | :--- | :--- | :--- | :---
@@ -290,7 +290,7 @@ Screenshot:
 
 ### Header
 
-A layout helper component to get a pop-up header which complies to the Betty Blocks style guide.
+A layout helper component to get a pop-up header which complies with the Betty Blocks style guide.
 
 | Props | type | default | description
 | :--- | :--- | :--- | :---
@@ -319,7 +319,7 @@ Screenshot:
 
 ### Heading
 
-`Heading` is a component from the Grommet framework. Use it to display titles which comply to the Betty Blocks style guide.
+`Heading` is a component of the Grommet framework. Use it to display titles that comply with the Betty Blocks style guide.
 
 Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/heading
 
@@ -406,7 +406,7 @@ Screenshot:
 
 ### Text
 
-`Text` is a component from the Grommet framework. Use it to display text which complies to the Betty Blocks style guide.
+`Text` is a component of the Grommet framework. Use it to display text which complies with the Betty Blocks style guide.
 
 Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/text
 
@@ -428,7 +428,7 @@ Screenshot:
 
 ### TextInput
 
-`TextInput` is a component from the Grommet framework. Use it to display text inputs which comply to the Betty Blocks style guide.
+`TextInput` is a component of the Grommet framework. Use it to display text inputs that comply with the Betty Blocks style guide.
 
 Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/textinput
 

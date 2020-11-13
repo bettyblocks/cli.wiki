@@ -1,4 +1,4 @@
-This is a guide on the basics of `beforeCreate`. For an api reference for every exposed prop check [this page](https://github.com/bettyblocks/cli/wiki/beforecreate-helpers).
+This is a guide on the basics of `beforeCreate`. For an API reference for every exposed prop check [this page](https://github.com/bettyblocks/cli/wiki/beforecreate-helpers).
 
 ## Contents
 
@@ -68,7 +68,7 @@ This results in the following pop-up:
 For mutating the original prefab you need two things:
 
 * The original prefab
-* A function which accepts a (mutated) prefab as an argument. When called the `beforeCreate` pop-up will close and the prefab will be added to the canvas
+* A function that accepts a (mutated) prefab as an argument. When called the `beforeCreate` pop-up will close and the prefab will be added to the canvas
 
 Both are exposed as props in the `beforeCreate` component as `prefab` and `save`. The following example shows how to use a text input to set the value of the `Content` option in the `HelloWorld` component.
 
@@ -122,13 +122,13 @@ Both are exposed as props in the `beforeCreate` component as `prefab` and `save`
 }))();
 ```
 
-This results in the following behaviour:
+This results in the following behavior:
 
 ![Text input in configurable prefabs](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-explanation-2.gif)
 
 ### Layout
 
-To have your pop-up comply to the Betty Blocks style guides we expose component helpers. The following example converts the pop-up from the previous exmample into a pop-up which complies to the Betty Blocks style guide:
+To have your pop-up comply with the Betty Blocks style guides we expose component helpers. The following example converts the pop-up from the previous example into a pop-up which complies with the Betty Blocks style guide:
 
 ```javascript
 (() => ({
@@ -188,4 +188,4 @@ To have your pop-up comply to the Betty Blocks style guides we expose component 
 
 This results in the following pop-up:
 
-![Pop-up which complies to the Betty Blocks style guide in configurable prefabs](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-explanation-3.png)
+![Pop-up which complies with the Betty Blocks style guide in configurable prefabs](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-explanation-3.png)

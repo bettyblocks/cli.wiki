@@ -38,11 +38,11 @@ A function which closes the pop-up and prevents the prefab from being dropped on
 
 ## components
 
-A collection of components we chose to expose. The components help to keep to the Betty Blocks style guide and give read access to meta data. Here is a list in alphabetical order containing every component we expose, their API and an example on how to use them:
+A collection of components we made available for you to use. The components help to keep to the Betty Blocks style guide and give read access to meta data. Here is a list in alphabetical order containing every component we expose, their API and an example on how to use them:
 
 ### Box
 
-`Box` is a powerfull component from the Grommet framework. Use it to easily set up layouts.
+`Box` is a powerful component from the Grommet framework. Use it to easily set up layouts.
 
 Check Grommet's documentation to see how it can be used and which props are available: https://v2.grommet.io/box
 

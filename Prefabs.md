@@ -184,7 +184,13 @@ type DefaultCategory =
 
 #### beforeCreate
 
-A React component which will be rendered in a pop-up when the user drags the prefab on the canvas. Read [configurable prefabs](https://github.com/bettyblocks/cli/wiki/beforecreate) for more info on how to use it.
+A React component which will be rendered in a pop-up when the user drags the prefab on the canvas.
+
+Use this feature to guide your user when he/she is using your prefab. Maybe your prefab works best when certain options are filled in? Make sure to let the user set those options in the pop-up! For example a data table is of no use when it doesn't display any data. Let the user select the data to show in the data table before it is dropped on the canvas!
+
+![Data table before create example](https://github.com/bettyblocks/cli-wiki-images/raw/master/prefab-beforecreate-example.png)
+
+Go to [this page](https://github.com/bettyblocks/cli/wiki/beforecreate) for more info on how to use it.
 
 #### structure
 

@@ -53,7 +53,7 @@ The following keys are required:
 
 The name of the Prefab in the Page Builder sidebar.
 
-In the following screenshot the Prefab names have been marked Betty red.
+In the following screenshot, the Prefab names have been marked Betty red.
 
 ![Prefab names as they appear in the Page Builder sidebar.](https://github.com/bettyblocks/cli-wiki-images/blob/master/name_highlighted.png)
 
@@ -63,7 +63,7 @@ The name has type `string`.
 
 The icon in the Page Builder sidebar next to the Prefab name.
 
-In the following screenshot the Prefab icons have been given a Betty red background.
+In the following screenshot, the Prefab icons have been given a Betty red background.
 
 ![Icons as they appear in the Page Builder sidebar, marked red.](https://github.com/bettyblocks/cli-wiki-images/raw/master/icon_highlighted.png)
 
@@ -186,7 +186,7 @@ type DefaultCategory =
 
 A React component which will be rendered in a pop-up when the user drags the prefab on the canvas.
 
-Use this feature to guide your user when he/she is using your prefab. Maybe your prefab works best when certain options are filled in? Make sure to let the user set those options in the pop-up! For example a data table is of no use when it doesn't display any data. Let the user select the data to show in the data table before it is dropped on the canvas!
+Use this feature to guide your user when he/she is using your prefab. Maybe your prefab works best when certain options are filled in? Make sure to let the user set those options in the pop-up! For example, a data table is of no use when it doesn't display any data. Let the user select the data to show in the data table before it is dropped on the canvas!
 
 ![Data table before create example](https://github.com/bettyblocks/cli-wiki-images/raw/master/prefab-beforecreate-example.png)
 

@@ -22,6 +22,7 @@ The following props are available inside the beforeCreate component:
   * [ModelSelector](#modelselector)
   * [PropertySelector](#propertyselector)
   * [PropertiesSelector](#propertiesselector)
+  * [EndpointSelector](#endpointselector)
   * [Text](#text)
   * [TextInput](#textinput)
 
@@ -376,9 +377,7 @@ Screenshot:
 
 ### PropertySelector
 
-Use it to select a model from the current application.
-
-  modelId?: string;
+Use it to select a property from the current application in the current data scope.
 
 | Props | type | default | description
 | :--- | :--- | :--- | :---
@@ -440,6 +439,39 @@ Example usage:
 Screenshot:
 
 ![PropertiesSelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-propertiesselector.png)
+
+### EndpointSelector
+
+Use it to select a endpoint from the current application.
+
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| methods | `RequestMethod[]` | `["GET"]` | A list of requrst methods which decides the scope of endpoints displayed in the endpoint browser.
+| fill | `boolean` | `false` | Fill the component width to its parent.
+| onChange | `(property: (string \| Property)[]) => void` | | Function which executes when a endpoint is selected in one of the endpoint selectors
+| value* | `(string \| string[])` | | A endpoint id used to show the selected endpoint in the endpoint selector.
+
+Example usage:
+
+```jsx
+({ components : { EndpointSelector } }) => {
+  const [property, setProperty] = React.useState('');
+
+  return (
+    <EndpointSelector
+      onChange={value => {
+        setProperty(value);
+      }}
+      value={property}
+    />
+  );
+}
+```
+
+Screenshot:
+
+![EndpointSelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-endpointselector.png)
 
 ### Text
 

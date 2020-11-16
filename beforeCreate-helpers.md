@@ -20,6 +20,7 @@ The following props are available inside the beforeCreate component:
   * [Header](#header)
   * [Heading](#heading)
   * [ModelSelector](#modelselector)
+  * [PropertySelector](#propertyselector)
   * [PropertiesSelector](#propertiesselector)
   * [Text](#text)
   * [TextInput](#textinput)
@@ -372,6 +373,42 @@ Example usage:
 Screenshot:
 
 ![ModelSelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-modelselector.png)
+
+### PropertySelector
+
+Use it to select a model from the current application.
+
+  modelId?: string;
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| disabled | `boolean` | `false` | Disable all interactions with component.
+| fill | `boolean` | `false` | Fill the component width to its parent.
+| modelId | `string` | | Model id of a model to add to the current scope of models to select properties from.
+| onChange | `(property: (string \| Property)[]) => void` | | Function which executes when a property is selected in one of the property
+| size | `"small" \| "medium" \| "large"` | `"large"` | Size of the property selector.
+| value* | `(string \| string[])` | | A property id used to show the selected property in the property selector.
+
+Example usage:
+
+```jsx
+({ components : { PropertySelector } }) => {
+  const [property, setProperty] = React.useState('');
+
+  return (
+    <PropertySelector
+      onChange={value => {
+        setProperty(value);
+      }}
+      value={property}
+    />
+  );
+}
+```
+
+Screenshot:
+
+![PropertySelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-propertyselector.png)
 
 ### PropertiesSelector
 

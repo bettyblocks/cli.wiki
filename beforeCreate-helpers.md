@@ -449,21 +449,21 @@ Use it to select a endpoint from the current application.
 | :--- | :--- | :--- | :---
 | methods | `RequestMethod[]` | `["GET"]` | A list of requrst methods which decides the scope of endpoints displayed in the endpoint browser.
 | fill | `boolean` | `false` | Fill the component width to its parent.
-| onChange | `(property: (string \| Property)[]) => void` | | Function which executes when a endpoint is selected in one of the endpoint selectors
-| value* | `(string \| string[])` | | A endpoint id used to show the selected endpoint in the endpoint selector.
+| onChange | `(endpoint: string) => void` | | Function which executes when a endpoint is selected in one of the endpoint selectors
+| value* | `string` | | A endpoint id used to show the selected endpoint in the endpoint selector.
 
 Example usage:
 
 ```jsx
 ({ components : { EndpointSelector } }) => {
-  const [property, setProperty] = React.useState('');
+  const [endpoint, setEndpoint] = React.useState('');
 
   return (
     <EndpointSelector
-      onChange={value => {
-        setProperty(value);
+      onChange={endpoint => {
+        setProperty(endpoint);
       }}
-      value={property}
+      value={endpoint}
     />
   );
 }

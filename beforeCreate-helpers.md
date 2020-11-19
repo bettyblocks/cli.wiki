@@ -384,9 +384,9 @@ Use it to select a property from the current application in the current data sco
 | disabled | `boolean` | `false` | Disable all interactions with component.
 | fill | `boolean` | `false` | Fill the component width to its parent.
 | modelId | `string` | | Model id of a model to add to the current scope of models to select properties from.
-| onChange | `(property: (string \| Property)[]) => void` | | Function which executes when a property is selected in one of the property
+| onChange | `(property: string \| Property) => void` | | Function which executes when a property is selected in one of the property
 | size | `"small" \| "medium" \| "large"` | `"large"` | Size of the property selector.
-| value* | `(string \| string[])` | | A property id used to show the selected property in the property selector.
+| value* | `string \| Property` | | A property id used to show the selected property in the property selector.
 
 Example usage:
 
@@ -447,7 +447,6 @@ Use it to select a endpoint from the current application.
 
 | Props | type | default | description
 | :--- | :--- | :--- | :---
-| methods | `RequestMethod[]` | `["GET"]` | A list of requrst methods which decides the scope of endpoints displayed in the endpoint browser.
 | fill | `boolean` | `false` | Fill the component width to its parent.
 | onChange | `(endpoint: string) => void` | | Function which executes when a endpoint is selected in one of the endpoint selectors
 | value* | `string` | | A endpoint id used to show the selected endpoint in the endpoint selector.

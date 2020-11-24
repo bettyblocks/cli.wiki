@@ -416,14 +416,14 @@ Use it to select properties from the current page scope in the application.
 | Props | type | default | description
 | :--- | :--- | :--- | :---
 | modelId | `string` | | Model id of a model to add to the current scope of models to select properties from.
-| onChange* | `(property: (string \| Property)[]) => void` | | Function which executes when a property is selected in one of the property selectors.
-| value* | `(string \| Property)[]` | | An array of properties used to show the selected properties in the properties selector.
+| onChange* | `(property: Property[]) => void` | | Function which executes when a property is selected in one of the property selectors.
+| value* | `Property[]` | | An array of properties used to show the selected properties in the properties selector.
 
 Example usage:
 
 ```jsx
 ({ components : { PropertiesSelector } }) => {
-  const [properties, setProperties] = React.useState(['']);
+  const [properties, setProperties] = React.useState([]);
 
   return (
     <PropertiesSelector
@@ -442,7 +442,7 @@ Screenshot:
 
 ### EndpointSelector
 
-Use it to select a endpoint from the current application.
+Use it to select an endpoint from the current application.
 
 
 | Props | type | default | description

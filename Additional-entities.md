@@ -33,7 +33,7 @@ type EventKind =
   | "update"
 ```
 
-### Prefab actions example
+### Example
 You can add an actions array to our prefab like this:
 ```js
 (() => ({
@@ -97,7 +97,7 @@ type VariableKind =
   | "object"
 ```
 
-### Prefab variables example
+### Example
 The variable entity with the actions entity can look like the example below. 
 
 ```js

@@ -98,31 +98,4 @@ structure: [
 ]
 ```
 
-To make the FORM_DATA option work we need to connect the customModelId, actionId and variableId we created in steps 1 and 2. To do this we’re using the same refs. The modelId will be set by using the beforeCreate.
-
-```js
-structure: [
-  {
-    name: 'Button',
-    options: [
-      {
-        label: 'Action',
-        key: 'actionId',
-        type: 'ACTION',
-        ref: {
-          value: '#actionId',
-        },
-        configuration: {
-          apiVersion: 'v1',
-          condition: {
-            type: 'SHOW',
-            option: 'linkType',
-            comparator: 'EQ',
-            value: 'action',
-          },
-        },
-      }
-    ]
-  }
-]
-```
+To make the FORM_DATA component option work we need to connect the customModelId, actionId and variableId we created in steps 1 and 2. To do this we’re using the same refs. The modelId will be set by using the beforeCreate.

@@ -53,7 +53,7 @@ You can add an actions array to our prefab like this:
           kind: 'create',
           options: {
             modelId: '', // can be set via beforeCreate
-            assign: [],
+            assign: [], // can be set via beforeCreate
           }
         },
         {
@@ -62,7 +62,7 @@ You can add an actions array to our prefab like this:
             ref: {
               object: '#objectVariableId',
             },
-            assign: [],
+            assign: [], // can be set via beforeCreate
           },
         },
       ],
@@ -120,7 +120,7 @@ The variable entity with the actions entity can look like the example below.
             ref: {
               object: '#objectVariableId',
             },
-            assign: [],
+            assign: [], // can be set via beforeCreate
           },
         },
       ],

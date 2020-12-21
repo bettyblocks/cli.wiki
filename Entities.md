@@ -32,10 +32,6 @@ First we need to define the actions array in our prefab. There is a maximum of 5
 }))()
 ```
 
-[The action can have a name defined, this key is optional. If you leave out the name this will be auto-generated in the following format:]
-
-{Page name} - {Component name} (Generated)
-
 As you can see in the example above, we added an endpointId to the action entity. This is required to execute the action in runtime. If the endpointId is supplied an endpoint will be automatically generated and connected to the action.
 
 Each action can have an event array where you can define one or multiple events, for now it is only possible to add events to the root level of the actions. We have set a maximum of 50 events per action.

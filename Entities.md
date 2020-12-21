@@ -1,6 +1,6 @@
 # Actions
 
-This page will teach you how to create actions from a prefab so you can create your own prefabs that automatically create: actions, events and variables. We will go over all the things that we added to support the createForm and the updateForm prefabs from the default component set. These prefabs automatically generate inputs based on the properties that the user selectors and make the form work in runtime without needing to configure the action.
+This page will teach you how to create actions from a prefab so you can create your own prefabs that automatically creates actions, events and variables. We will go over all the things that we added to support the createForm and the updateForm prefabs from the default component set. These prefabs automatically generate inputs based on the properties that the user selectors and make the form work in runtime without needing to configure the action.
 
 There are three parts required in your prefab to implement actions with the goal described above.
 

@@ -4,7 +4,7 @@ Besides component options, you can create actions and variables from a prefab th
 
 * [Actions](#basics)
   * [Suppored event kinds](#mutate-prefab)
-  *[Required fields](#mutate-prefab)
+  * [Required fields](#mutate-prefab)
   * [Prefab actions example](#layout)
 * [Variables](#basics)
   * [Required fields](#mutate-prefab)

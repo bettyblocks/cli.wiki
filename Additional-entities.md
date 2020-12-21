@@ -1,4 +1,4 @@
-Besides component options, you can create actions and variables from a prefab those are called entities. If you want to make your entities dynamic based on user input we recommend using the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Prefabs#beforecreate). Entities can be linked to each other by [references](https://github.com/bettyblocks/cli/wiki/Prefabs#references). If you are not familiar with [references](https://github.com/bettyblocks/cli/wiki/Prefabs#references) we recommended reading this first.
+Besides component options, you can create actions and variables from a prefab. Those are called entities. If you want to make your entities dynamic based on user input we recommend using the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Prefabs#beforecreate). Entities can be linked to each other by [references](https://github.com/bettyblocks/cli/wiki/Prefabs#references). If you are not familiar with [references](https://github.com/bettyblocks/cli/wiki/Prefabs#references) we recommended reading this first.
 
 ## Contents
 

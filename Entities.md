@@ -4,7 +4,7 @@
 ## Actions
 
 
-# Required fields
+### Required fields
 The action entity comprises of the following fields:
 
 | Fields      			        | Required?  | Type                |

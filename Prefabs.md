@@ -84,6 +84,7 @@ type Icon =
   | "Column3Icon"
   | "ColumnIcon"
   | "ContainerIcon"
+  | "CreateFormIcon"
   | "DataContainer"
   | "DataTable"
   | "DataTableBody"
@@ -143,6 +144,7 @@ type Icon =
   | "TimePickerIcon"
   | "TitleIcon"
   | "UnorderedListIcon"
+  | "UpdateFormIcon"
   | "UrlInputIcon";
 ```
 

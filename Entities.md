@@ -69,6 +69,13 @@ The variable entity comprises of the following fields:
 | id   					| no         |   uuid              |
 | endpoint_id   			| no         |   uuid              |
 
+We currently support the following variable kinds:
+```typescript
+type VariableKind =
+  | "construct" // Custom model
+  | "object"
+```
+
 
 The variable entity looks like this: 
 

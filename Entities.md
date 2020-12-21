@@ -44,6 +44,15 @@ You can add an actions array to our prefab like this:
             assign: [],
           }
         },
+        {
+          kind: 'update',
+          options: {
+            ref: {
+              object: '#objectVariableId',
+            },
+            assign: [],
+          },
+        },
       ],
     },
   ],

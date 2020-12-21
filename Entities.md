@@ -36,6 +36,14 @@ As you can see in the example above, we added an endpointId to the action entity
 
 Each action can have an event array where you can define one or multiple events, it is only possible to add events to the root level of the actions. We have set a maximum of 50 events per action.
 
+We currently support the following events:
+```typescript
+type ActionEvent =
+  | "create"
+  | "update"
+```
+
+
 ## Variables
 
 We need a customModel input variable on the endpoint to facilitate the goal we defined at the start of this page. The variable array is defined on the root structure:

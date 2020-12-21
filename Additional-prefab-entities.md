@@ -66,7 +66,7 @@ Each action can have an event array where you can define one or multiple events,
 
 ## Variables
 
-You can define a variable entity at the root level of your prefab. This variable entity can be used to create variables that you can connect to an action. If you want to make your variables dynamic based on user input we recommend using the `beforeCreate`.
+You can define variables at the root level of your prefab. This variable entity can be used to create variables that you can connect to an action. If you want to make your variables dynamic based on user input we recommend using the `beforeCreate`.
 
 ### Required fields
 The variable entity comprises the following fields:

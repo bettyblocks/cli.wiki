@@ -46,7 +46,7 @@ type EventKind =
 
 ## Variables
 
-We need a customModel input variable on the endpoint to facilitate the goal we defined at the start of this page. The variable array is defined on the root level of the prefab:
+We need a customModel input variable on the endpoint to facilitate the goal we defined at the start of this page. The variable array is defined on the root level of the prefab.
 
 ```js
 variables: [

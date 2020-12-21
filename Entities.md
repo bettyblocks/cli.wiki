@@ -38,7 +38,7 @@ Each action can have an event array where you can define one or multiple events,
 
 We currently support the following events:
 ```typescript
-type ActionEvent =
+type EventKind =
   | "create"
   | "update"
 ```

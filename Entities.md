@@ -63,7 +63,7 @@ variables: [
 ]
 ```
 
-In the example above we use the construct (Custom Model) kind. This creates an input-variable on the specified endpoint so it’s important that endpointId matches with the endpointId specified in the action, if you need more information about refs you can read more here.
+In the example above we use the construct (Custom Model) kind. This creates an input-variable on the specified endpoint so it’s important that endpointId matches with the endpointId specified in the action. You can do this with help of the ref key if you need more information about refs you can read more here.
 
 The modelId in this example is empty because we’re setting this modelId with a beforeCreate modal, learn more about the beforeCreate [here] ← insert URL.
 

@@ -99,3 +99,51 @@ structure: [
 ```
 
 To make the FORM_DATA component option work we need to connect the customModelId, actionId and variableId we created in steps 1 and 2. To do this we’re using the same refs. The modelId will be set by using the beforeCreate.
+
+## Variables
+
+You can define a variable entity at the root level of your prefab. This variable entity can be used to create variables that you can connect to an action. The variable entity looks like this: 
+
+```js
+(() => ({
+  name: 'CreateForm',
+  icon: 'FormIcon',
+  category: 'FORM',
+  variables: [
+    {
+      name: 'form_data',
+      kind: 'construct',
+      modelId: '',
+      ref: {
+        id: '#variableId',
+        endpointId: '#endpointId',
+        customModelId: '#customModelId',
+      },
+    },
+  ],
+}))();
+```
+
+You can define multiple variables in your prefab up to a max of 20. Each variable object has multiple keys. The name key is optional, if you don’t provide a name it will get a default. At the moment we only support the construct as variable kind. This construct variable will create the actual variable and the custom model itself. The modelId has to be set and is not optional.
+
+In the example above you see three different keys inside the ref object. The customModelId is necessary to link the created custom model to the variable. The id is optional and can be set if you need it in another option. This variable is linked to an action as you can see in the example below. There we need the endpointId.
+
+```js
+actions: [
+  {
+    name: 'Update form action',
+    ref: {
+      id: '#actionId',
+      endpointId: '#endpointId',
+    },
+    useNewRuntime: false,
+    events: [
+      {
+        kind: 'update',
+      },
+    ],
+  },
+],
+```
+
+As you can see the endpointId inside the ref is matching the endpointId inside the variable ref. This means that the variable will be added as input variable to this endpoint. You can use the custom model variable inside your action that is connected to this endpoint. Want to know more about refs click here: URL

@@ -256,6 +256,18 @@ endpointId: '65b2461514a647a6a6ae8cad92767123'
 ```
 Note that the object `ref` does not exist anymore.
 
+An array of references is also possible:
+```js
+ref: {
+  path: ['#ref1', '#ref2']
+}
+```
+
+Which results in:
+
+```js
+path: ['a321141814ab47a6a6ae8cccb21c77cc', '12b246abc4a647a6a6698cad92764444']
+```
 #### References used with entities:
 
 ```js

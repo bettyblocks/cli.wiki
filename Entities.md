@@ -57,6 +57,8 @@ type EventKind =
 
 ## Variables
 
+You can define a variable entity at the root level of your prefab. This variable entity can be used to create variables that you can connect to an action. 
+
 ## Required fields
 The action entity comprises of the following fields:
 
@@ -68,8 +70,7 @@ The action entity comprises of the following fields:
 | endpoint_id   			| no         |   uuid              |
 
 
-
-You can define a variable entity at the root level of your prefab. This variable entity can be used to create variables that you can connect to an action. The variable entity looks like this: 
+The variable entity looks like this: 
 
 ```js
 (() => ({

@@ -1,8 +1,4 @@
-# Entities
-
-
 ## Actions
-
 
 ### Required fields
 The action entity comprises of the following fields:
@@ -15,6 +11,7 @@ The action entity comprises of the following fields:
 | endpoint_id   			| false      |   uuid              |
 | events   			        | false      |   array             |
 
+### Supported event kinds
 We currently support the following events:
 ```typescript
 type EventKind =
@@ -22,6 +19,7 @@ type EventKind =
   | "update"
 ```
 
+### Prefab actions example
 You can add an actions array to our prefab like this:
 ```js
 (() => ({
@@ -77,6 +75,7 @@ The variable entity comprises of the following fields:
 | id   					| false      |   uuid              |
 | endpoint_id   			| false      |   uuid              |
 
+### Supported variable kinds
 We currently support the following variable kinds:
 ```typescript
 type VariableKind =
@@ -84,7 +83,7 @@ type VariableKind =
   | "object"
 ```
 
-
+### Prefab variables example
 The variable entity can look like the example below. 
 
 ```js

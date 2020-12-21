@@ -77,7 +77,7 @@ type VariableKind =
 ```
 
 
-The variable entity looks like this: 
+The variable entity can look like the example below. 
 
 ```js
 (() => ({

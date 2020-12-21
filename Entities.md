@@ -108,25 +108,3 @@ The variable entity looks like this:
 ```
 
 You can define multiple variables in your prefab up to a max of 20. Each variable object has multiple keys. At the moment we support `construct` and `object` as variable kind. The `construct` variable will create the actual variable and the `custom model` itself thats why you need to provide a `customModelId`.
-
-In the example above you see three different keys inside the `ref` object. The `customModelId` is necessary to link the created custom model to the variable. The `id` is optional and can be set if you need it in another option. This variable is linked to an action as you can see in the example below. There we need the `endpointId`.
-
-```js
-actions: [
-  {
-    name: 'Update form action',
-    ref: {
-      id: '#actionId',
-      endpointId: '#endpointId',
-    },
-    useNewRuntime: false,
-    events: [
-      {
-        kind: 'update',
-      },
-    ],
-  },
-],
-```
-
-As you can see the endpointId inside the ref is matching the endpointId inside the variable ref. This means that the variable will be added as input variable to this endpoint. You can use the custom model variable inside your action that is connected to this endpoint. Want to know more about refs click here: URL

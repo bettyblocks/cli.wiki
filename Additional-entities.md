@@ -43,7 +43,7 @@ type EventKind =
     assign: [
       {
         leftHandSide: '#propertyId', // can be set via beforeCreate
-        path: ['#customModelId', '#customModelAttribute`], // can be set via beforeCreate
+        path: ['#customModelId', '#customModelAttribute'], // can be set via beforeCreate
       }
     ],
   },
@@ -56,7 +56,7 @@ type EventKind =
     assign: [
       {
         leftHandSide: '#propertyId', // can be set via beforeCreate
-        path: ['#customModelId', '#customModelAttribute`], // can be set via beforeCreate
+        path: ['#customModelId', '#customModelAttribute'], // can be set via beforeCreate
       }
     ],
   },

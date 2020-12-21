@@ -50,9 +50,9 @@ You can add an actions array to our prefab like this:
 }))()
 ```
 
-As you can see in the example above, we added an endpointId to the action entity. This is required to execute the action in runtime. If the endpointId is supplied an endpoint will be automatically generated and connected to the created action.
+As you can see in the example above, we added an `endpointId` to the action entity. This is required to execute the action in runtime. If the `endpointId` is supplied an endpoint will be created and connected to the created action.
 
-Each action can have an event array where you can define one or multiple events, it is only possible to add events to the root level of the actions. We have set a maximum of 50 events per action.
+Each action can have an event array where you can define one or multiple events, it is only possible to add events to the root level of your action. We have set a maximum of 50 events per action.
 
 ## Variables
 

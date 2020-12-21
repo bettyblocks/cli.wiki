@@ -10,10 +10,10 @@ The action entity comprises of the following fields:
 | Fields      			        | Required?  | Type                |
 | :-----        			|    :------ |              :----- |
 | name      				| true       |   string            |
-| use\_new_runtime   	                | Text       |   boolean           |
-| id   					| Text       |   uuid              |
-| endpoint_id   			| Text       |   uuid              |
-| events   			        | Text       |   array             |
+| use\_new_runtime   	                | true       |   boolean           |
+| id   					| false      |   uuid              |
+| endpoint_id   			| false      |   uuid              |
+| events   			        | false      |   array             |
 
 We currently support the following events:
 ```typescript
@@ -74,8 +74,8 @@ The variable entity comprises of the following fields:
 | :-----        			|    :------ |              :----- |
 | name      				| true       |   string            |
 | kind   	                        | true       |   string            |
-| id   					| no         |   uuid              |
-| endpoint_id   			| no         |   uuid              |
+| id   					| false      |   uuid              |
+| endpoint_id   			| false      |   uuid              |
 
 We currently support the following variable kinds:
 ```typescript

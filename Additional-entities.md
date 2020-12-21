@@ -5,7 +5,7 @@ Besides component options, you can create actions and variables from a prefab th
 * [Actions](#actions)
   * [Required fields](#required-fields)
   * [Suppored event kinds](#supported-event-kinds)
-  * [Configuring event options] (#configuring_event_options)
+  * [Configuring event options](#configuring_event_options)
   * [Example](#example)
 * [Variables](#variables)
   * [Required fields](#required-fields)

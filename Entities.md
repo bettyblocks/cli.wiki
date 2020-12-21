@@ -21,6 +21,10 @@ First we need to define the actions array in our prefab. There is a maximum of 5
       events: [
         {
           kind: 'create',
+          options: {
+            modelId: '',
+            assign: [],
+          }
         },
       ],
     },

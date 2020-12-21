@@ -2,14 +2,14 @@ Besides component options, you can create actions and variables from a prefab th
 
 ## Contents
 
-* [Actions](#basics)
-  * [Suppored event kinds](#mutate-prefab)
-  * [Required fields](#mutate-prefab)
-  * [Prefab actions example](#layout)
-* [Variables](#basics)
-  * [Required fields](#mutate-prefab)
-  * [Supported variable kinds](#mutate-prefab)
-  * [Prefab variables example](#layout)
+* [Actions](#actions)
+  * [Required fields](#required-fields)
+  * [Suppored event kinds](#supported-event-kinds)
+  * [Example](#example)
+* [Variables](#variables)
+  * [Required fields](#required-fields)
+  * [Supported variable kinds](#supported-variable-kinds)
+  * [Example](#example)
 
 ## Actions
 You can define actions at the root level of your prefab. This actions entity can be used to create actions that can be executed via a component in runtime. 

@@ -117,7 +117,10 @@ You can define a variable entity at the root level of your prefab. This variable
       ref: {
         id: '#variableId',
         endpointId: '#endpointId',
-        customModelId: '#customModelId',
+        options: {
+          modelId: '',
+          customModelId: '#customModelId',
+        },
       },
     },
   ],

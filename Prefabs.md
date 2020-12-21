@@ -245,12 +245,14 @@ With references we can link [entities](https://github.com/bettyblocks/cli/wiki/A
 In this example, we have one action that has a ref-object. Before the prefab is send to the backend, all the keys inside the ref-object will be converted to an `UUID` and will move to the parent object. For example:  
 ```js
 ref: {
-  id: #actionId
+  id: #actionId,
+  endpointId: '#endpointId',
 }
 ```
 will be replaced with: 
 ```js
-id: 35044618145647a6a6ae8cadb27c772b
+id: 35044618145647a6a6ae8cadb27c772b,
+endpointId: 65b2461514a647a6a6ae8cad92767123
 ```
 Note that the object `ref` does not exist anymore.
 
@@ -261,7 +263,8 @@ actions: [
   {
     name: 'Create form action',
     ref: {
-      id: '#actionId',
+      id: '#actionId',                  // linked to component
+      endpointId: '#endpointId'         // linked to endpoint
     },
     useNewRuntime: false,
   },
@@ -278,7 +281,7 @@ structure: [
         key: 'actionId',
         type: 'ACTION',
         ref: {
-          value: '#actionId',
+          value: '#actionId',          // linked to action
         },
       },
     ]

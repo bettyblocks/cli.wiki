@@ -1,5 +1,8 @@
-# Actions
-This page will teach you how to create the action entity using using the prefab. We will use `createForm` and a ` updateForm` as examples.
+# Entities
+
+
+## Actions
+
 
 ## Required fields
 The action entity comprises of the following fields:

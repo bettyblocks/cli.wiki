@@ -1,4 +1,16 @@
 # Actions
+This page will teach you how to create the action entity using using the prefab. We will use `createForm` and a ` updateForm` as examples.
+
+## Required fields
+The action entity comprises of the following fields:
+
+| Fields      			| Required? 	| Type                |
+| :-----        			|    :------ |              :----- |
+| name      				| true       |   string            |
+| use\_new_runtime   	| Text       |   boolean           |
+| id   					| Text       |   uuid              |
+| endpoint_id   			| Text       |   uuid              |
+| events   			   | Text       |   array             |
 
 This page will teach you how to create actions from a prefab so you can create your own prefabs that automatically creates actions, events and variables. We will go over all the things that we added to support the createForm and the updateForm prefabs from the default component set. These prefabs automatically generate inputs based on the properties that the user selectors and make the form work in runtime without needing to configure the action.
 

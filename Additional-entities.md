@@ -63,9 +63,9 @@ type EventKind =
   },
 }
 ```
-For the use case of the assign, you can use something like this in the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Prefabs#beforecreate)
+For the use case of the assign, to set the value dynamic you can use something like this in the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Prefabs#beforecreate)
 ```js
-newPrefab.actions[0].events[0].options.assign = properties.map(
+prefab.actions[0].events[0].options.assign = properties.map(
   property => ({
     leftHandSide: property.id[0],
     ref: {

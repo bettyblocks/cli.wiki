@@ -33,13 +33,26 @@ type EventKind =
   | "update"
 ```
 ### Configuring event options
-```
+```js
 {
   kind: 'update',
   options: {
     ref: {
       object: '#objectVariableId',
     },
+    assign: [
+      {
+        leftHandSide: '#propertyId', // can be set via beforeCreate
+        path: ['#customModelId', '#customModelAttribute`], // can be set via beforeCreate
+      }
+    ],
+  },
+}
+
+{
+  kind: 'create',
+  options: {
+    modelId: '', // can be set via beforeCreate
     assign: [
       {
         leftHandSide: '#propertyId', // can be set via beforeCreate

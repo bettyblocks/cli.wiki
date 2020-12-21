@@ -22,11 +22,7 @@ type EventKind =
   | "update"
 ```
 
-This page will teach you how to create actions from a prefab so you can create your own prefabs that automatically creates actions, events and variables. We will go over all the things that we added to support the createForm and the updateForm prefabs from the default component set. These prefabs automatically generate inputs based on the properties that the user selectors and make the form work in runtime without needing to configure the action.
-
-There are three parts required in your prefab to implement actions with the goal described above.
-
-First we need to define the actions array in our prefab. There is a maximum of 5 actions that can be created in one prefab. We can add an actions array to our prefab like this:
+You can add an actions array to our prefab like this:
 ```js
 (() => ({
   name: 'CreateForm',

@@ -60,7 +60,7 @@ type EventKind =
       }
     ],
   },
-},
+}
 ```
 
 ### Example

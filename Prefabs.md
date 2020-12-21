@@ -235,3 +235,53 @@ The descendants have type `ComponentConfiguration[]`.
 An array of Component Options. These represent the Options available within the Component. [Read more about Component Option](https://github.com/bettyblocks/cli/wiki/Component-Options).
 
 Options have type `Option[]`.
+
+## References
+
+With references we can link [entities](https://github.com/bettyblocks/cli/wiki/Additional-entities) in a prefab in a readable manner. References are used when one entity has a dependency on another entity. For example, we can create a variable that is linked to an action.
+
+#### How references work
+
+In this example, we have one action that has a ref-object. Before the prefab is send to the backend, all the keys inside the ref-object will be converted to an `UUID` and will move to the parent object. For example:  
+```js
+ref: {
+  id: #actionId
+}
+```
+will be replaced with: 
+```js
+id: 35044618145647a6a6ae8cadb27c772b
+```
+Note that the object `ref` does not exist anymore.
+
+#### References used with entities:
+
+```js
+actions: [
+  {
+    name: 'Create form action',
+    ref: {
+      id: '#actionId',
+    },
+    useNewRuntime: false,
+  },
+],
+```
+To link this action to a component option, of type ACTION, we can use the same `ref` as we did in the example above: `#actionId`.
+
+```js
+structure: [
+  {
+    name: 'Button',
+    options: [
+      {
+        key: 'actionId',
+        type: 'ACTION',
+        ref: {
+          value: '#actionId',
+        },
+      },
+    ]
+  }
+]
+```

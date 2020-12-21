@@ -20,9 +20,9 @@ The action entity comprises the following fields:
 | Fields      			        | Required?  | Type                |
 | :-----        			|    :------ |              :----- |
 | name      				| true       |   string            |
-| use\_new_runtime   	                | true       |   boolean           |
+| useNewRuntime   	                | true       |   boolean           |
 | id   					| false      |   uuid              |
-| endpoint_id   			| false      |   uuid              |
+| endpointId   			| false      |   uuid              |
 | events   			        | false      |   array             |
 
 ### Supported event kinds
@@ -31,6 +31,23 @@ We currently support the following events:
 type EventKind =
   | "create"
   | "update"
+```
+### Configuring event options
+```
+{
+  kind: 'update',
+  options: {
+    ref: {
+      object: '#objectVariableId',
+    },
+    assign: [
+      {
+        leftHandSide: '#propertyId', // can be set via beforeCreate
+        path: ['#customModelId', '#customModelAttribute`], // can be set via beforeCreate
+      }
+    ],
+  },
+},
 ```
 
 ### Example
@@ -87,7 +104,7 @@ The variable entity comprises the following fields:
 | name      				| true       |   string            |
 | kind   	                        | true       |   string            |
 | id   					| false      |   uuid              |
-| endpoint_id   			| false      |   uuid              |
+| endpointId   			| false      |   uuid              |
 
 ### Supported variable kinds
 We currently support the following variable kinds:

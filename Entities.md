@@ -79,17 +79,17 @@ You can define a variable entity at the root level of your prefab. This variable
         },
       },
     },
-   {
-     kind: 'object',
-     name: 'form_object',
-     ref: {
-       id: '#objectVariableId',
-       endpointId: '#endpointId',
-     },
-     options: {
-       modelId: '',
-     },
-   },
+    {
+      kind: 'object',
+      name: 'form_object',
+      ref: {
+        id: '#objectVariableId',
+        endpointId: '#endpointId',
+      },
+      options: {
+        modelId: '',
+      },
+    },
   ],
 }))();
 ```

@@ -1,8 +1,8 @@
 ## Actions
-You can define an actions entity at the root level of your prefab. This actions entity can be used to create actions that can be executed via a component in runtime.
+You can define an actions entity at the root level of your prefab. This actions entity can be used to create actions that can be executed via a component in runtime. If you want to make your actions dynamic based on user input we recommend using the `beforeCreate`.
 
 ### Required fields
-The action entity comprises of the following fields:
+The action entity comprises the following fields:
 
 | Fields      			        | Required?  | Type                |
 | :-----        			|    :------ |              :----- |
@@ -67,7 +67,7 @@ Each action can have an event array where you can define one or multiple events,
 You can define a variable entity at the root level of your prefab. This variable entity can be used to create variables that you can connect to an action. 
 
 ### Required fields
-The variable entity comprises of the following fields:
+The variable entity comprises the following fields:
 
 | Fields      			        | Required?  | Type                |
 | :-----        			|    :------ |              :----- |

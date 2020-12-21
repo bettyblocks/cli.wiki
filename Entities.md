@@ -4,7 +4,7 @@ This page will teach you how to create actions from a prefab so you can create y
 
 There are three parts required in your prefab to implement actions with the goal described above.
 
-First we need to define the actions array in our prefab. There is a maximum of 5 actions that can be created in one prefab. we can add an actions array to our prefab like this:
+First we need to define the actions array in our prefab. There is a maximum of 5 actions that can be created in one prefab. We can add an actions array to our prefab like this:
 ```js
 (() => ({
   name: 'CreateForm',

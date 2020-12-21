@@ -107,7 +107,7 @@ The variable entity looks like this:
 }))();
 ```
 
-You can define multiple variables in your prefab up to a max of 20. Each variable object has multiple keys. The name key is optional, if you don’t provide a name it will get a default. At the moment we support `construct` and `object` as variable kind. The `construct` variable will create the actual variable and the custom model itself. The `modelId` has to be set and is required.
+You can define multiple variables in your prefab up to a max of 20. Each variable object has multiple keys. At the moment we support `construct` and `object` as variable kind. The `construct` variable will create the actual variable and the `custom model` itself thats why you need to provide a `customModelId`.
 
 In the example above you see three different keys inside the `ref` object. The `customModelId` is necessary to link the created custom model to the variable. The `id` is optional and can be set if you need it in another option. This variable is linked to an action as you can see in the example below. There we need the `endpointId`.
 

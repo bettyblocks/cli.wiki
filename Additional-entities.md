@@ -63,6 +63,20 @@ type EventKind =
   },
 }
 ```
+For the use case of the assign, you can use something like this in the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Prefabs#beforecreate)
+```js
+newPrefab.actions[0].events[0].options.assign = properties.map(
+  property => ({
+    leftHandSide: property.id[0],
+    ref: {
+      path: [
+        '#customModelVariableId',
+        `#attribute_${property.id[0]}`,
+      ],
+    },
+  }),
+);
+```
 
 ### Example
 You can add an actions array to our prefab like this:

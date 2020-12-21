@@ -1,4 +1,5 @@
 ## Actions
+You can define an actions entity at the root level of your prefab. This actions entity can be used to create actions that can be executed via a component in runtime.
 
 ### Required fields
 The action entity comprises of the following fields:

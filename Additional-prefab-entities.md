@@ -122,4 +122,4 @@ The variable entity can look like the example below.
 }))();
 ```
 
-You can define multiple variables in your prefab up to a max of 20. Each variable object has multiple keys. The `construct` variable will create the actual variable and the `custom model` itself that's why you need to provide a `customModelId`.
+You can define multiple variables in your prefab up to a max of 20. The `construct` variable will create the actual variable and the `custom model` itself that's why you need to provide a `customModelId`.

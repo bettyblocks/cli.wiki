@@ -72,6 +72,17 @@ variables: [
       customModelId: '#customModelId',
     },
   },
+  {
+    kind: 'object',
+    name: 'form_object',
+    ref: {
+      id: '#objectVariableId',
+      endpointId: '#endpointId',
+    },
+    options: {
+      modelId: '',
+    },
+  },
 ]
 ```
 

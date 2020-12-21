@@ -85,7 +85,7 @@ type VariableKind =
 ```
 
 ### Prefab variables example
-The variable entity can look like the example below. 
+The variable entity with the actions entity can look like the example below. 
 
 ```js
 (() => ({

@@ -1,7 +1,7 @@
-Besides component options, you can create actions and variables from a prefab those are called entities. Entities can be linked to each other by `references`. If you are not familiar with `references` we recommended reading this first.
+Besides component options, you can create actions and variables from a prefab those are called entities. If you want to make your entities dynamic based on user input we recommend using the `beforeCreate`. Entities can be linked to each other by `references`. If you are not familiar with `references` we recommended reading this first.
 
 ## Actions
-You can define actions at the root level of your prefab. This actions entity can be used to create actions that can be executed via a component in runtime. If you want to make your actions dynamic based on user input we recommend using the `beforeCreate`.
+You can define actions at the root level of your prefab. This actions entity can be used to create actions that can be executed via a component in runtime. 
 
 ### Required fields
 The action entity comprises the following fields:
@@ -66,7 +66,7 @@ Each action can have an event array where you can define one or multiple events,
 
 ## Variables
 
-You can define variables at the root level of your prefab. This variable entity can be used to create variables that you can connect to an action. If you want to make your variables dynamic based on user input we recommend using the `beforeCreate`.
+You can define variables at the root level of your prefab. This variable entity can be used to create variables that you can connect to an action.
 
 ### Required fields
 The variable entity comprises the following fields:

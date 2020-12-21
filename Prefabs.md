@@ -263,8 +263,8 @@ actions: [
   {
     name: 'Create form action',
     ref: {
-      id: '#actionId',                  // linked to component
-      endpointId: '#endpointId'         // linked to endpoint
+      id: '#actionId',                  // *1
+      endpointId: '#endpointId'         // *2
     },
     useNewRuntime: false,
   },
@@ -281,10 +281,13 @@ structure: [
         key: 'actionId',
         type: 'ACTION',
         ref: {
-          value: '#actionId',          // linked to action
+          value: '#actionId',          // *1
         },
       },
     ]
   }
 ]
 ```
+*1 : As you can see, the `action component option` is now linked to the `action` inside the `actions entity` by the `#actionId` ref. They will both use the same `uuid`, so they are connected.
+
+*2 : The action is linked to an endpoint through the `endpointId` ref.

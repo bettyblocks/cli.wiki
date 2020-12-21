@@ -52,7 +52,7 @@ You can add an actions array to our prefab like this:
         {
           kind: 'create',
           options: {
-            modelId: '',
+            modelId: '', // can be set via beforeCreate
             assign: [],
           }
         },
@@ -135,7 +135,7 @@ The variable entity with the actions entity can look like the example below.
         endpointId: '#endpointId',
       },
       options: {
-        modelId: '',
+        modelId: '', // can be set via beforeCreate
         ref: {
           customModelId: '#customModelId',
         },
@@ -149,7 +149,7 @@ The variable entity with the actions entity can look like the example below.
         endpointId: '#endpointId',
       },
       options: {
-        modelId: '',
+        modelId: '', // can be set via beforeCreate
       },
     },
   ],

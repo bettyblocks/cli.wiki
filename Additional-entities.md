@@ -4,9 +4,10 @@ Besides component options, you can create actions and variables from a prefab th
 
 * [Actions](#actions)
   * [Required fields](#required-fields)
+  * [Example](#example)
   * [Suppored event kinds](#supported-event-kinds)
   * [Configuring event options](#configuring_event_options)
-  * [Example](#example)
+  
 * [Variables](#variables)
   * [Required fields](#required-fields)
   * [Supported variable kinds](#supported-variable-kinds)
@@ -25,6 +26,48 @@ The action entity comprises the following fields:
 | id   					| false      |   uuid              |
 | endpointId   			| false      |   uuid              |
 | events   			        | false      |   array             |
+
+### Example
+You can add an actions array to our prefab like this:
+```js
+(() => ({
+  name: 'CreateForm',
+  icon: 'FormIcon',
+  category: 'FORM',
+  actions: [
+    {
+      name: 'Create form action',
+      ref: {
+        id: '#actionId',
+        endpointId: '#endpointId',
+      },
+      useNewRuntime: false,
+      events: [
+        {
+          kind: 'create',
+          options: {
+            modelId: '', // can be set via beforeCreate
+            assign: [], // can be set via beforeCreate
+          }
+        },
+        {
+          kind: 'update',
+          options: {
+            ref: {
+              object: '#objectVariableId',
+            },
+            assign: [], // can be set via beforeCreate
+          },
+        },
+      ],
+    },
+  ],
+}))()
+```
+
+As you can see in the example above, we added an `endpointId` to the action entity. This is required to execute the action in runtime. If the `endpointId` is supplied an endpoint will be created and connected to the created action.
+
+Each action can have an event array where you can define one or multiple events, it is only possible to add events to the root level of your action. We have set a maximum of 50 events per action.
 
 ### Supported event kinds
 We currently support the following events:
@@ -78,48 +121,6 @@ prefab.actions[0].events[0].options.assign = properties.map(
   }),
 );
 ```
-
-### Example
-You can add an actions array to our prefab like this:
-```js
-(() => ({
-  name: 'CreateForm',
-  icon: 'FormIcon',
-  category: 'FORM',
-  actions: [
-    {
-      name: 'Create form action',
-      ref: {
-        id: '#actionId',
-        endpointId: '#endpointId',
-      },
-      useNewRuntime: false,
-      events: [
-        {
-          kind: 'create',
-          options: {
-            modelId: '', // can be set via beforeCreate
-            assign: [], // can be set via beforeCreate
-          }
-        },
-        {
-          kind: 'update',
-          options: {
-            ref: {
-              object: '#objectVariableId',
-            },
-            assign: [], // can be set via beforeCreate
-          },
-        },
-      ],
-    },
-  ],
-}))()
-```
-
-As you can see in the example above, we added an `endpointId` to the action entity. This is required to execute the action in runtime. If the `endpointId` is supplied an endpoint will be created and connected to the created action.
-
-Each action can have an event array where you can define one or multiple events, it is only possible to add events to the root level of your action. We have set a maximum of 50 events per action.
 
 ## Variables
 

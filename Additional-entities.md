@@ -34,6 +34,7 @@ type EventKind =
   | "update"
 ```
 ### Configuring event options
+In the example below, we listed some configured events.
 ```js
 {
   kind: 'update',
@@ -63,7 +64,7 @@ type EventKind =
   },
 }
 ```
-For the use case of the assign, to set the value dynamic you can use something like this in the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Prefabs#beforecreate)
+To set the value dynamically for the assign you can use something like this in the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Prefabs#beforecreate)
 ```js
 prefab.actions[0].events[0].options.assign = properties.map(
   property => ({

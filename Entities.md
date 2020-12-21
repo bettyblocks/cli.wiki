@@ -12,6 +12,13 @@ The action entity comprises of the following fields:
 | endpoint_id   			| Text       |   uuid              |
 | events   			        | Text       |   array             |
 
+We currently support the following events:
+```typescript
+type EventKind =
+  | "create"
+  | "update"
+```
+
 This page will teach you how to create actions from a prefab so you can create your own prefabs that automatically creates actions, events and variables. We will go over all the things that we added to support the createForm and the updateForm prefabs from the default component set. These prefabs automatically generate inputs based on the properties that the user selectors and make the form work in runtime without needing to configure the action.
 
 There are three parts required in your prefab to implement actions with the goal described above.
@@ -47,13 +54,6 @@ First we need to define the actions array in our prefab. There is a maximum of 5
 As you can see in the example above, we added an endpointId to the action entity. This is required to execute the action in runtime. If the endpointId is supplied an endpoint will be automatically generated and connected to the created action.
 
 Each action can have an event array where you can define one or multiple events, it is only possible to add events to the root level of the actions. We have set a maximum of 50 events per action.
-
-We currently support the following events:
-```typescript
-type EventKind =
-  | "create"
-  | "update"
-```
 
 ## Variables
 

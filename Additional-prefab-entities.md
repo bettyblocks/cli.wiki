@@ -92,6 +92,27 @@ The variable entity can look like the example below.
   name: 'CreateForm',
   icon: 'FormIcon',
   category: 'FORM',
+  actions: [
+    {
+      name: 'Update form action',
+      ref: {
+        id: '#actionId',
+        endpointId: '#endpointId',
+      },
+      useNewRuntime: false,
+      events: [
+        {
+          kind: 'update',
+          options: {
+            ref: {
+              object: '#objectVariableId',
+            },
+            assign: [],
+          },
+        },
+      ],
+    },
+  ],
   variables: [
     {
       name: 'form_data',

@@ -38,8 +38,8 @@ You can add an actions array to our prefab like this:
     {
       name: 'Create form action',
       ref: {
-        id: '#actionId',
-        endpointId: '#endpointId',
+        id: '#actionId',             // Will be replaced by a uuid
+        endpointId: '#endpointId',   // Will be replaced by a uuid
       },
       useNewRuntime: false,
       events: [

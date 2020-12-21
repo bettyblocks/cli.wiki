@@ -98,9 +98,7 @@ structure: [
 ]
 ```
 
-For the FORM_DATA option to work we need to connect the customModelId, actionId and variableId we created in steps 1 and 2. To do this we’re using the same refs. The modelId will be set using the beforeCreate again.
-
-It is also possible to use the ACTION option to connect the created action, this can be useful when you don’t need new inputs to be added to the customModel.
+To make the FORM_DATA option work we need to connect the customModelId, actionId and variableId we created in steps 1 and 2. To do this we’re using the same refs. The modelId will be set by using the beforeCreate.
 
 ```js
 structure: [

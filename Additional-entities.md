@@ -1,5 +1,16 @@
 Besides component options, you can create actions and variables from a prefab those are called entities. If you want to make your entities dynamic based on user input we recommend using the `beforeCreate`. Entities can be linked to each other by [references](https://github.com/bettyblocks/cli/wiki/Prefabs#references). If you are not familiar with [references](https://github.com/bettyblocks/cli/wiki/Prefabs#references) we recommended reading this first.
 
+## Contents
+
+* [Actions](#basics)
+** [Suppored event kinds](#mutate-prefab)
+** [Required fields](#mutate-prefab)
+** [Prefab actions example](#layout)
+* [Variables](#basics)
+** [Required fields](#mutate-prefab)
+** [Supported variable kinds](#mutate-prefab)
+** [Prefab variables example](#layout)
+
 ## Actions
 You can define actions at the root level of your prefab. This actions entity can be used to create actions that can be executed via a component in runtime. 
 

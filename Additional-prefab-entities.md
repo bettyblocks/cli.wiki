@@ -118,7 +118,7 @@ The variable entity can look like the example below.
       name: 'form_data',
       kind: 'construct',
       ref: {
-        id: '#variableId',
+        id: '#customModelVariableId',
         endpointId: '#endpointId',
       },
       options: {

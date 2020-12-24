@@ -513,6 +513,36 @@ return <div className="MyList">{itemComponents}</div>;
 
 This is done so that each component has unique access to interaction events, otherwise multiple components will override each other until only one component has access.
 
+#### Context capture
+
+An interaction scope is also capable of capturing the data context within a component that can be passed on to your custom event trigger.
+
+Any global interaction that is connected to your custom trigger will now be able to resolve data properties from where custom event was triggered
+
+
+
+```tsx
+<ModelProvider model={model}>
+	<B.InteractionScope>
+    {context => (
+      <Button
+      	onClick={ (event) => B.triggerEvent('MyCustomClick', event, context); }
+      />
+    )}
+	</B.InteractionScope>
+</ModelProvider>
+```
+
+take note that the child of B.InteractionScope is now a function. The function will recieve the dataContext that the button has access to. This dataContext is then used in the click handler of the button. Note the third argument.
+
+
+
+Now whenever the user uses `MyCustomClick` together with a global interaction, they will now have access to all the propeties that the button has.
+
+
+
+You can use this together with `SetCurrentRecord` to update data containers from a dataTable with buttons
+
 
 ## B.useFilter()
 

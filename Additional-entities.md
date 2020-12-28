@@ -226,6 +226,14 @@ The variable entity with the actions entity can look like the example below.
         modelId: '', // can be set via beforeCreate
       },
     },
+    {
+      ref: {
+        id: '#randomStringVariable',
+        endpointId: '#endpointId',
+      },
+      kind: 'string',
+      name: 'randomStringVar',
+    },
   ],
 }))();
 ```

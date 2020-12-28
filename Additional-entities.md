@@ -115,7 +115,7 @@ In the example below, we listed some configured events.
     assign: [], // can be set via beforeCreate
     ref: {
       modelAction: '#loginActionId',
-      resultAs: '#actionResult',
+      resultAs: '#actionResult',     // automatically creates a variable using this id.
     },
   },
 }
@@ -127,7 +127,7 @@ In the example below, we listed some configured events.
     ref: {
       username: '#usernameVariableId',
       password: '#passwordVariableId',
-      jwtAs: '#jwt',
+      jwtAs: '#jwt',    // automatically creates a variable using this id.
     },
   },
 }

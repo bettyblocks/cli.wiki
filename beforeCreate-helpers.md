@@ -350,7 +350,7 @@ Use it to select a model from the current application.
 | :--- | :--- | :--- | :---
 | disabled | `boolean` | `false` | Disable all interactions with component.
 | fill | `boolean` | `false` | Fill the component width to its parent.
-| onChange | `(modelId: string) => void` | | Function which executes when a model is selected in the model selector.
+| onChange | `(modelId: string, model: Model) => void` | | Function which executes when a model is selected in the model selector.
 | size | `"small" \| "medium" \| "large"` | `"large"` | Size of the model selector.
 | value | `string` | | A model id used to show the selected model in the model selector.
 
@@ -374,6 +374,39 @@ Example usage:
 Screenshot:
 
 ![ModelSelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-modelselector.png)
+
+### AuthenticationProfileSelector
+
+Use it to select an authentication profile from the current application.
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| disabled | `boolean` | `false` | Disable all interactions with component.
+| fill | `boolean` | `false` | Fill the component width to its parent.
+| onChange | `(authenticationProfileId: string, authenticationProfile: AuthProfile) => void` | | Function which executes when an authentication profile is selected in the authentication profile selector.
+| size | `"small" \| "medium" \| "large"` | `"large"` | Size of the authentication profile selector.
+| value | `string` | | An authentication profile id used to show the selected profile in the authentication profile selector.
+
+Example usage:
+
+```jsx
+({ components : { AuthenticationProfileSelector } }) => {
+  const [authProfileId, setAuthProfileId] = React.useState('');
+
+  return (
+    <AuthenticationProfileSelector
+      onChange={id => {
+        setAuthProfileId(id);
+      }}
+      value={authProfileId}
+    />
+  );
+}
+```
+
+Screenshot:
+
+![AuthenticationProfileSelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-modelselector.png)
 
 ### PropertySelector
 

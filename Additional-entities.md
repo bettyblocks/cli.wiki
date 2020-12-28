@@ -227,12 +227,12 @@ The variable entity with the actions entity can look like the example below.
       },
     },
     {
+      kind: 'string',
+      name: 'randomStringVar',
       ref: {
         id: '#randomStringVariable',
         endpointId: '#endpointId',
       },
-      kind: 'string',
-      name: 'randomStringVar',
     },
   ],
 }))();

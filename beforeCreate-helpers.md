@@ -405,10 +405,6 @@ Example usage:
 }
 ```
 
-Screenshot:
-
-![AuthenticationProfileSelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-modelselector.png)
-
 ### PropertySelector
 
 Use it to select a property from the current application in the current data scope.

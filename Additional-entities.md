@@ -167,6 +167,7 @@ We currently support the following variable kinds:
 type VariableKind =
   | "construct" // Custom model
   | "object"
+  | "string"
 ```
 
 ### Example

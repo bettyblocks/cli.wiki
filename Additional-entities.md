@@ -160,6 +160,7 @@ The variable entity comprises the following fields:
 | kind   	                        | true       |   string            |
 | id   					| false      |   uuid              |
 | endpointId   			| false      |   uuid              |
+| actionId   			| false      |   uuid              |
 
 ### Supported variable kinds
 We currently support the following variable kinds:

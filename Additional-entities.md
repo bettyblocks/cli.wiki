@@ -108,6 +108,29 @@ In the example below, we listed some configured events.
     ],
   },
 }
+
+{
+  kind: 'action',
+  options: {
+    assign: [], // can be set via beforeCreate
+    ref: {
+      modelAction: '#loginActionId',
+      resultAs: '#actionResult',
+    },
+  },
+}
+
+{
+  kind: 'authenticate_user',
+  options: {
+    authenticationProfileId: '', // can be set via beforeCreate
+    ref: {
+      username: '#usernameVariableId',
+      password: '#passwordVariableId',
+      jwtAs: '#jwt',
+    },
+  },
+}
 ```
 To set the value dynamically for the assign you can use something like this in the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Prefabs#beforecreate)
 ```js

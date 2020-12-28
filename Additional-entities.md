@@ -75,6 +75,8 @@ We currently support the following events:
 type EventKind =
   | "create"
   | "update"
+  | "action"
+  | "authenticate_user"
 ```
 ### Configuring event options
 In the example below, we listed some configured events.

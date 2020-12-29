@@ -244,6 +244,12 @@ Screenshot:
 
 A layout helper component to wrap around input components to add a label and spacing which both comply with the Betty Blocks style guide.
 
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| label | `string` | `""` | Field label
+| error | `ReactNode` | | Error text
+| info | `ReactNode` | | Help text
+
 Example usage:
 
 ```jsx

@@ -26,6 +26,7 @@ The following props are available inside the beforeCreate component:
   * [EndpointSelector](#endpointselector)
   * [Text](#text)
   * [TextInput](#textinput)
+* [helpers](#helpers)
 
 ## prefab
 
@@ -571,3 +572,29 @@ Screenshot:
 Focussed:
 
 ![Text input helper active](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-textinput-2.png)
+
+## helpers
+
+### useModelQuery
+
+Sometimes you need more information from a model than just the id (e.g. all the properties for a given model), this is where you can use `useModelQuery`. It works much in the same way as a `useQuery` from apollo does.
+
+You can either use the onCompleted hook in the modelQuery to set your state.
+
+```
+useModelQuery({
+  variables: { id: modelId },
+  skip: !modelId,
+  onCompleted: data => {
+    // use data here
+  },
+});
+```
+Or you can use it more traditionally and destruct the objects from the query call.
+
+```
+const { data, loading, error } = useModelQuery({
+  variables: { id: modelId },
+  skip: !modelId,
+});
+```

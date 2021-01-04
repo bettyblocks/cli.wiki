@@ -27,6 +27,7 @@ The following props are available inside the beforeCreate component:
   * [Text](#text)
   * [TextInput](#textinput)
 * [helpers](#helpers)
+  * [useModelQuery](#usemodelquery)
 
 ## prefab
 

@@ -125,7 +125,7 @@ interface Property {
 
 ## B.getIdProperty()
 
-Use the `B.getIdProperty` function to access the UUID of the ID property of the modelId specified. The UUID of the ID property can be used for example in the `B.useProperty()` hook.
+Use the `B.getIdProperty` function to access the UUID of the `id` property of the `modelId` specified. The UUID of the `id` property can be used for example in the `B.useProperty()` hook.
 
 ```javascript
 const { getIdProperty } = B;

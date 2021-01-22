@@ -1,4 +1,5 @@
 
+
 ## Contents
 
 - [Component option example](#component-option-example)
@@ -511,6 +512,7 @@ Output: `'917e332a484249348d2dabadfc1506bf'`.
 Definitions: `type id = string`.
 
 ## Models
+![Model option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/models.png)
 
 ```javascript
 {
@@ -667,6 +669,7 @@ Type: `string`
 Output: `381489cd23174a5d80dfc620628d68fc`
 
 ## Action input objects
+![Model option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/action_input_objects.png)
 
 ```javascript
 {

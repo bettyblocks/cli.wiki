@@ -6,6 +6,7 @@
 - [B.Link](#blink)
 - [B.getVariable()](#bgetvariable)
 - [B.getProperty()](#bgetproperty)
+- [B.getIdProperty()](#bgetidproperty)
 - [B.getCustomModelAttribute()](#bgetcustommodelattribute)
 - [B.GetAll](#bgetall)
 - [B.GetMe](#bgetme)
@@ -120,6 +121,16 @@ interface Property {
   modelId: string;
   name: string;
 }
+```
+
+## B.getIdProperty()
+
+Use the `B.getIdProperty` hook to access the UUID of the ID property of the modelId specified. The UUID of the ID property can be used in other hooks like the `B.useProperty()` hook.
+
+```javascript
+const { getIdProperty } = B;
+const { modelId } = options;
+const propertyUuid = getIdProperty(modelId); // will return an UUID like: '2087e23cb9a34ae5878b607fd8f23d85'
 ```
 
 ## B.getCustomModelAttribute()

@@ -676,7 +676,7 @@ Output: `381489cd23174a5d80dfc620628d68fc`
   value: []
 }
 ```
-This option is used to pass multiple objects to an action. If you select a model, an object input variable for this model is generated on the action. For this option to work, you will need an ACTION or FORMDATA option in the component as well.
+This option is used to pass multiple objects to an action. If you select a model, an object input variable for this model is generated on the action. For this option to work, you will need an `ACTION` or `FORMDATA` option in the component as well.
 
 Type: `Array<string>`
 

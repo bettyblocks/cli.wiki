@@ -1,3 +1,4 @@
+
 ## Contents
 
 - [Component option example](#component-option-example)
@@ -16,12 +17,14 @@
   - [Unit](#unit)
   - [Endpoint](#endpoint)
   - [Model](#model)
+  - [Models](#models)
   - [Authentication profile](#authentication-profile)
   - [Property](#property)
   - [Filter](#filter)
   - [Variable](#variable)
   - [Action](#action)
   - [Action input](#action-input)
+  - [Action input objects](#action-input-objects)
   - [Formdata](#formdata)
   - [Custom model attribute](#custommodelattribute)
   - [Theme](#theme)
@@ -507,6 +510,22 @@ Output: `'917e332a484249348d2dabadfc1506bf'`.
 
 Definitions: `type id = string`.
 
+## Models
+
+```javascript
+{
+  type: 'MODELS',
+  label: 'Select Models',
+  key: 'models',
+  value: [],
+}
+```
+
+Type: `Array<string>`
+
+Output: `['8e952216c538439a96eff262a84c73f5', '2087e23cb9a34ae5878b607fd8f23d85']`
+
+
 ## Authentication profile
 
 ![Model option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/authentication-profile.png)
@@ -646,6 +665,22 @@ Output: `381489cd23174a5d80dfc620628d68fc`
 Type: `string`
 
 Output: `381489cd23174a5d80dfc620628d68fc`
+
+## Action input objects
+
+```javascript
+{
+  type: 'ACTION_INPUT_OBJECTS',
+  label: 'Objects to pass to action',
+  key: 'actionModels',
+  value: []
+}
+```
+This option is used to pass multiple objects to an action. If you select a model, an object input variable for this model is generated on the action. For this option to work, you will need an ACTION or FORMDATA option in the component as well.
+
+Type: `Array<string>`
+
+Output: `['917e332a484249348d2dabadfc1506bf', 'ea39e88ba3f74bce91f949ae63b6be70']`
 
 ## Formdata
 

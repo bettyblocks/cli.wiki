@@ -1,3 +1,4 @@
+
 This is a guide on the basics of `beforeCreate`. For an API reference for every exposed prop check [this page](https://github.com/bettyblocks/cli/wiki/beforecreate-helpers).
 
 ## Contents
@@ -128,7 +129,8 @@ This results in the following behavior:
 
 ### Layout
 
-To have your pop-up comply with the Betty Blocks style guides we expose component helpers. The following example converts the pop-up from the previous example into a pop-up which complies with the Betty Blocks style guide:
+To have your pop-up comply with the Betty Blocks style guides we expose component helpers.  The `onSkip` on the footer is an optional prop that can be used to skip certain configuration in the beforeCreate.
+The following example converts the pop-up from the previous example into a pop-up which complies with the Betty Blocks style guide:
 
 ```javascript
 (() => ({
@@ -158,6 +160,10 @@ To have your pop-up comply with the Betty Blocks style guides we expose componen
         </Content>
         <Footer
           onClose={close}
+          onSkip{() => {
+            const newPrefab = { ...prefab };
+            save(newPrefab);
+          }}
           onSave={() => {
             const newPrefab = { ...prefab };
 

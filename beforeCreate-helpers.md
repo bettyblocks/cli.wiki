@@ -397,7 +397,7 @@ The componentSelector is a dropdown helper for selecting a component, the compon
 
 Example usage: 
 
-```javascript
+```jsx
 <ComponentSelector
   onChange={component => {
     const foundModelId = Object.values(component.options).reduce(

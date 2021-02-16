@@ -20,6 +20,7 @@ The following props are available inside the beforeCreate component:
   * [Header](#header)
   * [Heading](#heading)
   * [ModelSelector](#modelselector)
+  * [ComponentSelector](#componentselector)
   * [AuthenticationProfileSelector](#authenticationprofileselector)
   * [PropertySelector](#propertyselector)
   * [PropertiesSelector](#propertiesselector)

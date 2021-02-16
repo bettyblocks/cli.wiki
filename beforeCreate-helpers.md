@@ -384,6 +384,46 @@ Screenshot:
 
 ![ModelSelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-modelselector.png)
 
+### ComponentSelector
+
+The componentSelector is a dropdown helper for selecting a component, the components that it shows can be configured. The componentSelector accepts the following arguments:
+
+| Props | type | default | description |
+|:---|:---|:---|:---|
+| allowedComponents | `[stings]` | `[]` | An array comprising component names which are allowed to be shown by the dropdown menu. |
+| placeholder | `string` | `"No component available"` | Text that is shown when no value is selected in the dropdown menu. |
+| value | `string` | `''` | Id of the component to set as selected in the dropdown. |
+| onChange | `(component: NormalizedComponent) => void` | | Function which executes when a component is selected in the component selector. |
+
+Example usage: 
+
+```javascript
+<ComponentSelector
+  onChange={component => {
+    const foundModelId = Object.values(component.options).reduce(
+      (acc, option) =>
+        option.type === 'MODEL' ? option.value : acc,
+      null,
+    );
+    setThisPageState(prevState => ({
+      ...prevState,
+      modelId: foundModelId,
+      component,
+    }));
+    setModelId(foundModelId);
+  }}
+  value={
+    thisPageState.component ? thisPageState.component.id : ''
+  }
+  placeholder="No components available."
+  allowedComponents={['DataTable', 'DataList']}
+/>
+```
+
+Screenshot:
+
+![ModelSelector helper](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-componentselector.png)
+
 ### AuthenticationProfileSelector
 
 Use it to select an authentication profile from the current application.

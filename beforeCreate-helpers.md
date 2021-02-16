@@ -2,32 +2,6 @@
 
 The following props are available inside the beforeCreate component:
 
-## Contents
-
-* [prefab](#prefab)
-* [save](#save)
-* [close](#close)
-* [components](#components)
-  * [Box](#box)
-  * [Button](#button)
-  * [ButtonGroup](#buttongroup)
-  * [ButtonGroupButton](#buttongroupbutton)
-  * [Content](#content)
-  * [DeleteButton](#deletebutton)
-  * [DestructiveButton](#destructivebutton)
-  * [Field](#field)
-  * [Footer](#footer)
-  * [Header](#header)
-  * [Heading](#heading)
-  * [ModelSelector](#modelselector)
-  * [AuthenticationProfileSelector](#authenticationprofileselector)
-  * [PropertySelector](#propertyselector)
-  * [PropertiesSelector](#propertiesselector)
-  * [EndpointSelector](#endpointselector)
-  * [Text](#text)
-  * [TextInput](#textinput)
-* [helpers](#helpers)
-  * [useModelQuery](#usemodelquery)
 
 ## prefab
 

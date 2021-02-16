@@ -388,12 +388,12 @@ Screenshot:
 
 The componentSelector is a dropdown helper for selecting a component, the components that it shows can be configured. The componentSelector accepts the following arguments:
 
-| Props | type | default | description |
-|:---|:---|:---|:---|
-| allowedComponents | `[stings]` | `[]` | An array comprising component names which are allowed to be shown by the dropdown menu. |
-| placeholder | `string` | `"No component available"` | Text that is shown when no value is selected in the dropdown menu. |
-| value | `string` | `''` | Id of the component to set as selected in the dropdown. |
-| onChange | `(component: NormalizedComponent) => void` | | Function which executes when a component is selected in the component selector. |
+| Props | type | default | description 
+| :---| :---| :---| :---
+| allowedComponents | `[stings]` | `[]` | An array comprising component names which are allowed to be shown by the dropdown menu. 
+| placeholder | `string` | `"No component available"` | Text that is shown when no value is selected in the dropdown menu. 
+| value | `string` | `''` | Id of the component to set as selected in the dropdown. 
+| onChange | `(component: NormalizedComponent) => void` | | Function which executes when a component is selected in the component selector. 
 
 Example usage: 
 

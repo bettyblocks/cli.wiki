@@ -1,3 +1,4 @@
+
 `beforeCreate` helpers provide convenient functions and Components that make it easier to configure your Prefabs with the `beforeCreate` pop-up. For a basic explanation of `beforeCreate` check [this page](https://github.com/bettyblocks/cli/wiki/beforecreate).
 
 The following props are available inside the beforeCreate component:
@@ -28,6 +29,8 @@ The following props are available inside the beforeCreate component:
   * [Text](#text)
   * [TextInput](#textinput)
 * [helpers](#helpers)
+  * [camelToSnakecase](#camelToSnakecase)
+  * [useCurrentPageId](#useCurrentPageId)
   * [useModelQuery](#usemodelquery)
 
 ## prefab
@@ -616,6 +619,28 @@ Focussed:
 ![Text input helper active](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-textinput-2.png)
 
 ## helpers
+
+### camelToSnakecase
+
+This is a helper to convert `camelCase` to `snake_case` this is used for generating variables from the beforeCreate based on models. Will lowercase all characters and replace spaces with underscores.
+You can use this helper like this:
+
+```
+camelToSnakeCase("Test String")
+// will return: "test_string"
+```
+
+### useCurrentPageId
+
+This helper will retrieve the UUID of the current page. If there is no UUID available it will return an empty string. You can use the helper like this:
+
+```
+beforeCreate: ({
+  // extract other components if needed
+  helpers: { useCurrentPageId }
+}
+const pageUuid = useCurrentPageId();
+```
 
 ### useModelQuery
 

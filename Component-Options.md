@@ -28,7 +28,6 @@
   - [Action input objects](#action-input-objects)
   - [Formdata](#formdata)
   - [Custom model attribute](#custommodelattribute)
-  - [Theme](#theme)
   - [Custom Dropdown](#custom-dropdown)
   - [Custom Buttongroup](#custom-buttongroup)
   - [Component option helpers](#component-option-helpers)
@@ -54,7 +53,7 @@ An example of a basic component option configuration is shown below:
 
 The type of option will configure what data type the option will accept and return. It also determines what visual interface will represent the option (text field, checkbox, dropdown, etc.). In some cases, the visual representation of the option is configurable.
 
-The type is one of `ACTION`, `ACTION_INPUT`, `TEXT`, `NUMBER`, `TOGGLE`, `COLOR`, `FONT`, `SIZE`, `SIZES`, `ENDPOINT`, `MODEL`, `PROPERTY`, `PROPERTIES`, `FILTER`, `VARIABLE` `THEME` or `CUSTOM`. Subtypes include `MULTILINE`, `UNIT`, `DROPDOWN` and `BUTTONGROUP`.
+The type is one of `ACTION`, `ACTION_INPUT`, `TEXT`, `NUMBER`, `TOGGLE`, `COLOR`, `FONT`, `SIZE`, `SIZES`, `ENDPOINT`, `MODEL`, `PROPERTY`, `PROPERTIES`, `FILTER`, `VARIABLE` or `CUSTOM`. Subtypes include `MULTILINE`, `UNIT`, `DROPDOWN` and `BUTTONGROUP`.
 
 The type is a capitalized `string.`
 
@@ -752,26 +751,6 @@ Output:
   label: ["Label"],
 }
 ```
-
-## Theme
-
-![Theme option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/theme.png)
-
-```javascript
-{
-  type: 'THEME',
-  label: 'Style',
-  key: 'style',
-  value: 'primary',
-  configuration: {
-    component: 'button'
-  }
-}
-```
-
-Type: `String<primary|secondary>`
-
-Output: `'primary'`
 
 ## Custom Dropdown
 

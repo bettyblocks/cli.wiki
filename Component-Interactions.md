@@ -69,7 +69,7 @@ interface Page {
 }
 ```
 
-~If you use `Page` the interface above must be appear at the top of your interaction file as well~
+If you use `Page` the interface above must be appear at the top of your interaction file as well
 
 These types will be extended in the future, to support more kinds of options.
 

@@ -10,8 +10,8 @@ Three types of interactions are supported at the moment:
 ### Standard Interactions
 
 The following standard actions are provided at the moment:
-- `Toggle`
-- `Login`
+- `Toggle` (deprecated)
+- `Login` (deprecated, use the global "login" interaction instead)
 
 Standard interactions are linked to component options. See the examples below.
 

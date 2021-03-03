@@ -60,6 +60,16 @@ The following types and corresponding options are supported at the moment:
 - Type `boolean` connects to options of the type `TOGGLE`
 - Type `number` connects to options of the type `NUMBER`
 - Type `string` connects to options of the type `TEXT` and `VARIABLE`
+- Type `Page` connects to a page with the following interface:
+
+```
+interface Page {
+  name: string;
+  url: string;
+}
+```
+
+~If you use `Page` the interface above must be appear at the top of your interaction file as well~
 
 These types will be extended in the future, to support more kinds of options.
 
@@ -87,10 +97,10 @@ Two types of actions are supported at the moment:
 The following standard triggers are supported at the moment:
 
 - `Click`
-- `Change`
-- `Focus`
-- `Blur`
-- `Submit`
+- `Success`
+- `OnActionSuccess`
+- `OnActionError`
+- `OnActionLoad`
 
 The `Success` trigger is only supported in the context of the `Login` action. This will be expanded on in the future.
 
@@ -104,6 +114,22 @@ The `B.triggerEvent` signature looks as follows: `(name: string, data?: any): vo
 const handleClick = event => {
   B.triggerEvent("CustomClick", event);
 };
+```
+
+You can pass model context to your event like so
+
+```jsx
+const MyComponent = () => {
+  const { model } = options
+  return (
+    <InteractionScope model={model}>
+      {context => (
+         <Button onClick={(event) => B.triggerEvent("OnClick", event, context)}>click me</Button>;
+      )}
+    </InteractionScope>
+
+   )
+}
 ```
 
 It is advised to use custom triggers only in combination with custom functions. In addition it is advised to use custom triggers only in the react function body, instead of inlined at JSX level, like the examples below. But of course that's the best practice for any code.

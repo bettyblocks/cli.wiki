@@ -426,9 +426,7 @@ After being called, the `useOneQuery` hook returns an object with the following 
 
 - `loading` is a boolean indicating whether data is being retrieved.
 - `error?` is either an `Error` or `undefined`.
-- `data?` is `undefined`, or an object with two keys:
-  - `results` contains a list with Model records, a Model record itself a key-value map from Property name to value.
-  - `totalCount` contains the total number of Model records in the database.
+- `data?` is `undefined`, or an object with a Model record.
 - `refetch?` is a function used to refetch the records.
 
 An example where we query a list of records using the `B.useOneQuery` hook:

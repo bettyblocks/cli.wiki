@@ -12,6 +12,9 @@
 - [B.GetMe](#bgetme)
 - [B.GetOne](#bgetone)
 - [B.Property](#bproperty)
+- [B.useAllQuery()](#buseallquery)
+- [B.useGetAll()](#busegetall)
+- [B.useOneQuery()](#buseonequery)
 - [B.useProperty()](#buseproperty)
 - [B.Text](#btext)
 - [B.useText()](#busetext)
@@ -302,6 +305,155 @@ const { Property } = B;
 const { propertyId } = options;
 
 return <Property id={propertyId} /> // will return 'Betty'
+```
+
+
+## B.useAllQuery()
+
+Use the `B.useAllQuery` to retrieve a list of Betty Blocks records. To query your data, you will need to provide the following props:
+
+- `modelId`: the id of a Betty Blocks model
+- `options`: an object with the following properties
+    - `filter`: the filter object to add the filter to the request
+    - `rawFilter`: resolved value of the `FILTER` option. For more info, check the [useFilter docs](#busefilter)
+
+        __NOTE__: when provided, it takes precedence over the `filter` prop.
+    - `skip`: the offset of the records to be fetched, defaults to 0
+    - `take`: the amount of records to be fetched per page (max 50), defaults to 50
+    - `fetchPolicy`: how you want to interact with the cache, default is `network-only`
+    - `pollInterval`: Specifies the interval in ms at which you want your component to poll for data. Defaults to 0
+    - `variables`: An object containing all of the variables your query needs to execute. Defaults to `{}`.
+    - `onError`: A callback executed in the event of an error.
+    - `onCompleted`: A callback executed once your query successfully completes.
+
+
+After being called, the `useAllQuery` hook returns an object with the following properties:
+
+- `loading` is a boolean indicating whether data is being retrieved.
+- `error?` is either an `Error` or `undefined`.
+- `data?` is `undefined`, or an object with two keys:
+  - `results` contains a list with Model records, a Model record itself a key-value map from Property name to value.
+  - `totalCount` contains the total number of Model records in the database.
+- `refetch?` is a function used to refetch the records.
+
+An example where we query a list of records using the `B.useAllQuery` hook:
+
+```jsx
+const { useAllQuery, useFilter } = B;
+const { model, filter, displayError } = options;
+const where = useFilter(filter);
+
+const { loading, error, data, refetch } =
+model &&
+useAllQuery(model, {
+rawFilter: where,
+skip: 10,
+take: 20,
+variables: {
+    ...(orderBy ? { sort: { relation: sort } } : {}),
+},
+onCompleted(res) {
+    const hasResult = res && res.result && res.result.length > 0;
+    if (hasResult) {
+    B.triggerEvent('onSuccess', res.results);
+    } else {
+    B.triggerEvent('onNoResults');
+    }
+},
+onError(resp) {
+    if (!displayError) {
+    B.triggerEvent('onError', resp);
+    }
+},
+});
+```
+
+useAllQuery is based on the Query hook from Apollo React, see [the Apollo GraphQL documentation on the queries](https://www.apollographql.com/docs/react/data/queries) for more information.
+
+
+## B.useGetAll()
+
+`useGetAll` is a deprecated version of `useAllQuery`, it takes in the same parameters and returns the same result as the `useAllQuery` please refer to [docs](#buseallquery) for more information.
+
+An example where we query a list of records using the `B.useGetAll` hook:
+
+```jsx
+const { useGetAll, useFilter } = B;
+const { model, filter, displayError } = options;
+const where = useFilter(filter);
+
+const { loading, error, data, refetch } =
+model &&
+useGetAll(model, {
+rawFilter: where,
+skip: 10,
+take: 20,
+variables: {
+    ...(orderBy ? { sort: { relation: sort } } : {}),
+},
+onCompleted(res) {
+    const hasResult = res && res.result && res.result.length > 0;
+    if (hasResult) {
+    B.triggerEvent('onSuccess', res.results);
+    } else {
+    B.triggerEvent('onNoResults');
+    }
+},
+onError(resp) {
+    if (!displayError) {
+    B.triggerEvent('onError', resp);
+    }
+},
+});
+```
+
+## B.useOneQuery()
+
+Use the `B.useOneQuery` to retrieve a single Betty Blocks record. To query your data, you will need to provide the following props:
+
+- `modelId`: the id of a Betty Blocks model
+- `options`: an object with the following properties
+    - `filter`: the filter object to add the filter to the request
+    - `rawFilter`: resolved value of the `FILTER` option. For more info, check the [useFilter docs](#busefilter)
+
+        __NOTE__: when provided, it takes precedence over the `filter` prop.
+    - `fetchPolicy`: how you want to interact with the cache, default is `network-only`
+    - `onError`: A callback executed in the event of an error.
+    - `onCompleted`: A callback executed once your query successfully completes.
+
+
+After being called, the `useOneQuery` hook returns an object with the following properties:
+
+- `loading` is a boolean indicating whether data is being retrieved.
+- `error?` is either an `Error` or `undefined`.
+- `data?` is `undefined`, or an object with two keys:
+  - `results` contains a list with Model records, a Model record itself a key-value map from Property name to value.
+  - `totalCount` contains the total number of Model records in the database.
+- `refetch?` is a function used to refetch the records.
+
+An example where we query a list of records using the `B.useOneQuery` hook:
+
+```jsx
+const { useOneQuery } = B;
+const { model, filter, displayError } = options;
+
+const { loading, data, error, refetch } =
+    model && useOneQuery(model, {
+    filter,
+    onCompleted(resp) {
+        if (resp && resp.id) {
+        B.triggerEvent('onSuccess', resp);
+        } else {
+        B.triggerEvent('onNoResults');
+        }
+    },
+    onError(resp) {
+        if (!displayError) {
+        B.triggerEvent('onError', resp);
+        }
+    },
+    })) ||
+{};
 ```
 
 ## B.useProperty()

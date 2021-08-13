@@ -160,7 +160,7 @@ The following example converts the pop-up from the previous example into a pop-u
         </Content>
         <Footer
           onClose={close}
-          onSkip{() => {
+          onSkip={() => {
             const newPrefab = { ...prefab };
             save(newPrefab);
           }}

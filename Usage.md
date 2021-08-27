@@ -60,7 +60,7 @@ Serving "hello-world" component set at http://localhost:5001
 ### Preview components in the Preview application
 
 ```bash
-$ bb components preview
+$ bb components preview (deprecated)
 
 ```
 You can now open the application by heading to `localhost:3001` in your web browser.

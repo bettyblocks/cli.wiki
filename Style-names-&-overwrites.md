@@ -144,7 +144,7 @@ overwrite: {
 If 'THEME_COLOR' is provided as type, the 'value' has to point to an existing key on the theme colors.
 
 #### fontFamily
-Accepts a stirng with one of the following values:
+Accepts a string with one of the following values:
 ```
 Roboto
 serif
@@ -154,11 +154,96 @@ monospace
 - *string*
 ```javascript
 overwrite: {
-  borderColor: {
-   type: 'STATIC',
-   value: 'red
-  }
+  fontFamily: 'Roboto'
 }
 ```
-If 'THEME_COLOR' is provided as type, the 'value' has to point to an existing key on the theme colors.
 
+#### fontSize
+Accepts a string with any 'rem' value:
+- *string*
+```javascript
+overwrite: {
+  fontSize: '1.25rem'
+}
+```
+
+#### fontStyle
+Accepts a string with one of the following values:
+```
+italic
+none
+```
+- *string*
+```javascript
+overwrite: {
+  fontStyle: 'italic'
+}
+```
+
+#### fontWeight
+Accepts a string with one of the following values:
+```
+300
+400
+500
+600
+```
+- *string*
+```javascript
+overwrite: {
+  fontWeight: '400'
+}
+```
+
+#### letterSpacing
+Accepts a string with any 'rem' value:
+- *string*
+```javascript
+overwrite: {
+  letterSpacing: '0.0625rem'
+}
+```
+
+#### lineHeight
+Accepts a string with any number value:
+- *string*
+```javascript
+overwrite: {
+  lineHeight: '1'
+}
+```
+
+#### padding
+Accepts a array of strings with at least one and maximum 4 items which can be any 'rem' value:
+- *string[]*
+```javascript
+overwrite: {
+  padding: ['1.25rem', '0.5rem']
+}
+```
+
+#### textDecoration
+Accepts a string with one of the following values:
+```
+underline
+none
+```
+- *string*
+```javascript
+overwrite: {
+  textDecoration: 'none'
+}
+```
+
+#### textTransform
+Accepts a string with one of the following values:
+```
+uppercase
+none
+```
+- *string*
+```javascript
+overwrite: {
+  textTransform: 'uppercase'
+}
+```

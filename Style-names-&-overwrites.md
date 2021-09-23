@@ -44,7 +44,9 @@ Button prefab accepts the following style overwrite options:
 - *value*: string
 ```javascript
 overwrite: {
-  type: 'STATIC',
-  value: 'red
+  backgroundColor: {
+   type: 'STATIC',
+   value: 'red
+  }
 }
 ```

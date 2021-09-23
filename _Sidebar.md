@@ -9,6 +9,7 @@
   * [beforeCreate](https://github.com/bettyblocks/cli/wiki/beforecreate)
   * [beforeCreate helpers](https://github.com/bettyblocks/cli/wiki/beforecreate-helpers)
   * [Additional entities](https://github.com/bettyblocks/cli/wiki/Additional-entities)
+  * [Style names & overwrites](https://github.com/bettyblocks/cli/wiki/Style-names-&-overwrites)
 * [Components](https://github.com/bettyblocks/cli/wiki/Components)
   * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Component-Helpers)
 * [Component Interactions](https://github.com/bettyblocks/cli/wiki/Component-Interactions)

@@ -5,7 +5,7 @@ Currently you're able to style your components using the style tab within Betty 
 There are 2 ways styles can be defined within a prefab, you can either refer to a style name that exists within your betty application, or use style overwrites.
 
 ### Referring to an existing style with style name
-When a component is dropped that contains a style name, the IDE will check to see if a style with this name exists in the application. If that is the case, this style will be selected by default, and applied directly to the dropped component.
+When a prefab is dropped that contains a style name, the IDE will check to see if a style with this name exists in the application. If that is the case, this style will be selected by default, and applied directly to the dropped component.
 ```javascript
 style: {
   name: 'outline'

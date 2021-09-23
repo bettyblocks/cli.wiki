@@ -52,3 +52,34 @@ overwrite: {
 }
 ```
 If 'THEME_COLOR' is provided as type, the 'value' has to point to an existing key on the theme colors.
+
+#### borderColor
+Accepts an object with two required properties:
+- *type: 'STATIC' | 'THEME_COLOR'*
+- *value: string*
+```javascript
+overwrite: {
+  borderColor: {
+   type: 'STATIC',
+   value: 'red
+  }
+}
+```
+If 'THEME_COLOR' is provided as type, the 'value' has to point to an existing key on the theme colors.
+
+#### borderRadius
+Accepts an array with maximum one required element which can be any 'rem' value:
+- *string[]*
+```javascript
+overwrite: {
+  borderRadius: ['0.125rem']
+}
+
+#### borderStyle
+Accepts a string:
+- *string*
+```javascript
+overwrite: {
+  borderStyle: 'solid'
+}
+```

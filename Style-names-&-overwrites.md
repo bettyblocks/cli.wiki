@@ -41,8 +41,8 @@ Currently the style editor is limited to the Button component
 
 #### backgroundColor
 Accepts an object with two required properties:
-- *type*: 'STATIC' | 'THEME_COLOR'
-- *value*: string
+- *type: 'STATIC' | 'THEME_COLOR'*
+- *value: string*
 ```javascript
 overwrite: {
   backgroundColor: {
@@ -74,6 +74,7 @@ Accepts an array with maximum one required element which can be any 'rem' value:
 overwrite: {
   borderRadius: ['0.125rem']
 }
+```
 
 #### borderStyle
 Accepts a string:

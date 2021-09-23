@@ -47,7 +47,7 @@ Accepts an object with two required properties:
 overwrite: {
   backgroundColor: {
    type: 'STATIC',
-   value: 'red
+   value: 'red'
   }
 }
 ```
@@ -61,7 +61,7 @@ Accepts an object with two required properties:
 overwrite: {
   borderColor: {
    type: 'STATIC',
-   value: 'red
+   value: 'red'
   }
 }
 ```
@@ -129,3 +129,36 @@ overwrite: {
   boxShadow: '0px 11px 14px -7px rgba(0,0,0,0.2),0px 23px 36px 3px rgba(0,0,0,0.14),0px 9px 44px 8px rgba(0,0,0,0.12)'
 }
 ```
+#### color
+Accepts an object with two required properties:
+- *type: 'STATIC' | 'THEME_COLOR'*
+- *value: string*
+```javascript
+overwrite: {
+  color: {
+   type: 'STATIC',
+   value: 'blue'
+  }
+}
+```
+If 'THEME_COLOR' is provided as type, the 'value' has to point to an existing key on the theme colors.
+
+#### fontFamily
+Accepts a stirng with one of the following values:
+```
+Roboto
+serif
+sans-serif
+monospace
+```
+- *string*
+```javascript
+overwrite: {
+  borderColor: {
+   type: 'STATIC',
+   value: 'red
+  }
+}
+```
+If 'THEME_COLOR' is provided as type, the 'value' has to point to an existing key on the theme colors.
+

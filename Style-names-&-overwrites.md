@@ -50,3 +50,4 @@ overwrite: {
   }
 }
 ```
+If 'THEME_COLOR' is provided as type, the 'value' has to point to an existing key on the theme colors.

@@ -35,3 +35,16 @@ style: {
 ```
 ## Limitations
 Currently the style editor is limited to the Button component
+
+## Supported components
+### Button
+Button prefab accepts the following style overwrite options:
+- backgroundColor: accepts an object with two required properties 
+-- type: 'STATIC' | 'THEME_COLOR'
+-- value: string
+```javascript
+overwrite: {
+  type: 'STATIC',
+  value: 'red
+}
+```

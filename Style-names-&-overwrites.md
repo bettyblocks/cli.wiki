@@ -33,3 +33,5 @@ style: {
   }
 }
 ```
+## Limitations
+Currently the style editor is limited to the Button component

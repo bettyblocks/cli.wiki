@@ -186,7 +186,7 @@ Accepts a string with one of the following values:
 300
 400
 500
-600
+700
 ```
 - *string*
 ```javascript

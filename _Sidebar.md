@@ -28,7 +28,8 @@
 
 * [WIP:ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Home)
   * [Usage](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage)
-  * [Helper functions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper functions)
+  * [Helper functions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper-Functions)
+
   * [Packages](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Packages)
   * [JSON Schema](https://github.com/bettyblocks/json-schema)
   * [NativeFunctions](https://github.com/bettyblocks/native-functions)

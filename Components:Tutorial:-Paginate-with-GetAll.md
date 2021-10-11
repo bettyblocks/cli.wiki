@@ -1,4 +1,4 @@
-In this tutorial we will create a component which contains a list of data which is paginated. This tutorial assumes that you've gone ahead and [set up your own Component Set](https://github.com/bettyblocks/cli/wiki/Usage).
+In this tutorial we will create a component which contains a list of data which is paginated. This tutorial assumes that you've gone ahead and [set up your own Component Set](https://github.com/bettyblocks/cli/wiki/Components:Usage).
 
 ## End result
 
@@ -72,11 +72,11 @@ If we use this Prefab in the Page Builder we should see something like the follo
 
 ![Page Builder page with list Component](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_1.png)
 
-For more info about Prefabs and Components checkout [this](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Component) tutorial and these pages: [prefab](https://github.com/bettyblocks/cli/wiki/Prefabs) and [component](https://github.com/bettyblocks/cli/wiki/Components).
+For more info about Prefabs and Components checkout [this](https://github.com/bettyblocks/cli/wiki/Components:Tutorial:-Input-Component) tutorial and these pages: [prefab](https://github.com/bettyblocks/cli/wiki/Components:Prefabs) and [component](https://github.com/bettyblocks/cli/wiki/Components:Components).
 
 ## Data
 
-To show data using the data API we provide a Component helper: [`GetAll`](https://github.com/bettyblocks/cli/wiki/Component-Helpers#bgetall). Replace the `jsx` in the Component for the following piece of code:
+To show data using the data API we provide a Component helper: [`GetAll`](https://github.com/bettyblocks/cli/wiki/Components:Component-Helpers#bgetall). Replace the `jsx` in the Component for the following piece of code:
 
 ```jsx
 <div>
@@ -156,7 +156,7 @@ if (B.env === 'dev') {
 }
 ```
 
-We are only able to request data in the runtime environment. The data API is not available in the Page Builder. We can use the [`B.env`](https://github.com/bettyblocks/cli/wiki/Component-Helpers#benv) helper to check the current environment and show some dummy content.
+We are only able to request data in the runtime environment. The data API is not available in the Page Builder. We can use the [`B.env`](https://github.com/bettyblocks/cli/wiki/Components:Component-Helpers#benv) helper to check the current environment and show some dummy content.
 
 ### Loading state
 
@@ -221,7 +221,7 @@ And in runtime:
 
 ![Runtime page with list Component showing data](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/getall_tut_3.png)
 
-**NOTE:** When your data is not loading make sure you set up authentication correctly. Follow [this](https://github.com/bettyblocks/cli/wiki/Tutorial:-Protect-your-data) tutorial to find out how.
+**NOTE:** When your data is not loading make sure you set up authentication correctly. Follow [this](https://github.com/bettyblocks/cli/wiki/Components:Tutorial:-Protect-your-data) tutorial to find out how.
 
 ## Pagination
 

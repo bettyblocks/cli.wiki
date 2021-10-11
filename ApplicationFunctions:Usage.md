@@ -84,12 +84,13 @@ Publishing to https://myexampleapp.bettyblocks.com (edge) ...
 ✔ Fill in your e-mail address … myuser@myexampleapp.com
 ✔ Fill in your password … ********
 ✔ Fill in your 2FA code … 000000
-✔ Create sayGoodbye.
-✔ Update sayHello.
+✔ Create sayHello.
 Done.
 ```
 
 Your function is now ready to be used in the IDE!
+
+![Publish "Say Hello" function](https://github.com/bettyblocks/cli-wiki-images/blob/master/published-function-example-1.png)
 
 
 **Note:** The first time you publish your functions for your application, you will be asked for your application's ID.

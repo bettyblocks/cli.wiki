@@ -26,7 +26,7 @@
 
 * [CustomFunctions](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home)
 
-* [ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Home)
+* [ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)
   * [Usage](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage)
   * [WIP:Helper functions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper-Functions)
   * [WIP:Packages](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Packages)

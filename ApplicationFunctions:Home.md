@@ -7,6 +7,10 @@ Functions can be initialised, validated and published using the `bb functions` n
 
 Each function consists of two parts. 
 1) The implementation of the function itself, written in Javascript
-2) A description of the function and its workings, described in a JSON format
+2) A description of the function and its workings, described in a JSON format, following a predefined JSON Schema
 
 This wiki contains information on how to create new functions, validate them and then publish them.
+
+## Additional links
+- [JSON Schema](https://github.com/bettyblocks/cli/json-schema) This is the schema that functions should adhere to
+- [NativeFunctions]((https://github.com/bettyblocks/cli/native-functions) All of the functions that come prepackaged with each Application. Use these as examples or templates to build your own functions.

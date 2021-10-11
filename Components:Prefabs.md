@@ -193,7 +193,7 @@ Use this feature to guide your user when he/she is using your prefab. Maybe your
 
 ![Data table before create example](https://github.com/bettyblocks/cli-wiki-images/raw/master/prefab-beforecreate-example.png)
 
-Go to [this page](https://github.com/bettyblocks/cli/wiki/beforecreate) for more info on how to use it.
+Go to [this page](https://github.com/bettyblocks/cli/wiki/Components:beforecreate) for more info on how to use it.
 
 #### structure
 
@@ -233,13 +233,13 @@ The descendants have type `ComponentConfiguration[]`.
 
 #### options
 
-An array of Component Options. These represent the Options available within the Component. [Read more about Component Option](https://github.com/bettyblocks/cli/wiki/Component-Options).
+An array of Component Options. These represent the Options available within the Component. [Read more about Component Option](https://github.com/bettyblocks/cli/wiki/Components:Component-Options).
 
 Options have type `Option[]`.
 
 ## References
 
-With references we can link [entities](https://github.com/bettyblocks/cli/wiki/Additional-entities) in a prefab in a readable manner. References are used when one entity has a dependency on another entity. For example, we can create a variable that is linked to an action.
+With references we can link [entities](https://github.com/bettyblocks/cli/wiki/Components:Additional-entities) in a prefab in a readable manner. References are used when one entity has a dependency on another entity. For example, we can create a variable that is linked to an action.
 
 #### How references work
 

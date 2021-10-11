@@ -12,10 +12,10 @@ Yes **but not all** of them. As custom functions are labelled as untrusted code,
 
 In order to use custom functions within your Betty Blocks application, please follow these steps:
 
-1. [Install the CLI](https://github.com/bettyblocks/cli/wiki/Custom-Functions#1-install-the-cli)
+1. [Install the CLI](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home#1-install-the-cli)
 2. [Initialize the custom functions project](https://github.com/bettyblocks/cli/wiki/Custom-Functions#2-initialize-the-custom-functions-project)
-3. [Build your project](https://github.com/bettyblocks/cli/wiki/Custom-Functions#3-build-your-project)
-4. [Publish the custom code to your application](https://github.com/bettyblocks/cli/wiki/Custom-Functions#4-publish-the-custom-code-to-your-application)
+3. [Build your project](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home#3-build-your-project)
+4. [Publish the custom code to your application](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home#4-publish-the-custom-code-to-your-application)
 
 ## 1. Install the CLI
 

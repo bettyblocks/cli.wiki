@@ -34,8 +34,8 @@ Options:
   -h, --help          output usage information
 
 Commands:
-  components [cmd]    manage your component sets
-  functions [cmd]     manage your custom functions
+  [components](https://github.com/bettyblocks/cli/wiki/Components:Home) [cmd]    manage your component sets
+  [functions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Home) [cmd]     manage your custom functions
   interactions [cmd]  manage your interactions
   bundle [cmd]        manage your vendor bundle
   help [cmd]          display help for [cmd]

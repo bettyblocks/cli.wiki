@@ -4,18 +4,18 @@ In this tutorial we will create an input Component that can be used in the Betty
 
 To create our Component, we'll follow these steps:
 
-1. [Prepare the Prefab.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#1-prepare-the-prefab)
-2. [Prepare the Component.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#2-prepare-the-component)
-3. [Write the JSX.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#3-write-the-jsx)
-4. [Add the Component to the Prefab.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#4-add-the-component-to-the-prefab)
-5. [Allow the Component inside other Components.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#5-allow-the-component-inside-other-components)
-6. [Test your Component.](https://github.com/bettyblocks/cli/wiki/Tutorial:-Input-Component#6-test-the-component)
-7. [Customize Component Page Builder behavior.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#7-customize-component-page-builder-behavior)
-8. [Add Component Options.](https://github.com/bettyblocks/cli/wiki/Tutorial%3A-Input-Component/#8-add-component-options)
+1. [Prepare the Prefab.](https://github.com/bettyblocks/cli/wiki/Components:Tutorial%3A-Input-Component/#1-prepare-the-prefab)
+2. [Prepare the Component.](https://github.com/bettyblocks/cli/wiki/Components:Tutorial%3A-Input-Component/#2-prepare-the-component)
+3. [Write the JSX.](https://github.com/bettyblocks/cli/wiki/Components:Tutorial%3A-Input-Component/#3-write-the-jsx)
+4. [Add the Component to the Prefab.](https://github.com/bettyblocks/cli/wiki/Components:Tutorial%3A-Input-Component/#4-add-the-component-to-the-prefab)
+5. [Allow the Component inside other Components.](https://github.com/bettyblocks/cli/wiki/Components:Tutorial%3A-Input-Component/#5-allow-the-component-inside-other-components)
+6. [Test your Component.](https://github.com/bettyblocks/cli/wiki/Components:Tutorial:-Input-Component#6-test-the-component)
+7. [Customize Component Page Builder behavior.](https://github.com/bettyblocks/cli/wiki/Components:Tutorial%3A-Input-Component/#7-customize-component-page-builder-behavior)
+8. [Add Component Options.](https://github.com/bettyblocks/cli/wiki/Components:Tutorial%3A-Input-Component/#8-add-component-options)
 
 ## 1. Prepare the Prefab
 
-If you are unsure what a Prefab is, [find out here](https://github.com/bettyblocks/cli/wiki/Prefabs).
+If you are unsure what a Prefab is, [find out here](https://github.com/bettyblocks/cli/wiki/Components:Prefabs).
 
 Inside `./src/prefabs`, add a file called `input.js` containing the following:
 
@@ -31,7 +31,7 @@ The Prefab currently only contains a name, `Input`, which corresponds to the fil
 
 ### Icon
 
-First off, let's choose the icon to represent this Prefab in the Page Builder sidebar. A list of available icons can be found [here](https://github.com/bettyblocks/cli/wiki/Prefabs#icon). Let's go with `"TextInputIcon"` for now:
+First off, let's choose the icon to represent this Prefab in the Page Builder sidebar. A list of available icons can be found [here](https://github.com/bettyblocks/cli/wiki/Components:Prefabs#icon). Let's go with `"TextInputIcon"` for now:
 
 ```jsx
 (() => ({
@@ -42,7 +42,7 @@ First off, let's choose the icon to represent this Prefab in the Page Builder si
 
 ### Category
 
-We need to supply a [category](https://github.com/bettyblocks/cli/wiki/Prefabs#category) to determine how the Prefab will be grouped. For our input element, the `"FORM"` category makes sense:
+We need to supply a [category](https://github.com/bettyblocks/cli/wiki/Components:Prefabs#category) to determine how the Prefab will be grouped. For our input element, the `"FORM"` category makes sense:
 
 ```jsx
 (() => ({
@@ -193,7 +193,7 @@ $ bb components serve
 Serving "Your Awesome" Component Set at http://localhost:5001
 ```
 
-Load your Component Set into the Page Builder as described [here](https://github.com/bettyblocks/cli/wiki/Usage#preview-components-in-the-page-builder). After refreshing the page, the input Component should be available in the sidebar. Now drag a container Component onto the canvas, and add an input Component by dragging it onto the container.
+Load your Component Set into the Page Builder as described [here](https://github.com/bettyblocks/cli/wiki/Components:Usage#preview-components-in-the-page-builder). After refreshing the page, the input Component should be available in the sidebar. Now drag a container Component onto the canvas, and add an input Component by dragging it onto the container.
 
 If all went well, you should be seeing something like this:
 
@@ -205,7 +205,7 @@ After clicking the Play button, your Component will be rendered:
 
 ## 7. Customize Component Page Builder behavior
 
-You might have noticed that you're able to type inside the input while designing your page, whereas you only want to enable this inside the actual Application you're building. Let's fix this inside the JSX of the input Component (`./src/components/input.js`) with the help of a [Component Helper](https://github.com/bettyblocks/cli/wiki/Component-Helpers):
+You might have noticed that you're able to type inside the input while designing your page, whereas you only want to enable this inside the actual Application you're building. Let's fix this inside the JSX of the input Component (`./src/components/input.js`) with the help of a [Component Helper](https://github.com/bettyblocks/cli/wiki/Components:Component-Helpers):
 
 ```jsx
 (() => ({

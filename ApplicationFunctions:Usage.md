@@ -36,6 +36,22 @@ This will create two new files
 The `function.json` describes the function following the [JSON Schema](https://github.com/bettyblocks/json-schema).
 While the `index.js` implements the actual function [Examples](https://github.com/bettyblocks/native-functions/tree/master/functions)
 
-### Validating your function
+### Validating your function.json
+You can validate the function.json of your function with:
+`bb functions validate <function name>`
+
+Example:
+```
+$ bb functions validate say-goodbye
+✔ Validate: sayGoodbye
+```
+
+It is also possible to validate all the functions in your project by omitting the function name.
+Example:
+```
+bb functions validate
+✔ Validate: sayGoodbye
+✔ Validate: sayHello
+```
 
 ### Publishing your functions

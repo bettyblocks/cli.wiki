@@ -1,7 +1,7 @@
 ### Table of contents
 
 * [Home](https://github.com/bettyblocks/cli/wiki)
-* [Usage](https://github.com/bettyblocks/cli/wiki/Usage)
+* [Usage](https://github.com/bettyblocks/cli/wiki/Components:Usage)
 * [Core Concepts](https://github.com/bettyblocks/cli/wiki/Core-Concepts)
 * [Component System](https://github.com/bettyblocks/cli/wiki/Component-System)
 * [Prefabs](https://github.com/bettyblocks/cli/wiki/Prefabs)

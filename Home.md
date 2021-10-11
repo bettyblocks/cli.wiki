@@ -14,7 +14,28 @@ $ npm install -g @betty-blocks/cli
 ## Update
 
 ```bash
- npm update -g @betty-blocks/cli
+$ npm update -g @betty-blocks/cli
 ```
 
-## Contents
+## Usage
+After install, you will have access to the `bb` command in your terminal.
+
+Use `bb help` to get a list of available commands.
+
+```
+bb help
+Usage: bb [options] [command]
+
+Betty Blocks CLI
+
+Options:
+  -v, --version       output the version number
+  -h, --help          output usage information
+
+Commands:
+  components [cmd]    manage your component sets
+  functions [cmd]     manage your custom functions
+  interactions [cmd]  manage your interactions
+  bundle [cmd]        manage your vendor bundle
+  help [cmd]          display help for [cmd]
+```

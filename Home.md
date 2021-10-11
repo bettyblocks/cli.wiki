@@ -1,9 +1,14 @@
 ## Installation
 
-To install the CLI you will need [a recent version of Node.js](https://nodejs.org/en/).
+To install the CLI globally you will need [a recent version of Node.js](https://nodejs.org/en/).
 
 ```bash
 $ npm install -g @betty-blocks/cli
+```
+## Update
+
+```bash
+ npm update -g @betty-blocks/cli
 ```
 
 ## Introduction

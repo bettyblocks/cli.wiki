@@ -1,4 +1,4 @@
-In this tutorial we will create an input Component that can be used in the Betty Blocks Page Builder. This tutorial assumes that you've gone ahead and [set up your own Component Set](https://github.com/bettyblocks/cli/wiki/Usage).
+In this tutorial we will create an input Component that can be used in the Betty Blocks Page Builder. This tutorial assumes that you've gone ahead and [set up your own Component Set](https://github.com/bettyblocks/cli/wiki/Components:Usage).
 
 ## Steps
 

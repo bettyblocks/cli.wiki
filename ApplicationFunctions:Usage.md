@@ -3,6 +3,7 @@
 ### Initialising a new project
 New projects can be initialised with the `bb functions init <your-app-identifier> --app` command.
 Given an application `myapp.bettyblocks.com`, the identifier will by `myapp`.
+
 Example:
 ```
 $ bb functions init myapp --app

@@ -1,6 +1,12 @@
 ## Usage
+The `bb functions` namespace supports several commands.
 
-### Initialising a new project
+* init [identifier]    initialize functions project
+* new [function-name]  Initialize a new function
+* publish              publish functions of current working directory
+* validate             validate functions of current working directory
+
+### init
 New projects can be initialised with:
 `bb functions init <your-app-identifier> --app`
 
@@ -19,7 +25,7 @@ You can use "bb functions" to publish it:
 
 Each new project comes with one example function that can be found in `functions/say-hello/`.
 
-### Creating a new function
+### new
 You can create a new function from the root of your project with:
 `bb functions new <function name>`
 
@@ -37,7 +43,7 @@ This will create two new files
 The `function.json` describes the function following the [JSON Schema](https://github.com/bettyblocks/json-schema).
 While the `index.js` implements the actual function [Examples](https://github.com/bettyblocks/native-functions/tree/master/functions)
 
-### Validating your function.json
+### validate
 You can validate the function.json of your function with:
 `bb functions validate <function name>`
 
@@ -57,7 +63,7 @@ $ bb functions validate
 ✔ Validate: sayHello
 ```
 
-### Debugging invalid function.json
+#### Debugging invalid function.json
 A possible validation message of invalid function.json files may be:
 ```
 bb functions validate say-goodbye
@@ -67,7 +73,7 @@ bb functions validate say-goodbye
 In this instance, the function.json appears to be missing a `"category"` key in the root of the json.
 It also appears to have a list of options of which the first instance (`[0]`) seems to be missing a `"label"` key.
 
-### Publishing your functions
+### publish
 Once you've got your function implemented and the function.json finished, you're ready to publish your function.
 Publishing can be done with:
 `bb functions publish`

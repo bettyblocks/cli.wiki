@@ -40,3 +40,8 @@ Commands:
   bundle [cmd]        manage your vendor bundle
   help [cmd]          display help for [cmd]
 ```
+
+## Notes!
+The ApplicationFunctions use the same `bb functions` namespace that CustomFunctions use.
+ApplicationFunctions will eventually replace the CustomFunctions. 
+Once a project is initialised, the CLI will be aware of the differentation and will automatically handle the commands accordingly.

@@ -22,4 +22,4 @@
     * [Use CI/CD to release your components](https://github.com/bettyblocks/cli/wiki/Components:%5BADVANCED%5D-Use-CI-CD-to-release-your-components)
   * [FAQ](https://github.com/bettyblocks/cli/wiki/Components:FAQ)
   * [Types](https://github.com/bettyblocks/cli/wiki/Components:Types)
-* [Custom Functions](https://github.com/bettyblocks/cli/wiki/Custom-Functions)
+* [Custom Functions](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home)

@@ -32,3 +32,4 @@
   * [Packages](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Packages)
   * [JSON Schema](https://github.com/bettyblocks/json-schema)
   * [NativeFunctions](https://github.com/bettyblocks/native-functions)
+  * [FAQ](https://github.com/bettyblocks/ApplicationFunctions:FAQ)

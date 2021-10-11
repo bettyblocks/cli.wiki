@@ -23,7 +23,8 @@ After install, you will have access to the `bb` command in your terminal.
 Use `bb help` to get a list of available commands.
 
 ```
-bb help
+$ bb help
+
 Usage: bb [options] [command]
 
 Betty Blocks CLI

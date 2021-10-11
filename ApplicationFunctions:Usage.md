@@ -80,7 +80,7 @@ Validating functions in /Users/bettyblocks/application-functions/myexampleapp/fu
 ✔ Validate: authenticateUser
 ✔ Validate: http
 Publishing to https://myexampleapp.bettyblocks.com (edge) ...
-✔ Please supply the ID for your application (actionsjs edge) … 153817e537994ecabc1c07e60c8dc25c
+✔ Please supply the ID for your application (actionsjs edge) … 1234567890abcdef1234567890abcdef
 ✔ Fill in your e-mail address … myuser@myexampleapp.com
 ✔ Fill in your password … ********
 ✔ Fill in your 2FA code … 000000

@@ -28,6 +28,10 @@
 
 * [ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)
   * [Usage](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage)
+    * [init](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-init)
+    * [new](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-new)
+    * [validate](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-validate)
+    * [publish](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-publish)
   * [WIP:Helper functions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper-Functions)
   * [WIP:Packages](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Packages)
   * [JSON Schema](https://github.com/bettyblocks/json-schema)

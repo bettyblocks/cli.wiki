@@ -20,6 +20,14 @@ You can use "bb functions" to publish it:
 Each new project comes with one example function that can be found in `functions/say-hello/`.
 
 ### Creating a new function
+You can create a new function from the root of your project with:
+`bb functions new <function name>`
+
+Example:
+```
+$ bb functions new say-goodbye
+functions/say-goodbye created
+```
 
 ### Validating your function
 

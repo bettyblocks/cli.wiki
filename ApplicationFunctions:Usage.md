@@ -93,4 +93,4 @@ Your function is now ready to be used in the IDE!
 
 
 **Note:** The first time you publish your functions for your application, you will be asked for your application's ID.
-This can be found [TODO: Link to application-id documentation]
+See [this post](https://academy.bettyblocks.com/documentation/platform/platform-tips/betty-blocks-application-id-uuid-669615) on how to find your application-id

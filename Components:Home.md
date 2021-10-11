@@ -26,6 +26,5 @@ This is the recommended order of reading up on Component System concepts:
 * [Add interactions to your Components](https://github.com/bettyblocks/cli/wiki/Components:Component-Interactions).
 * [Use other Component Sets and share your own](https://github.com/bettyblocks/cli/wiki/Components:Sharing-Component-Sets).
 * For those familiar with TypeScript, read more about [the types of the Component System](https://github.com/bettyblocks/cli/wiki/Components:Types).
-* [Write and publish your own Custom Functions in order to extend your actions toolset](https://github.com/bettyblocks/cli/wiki/Components:Custom-Functions).
 * Read answers to [Frequently Asked Questions](https://github.com/bettyblocks/cli/wiki/Components:FAQ).
 * Learn how you can [build an input Component](https://github.com/bettyblocks/cli/wiki/Components:Tutorial:-Input-Component).

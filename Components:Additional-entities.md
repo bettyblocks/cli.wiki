@@ -1,4 +1,4 @@
-Besides component options, you can create actions and variables from a prefab. Those are called entities. If you want to make your entities dynamic based on user input we recommend using the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Prefabs#beforecreate). Entities can be linked to each other by [references](https://github.com/bettyblocks/cli/wiki/Prefabs#references). If you are not familiar with [references](https://github.com/bettyblocks/cli/wiki/Prefabs#references) we recommended reading this first.
+Besides component options, you can create actions and variables from a prefab. Those are called entities. If you want to make your entities dynamic based on user input we recommend using the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Components:Prefabs#beforecreate). Entities can be linked to each other by [references](https://github.com/bettyblocks/cli/wiki/Components:Prefabs#references). If you are not familiar with [references](https://github.com/bettyblocks/cli/wiki/Components:Prefabs#references) we recommended reading this first.
 
 ## Contents
 
@@ -132,7 +132,7 @@ In the example below, we listed some configured events.
   },
 }
 ```
-To set the value dynamically for the assign you can use something like this in the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Prefabs#beforecreate)
+To set the value dynamically for the assign you can use something like this in the [beforeCreate](https://github.com/bettyblocks/cli/wiki/Components:Prefabs#beforecreate)
 ```js
 prefab.actions[0].events[0].options.assign = properties.map(
   property => ({

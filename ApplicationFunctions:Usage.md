@@ -6,6 +6,8 @@ The `bb functions` namespace supports several commands.
 * publish              publish functions of current working directory
 * validate             validate functions of current working directory
 
+***
+
 ### bb functions init
 New projects can be initialised with:
 `bb functions init <your-app-identifier> --app`

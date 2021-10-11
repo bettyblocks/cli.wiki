@@ -3,6 +3,7 @@
 * [Home](https://github.com/bettyblocks/cli/wiki)
 
 * [ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Home)
+
 * [Components](https://github.com/bettyblocks/cli/wiki/Components:Home)
   * [Usage](https://github.com/bettyblocks/cli/wiki/Components:Usage)
   * [Core Concepts](https://github.com/bettyblocks/cli/wiki/Components:Core-Concepts)

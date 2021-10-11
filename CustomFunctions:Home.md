@@ -37,7 +37,7 @@ You need to pass the subdomain of your application. So if your application is av
 
 ```bash
 $ bb functions init awesome
-Initialized functions project in /Users/paulengel/awesome.
+Initialized functions project in /Users/betty-functions/awesome.
 You can use "bb functions" to build and/or publish it:
 
     cd awesome

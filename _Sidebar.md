@@ -27,6 +27,7 @@
 * [CustomFunctions](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home)
 
 * [WIP:ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Home)
+  * [Usage](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage)
 
   * [JSON Schema](https://github.com/bettyblocks/json-schema)
   * [NativeFunctions](https://github.com/bettyblocks/native-functions)

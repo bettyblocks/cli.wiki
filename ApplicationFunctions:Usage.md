@@ -89,5 +89,8 @@ Publishing to https://myexampleapp.bettyblocks.com (edge) ...
 Done.
 ```
 
-Note: The first time you publish your functions for your application, you will be asked for your application's ID.
+Your function is now ready to be used in the IDE!
+
+
+**Note:** The first time you publish your functions for your application, you will be asked for your application's ID.
 This can be found [TODO: Link to application-id documentation]

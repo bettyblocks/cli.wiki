@@ -33,8 +33,8 @@ This will create two new files
 * `myapp/functions/say-goodbye/function.json`
 * `myapp/functions/say-goodbye/index.js`
 
-The function.json describes the function following the [JSON Schema](https://github.com/bettyblocks/json-schema).
-While the index.js implements the actual function [Examples](https://github.com/bettyblocks/native-functions/tree/master/functions)
+The `function.json` describes the function following the [JSON Schema](https://github.com/bettyblocks/json-schema).
+While the `index.js` implements the actual function [Examples](https://github.com/bettyblocks/native-functions/tree/master/functions)
 
 ### Validating your function
 

@@ -4,16 +4,16 @@
 New projects can be initialised with:
 `bb functions init <your-app-identifier> --app`
 
-Given an application `myapp.bettyblocks.com`, the identifier will by `myapp`.
+Given an application `myexampleapp.bettyblocks.com`, the identifier will by `myexampleapp`.
 
 Example:
 ```
 $ bb functions init myapp --app
 
-Initialized app functions project in /Users/bettyblocks/application-functions/myapp.
+Initialized app functions project in /Users/bettyblocks/application-functions/myexampleapp.
 You can use "bb functions" to publish it:
 
-    cd myapp
+    cd myexampleapp
     bb functions publish
 ```
 
@@ -25,13 +25,14 @@ You can create a new function from the root of your project with:
 
 Example:
 ```
+$ cd /Users/bettyblocks/application-functions/myexampleapp
 $ bb functions new say-goodbye
 functions/say-goodbye created
 ```
 
 This will create two new files
-* `myapp/functions/say-goodbye/function.json`
-* `myapp/functions/say-goodbye/index.js`
+* `myexampleapp/functions/say-goodbye/function.json`
+* `myexampleapp/functions/say-goodbye/index.js`
 
 The `function.json` describes the function following the [JSON Schema](https://github.com/bettyblocks/json-schema).
 While the `index.js` implements the actual function [Examples](https://github.com/bettyblocks/native-functions/tree/master/functions)
@@ -42,6 +43,7 @@ You can validate the function.json of your function with:
 
 Example:
 ```
+$ cd /Users/bettyblocks/application-functions/myexampleapp
 $ bb functions validate say-goodbye
 ✔ Validate: sayGoodbye
 ```
@@ -49,9 +51,43 @@ $ bb functions validate say-goodbye
 It is also possible to validate all the functions in your project by omitting the function name.
 Example:
 ```
-bb functions validate
+$ cd /Users/bettyblocks/application-functions/myexampleapp
+$ bb functions validate
 ✔ Validate: sayGoodbye
 ✔ Validate: sayHello
 ```
 
+### Debugging invalid function.json
+A possible validation message of invalid function.json files may be:
+```
+bb functions validate say-goodbye
+✖ Validate: sayGoodbye
+	instance.options[0] requires property "label",instance requires property "category"
+```
+In this instance, the function.json appears to be missing a `"category"` key in the root of the json.
+It also appears to have a list of options of which the first instance (`[0]`) seems to be missing a `"label"` key.
+
 ### Publishing your functions
+Once you've got your function implemented and the function.json finished, you're ready to publish your function.
+Publishing can be done with:
+`bb functions publish`
+
+Example:
+```
+$ cd /Users/bettyblocks/application-functions/myexampleapp
+$ bb functions publish
+Validating functions in /Users/bettyblocks/application-functions/myexampleapp/functions
+✔ Validate: authenticateUser
+✔ Validate: http
+Publishing to https://myexampleapp.bettyblocks.com (edge) ...
+✔ Please supply the ID for your application (actionsjs edge) … 153817e537994ecabc1c07e60c8dc25c
+✔ Fill in your e-mail address … myuser@myexampleapp.com
+✔ Fill in your password … ********
+✔ Fill in your 2FA code … 000000
+✔ Create sayGoodbye.
+✔ Update sayHello.
+Done.
+```
+
+Note: The first time you publish your functions for your application, you will be asked for your application's ID.
+This can be found [TODO: Link to application-id documentation]

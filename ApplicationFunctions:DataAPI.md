@@ -9,23 +9,15 @@ Next to this, we also supported (limited) mutations to create, update and delete
 
 Example: 
 ```
-const fetchPost = async() => {
-  const query = `
-    query {
-      onePost(where: $where) {
-        id
-      }
+const query = `
+  query {
+    onePost(where: $where) {
+      id
     }
-  `;
-
-  const { data, errors } = await gql(query, { where: { id: { eq: 1 } } });
-
-  if (errors) {
-    throw new Error(errors);
   }
+`;
 
-  const { "onePost": record } = data;
-}
+const { data, errors } = await gql(query, { where: { id: { eq: 1 } } });
 ```
 
 *** 
@@ -55,7 +47,7 @@ const mutation = `
     }
   }
 `;
-const {data, errors} = gql(mutation, { input: { title: 'How to update records with functions)', tags: { id: [1] } } })
+const {data, errors} = gql(mutation, { input: { title: 'How to update records with functions)', tags: { id: [1] } } });
 ```
 
 *** 
@@ -66,6 +58,6 @@ const mutation = `
   mutation {
     deletePost(id: $id)
   }
-`
-const {data, errors} = gql(mutation, {id: 1})
+`;
+const {data, errors} = gql(mutation, {id: 1});
 ```

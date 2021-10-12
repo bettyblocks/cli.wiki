@@ -7,10 +7,10 @@ You can then import the package as you would in the index.js of your function.
 
 ### Adding packages
 Example:
-```
-yarn add fs-extra
+```bash
+$ yarn add fs-extra
 
-cat package.json
+// cli-wiki/package.json
 {
   "name": "cli-wiki",
   "version": "1.0.0",
@@ -24,6 +24,7 @@ cat package.json
 ### Using packages
 Example:
 ```
+// cli-wiki/functions/say-hello/index.js
 import join from 'lodash/join';
 
 const sayHello = async ({ name }) => {

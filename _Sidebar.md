@@ -36,7 +36,7 @@
     * [Logging](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Logging)
     * [DataAPI](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:DataAPI)
     * [HTTP](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:HTTP)
-  * [WIP:Packages](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Packages)
+  * [Packages](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Packages)
   * [JSON Schema](https://github.com/bettyblocks/json-schema)
   * [NativeFunctions](https://github.com/bettyblocks/native-functions)
   * [WIP:FAQ](https://github.com/bettyblocks/ApplicationFunctions:FAQ)

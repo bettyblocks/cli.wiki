@@ -7,7 +7,7 @@ Functions can be initialised, validated and published using the `bb functions` n
 
 Each Application Function consists of two parts. 
 1) The implementation of the function itself, written in Javascript
-2) A description of the function and its workings, described in a JSON format, following a predefined [JSON Schema](https://github.com/bettyblocks/json-schema)
+2) The function definition, describing the workings in a JSON format following a predefined [JSON Schema](https://github.com/bettyblocks/json-schema)
 
 This wiki contains information on how to create new functions, validate and then publish them.
 

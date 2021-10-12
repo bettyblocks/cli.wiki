@@ -11,20 +11,20 @@ The `bb functions` namespace supports several commands.
 New projects can be initialised with:
 `bb functions init <your-app-identifier> --app`
 
-Given an application `myexampleapp.bettyblocks.com`, the identifier will by `myexampleapp`.
+Given an application `cli-wiki.bettyblocks.com`, the identifier will be `cli-wiki`.
 
 Example:
 ```
-$ bb functions init myapp --app
+$ bb functions init cli-wiki --app
 
-Initialized app functions project in /Users/bettyblocks/application-functions/myexampleapp.
+Initialized app functions project in /Users/bettyblocks/application-functions/cli-wiki.
 You can use "bb functions" to publish it:
 
-    cd myexampleapp
+    cd cli-wiki
     bb functions publish
 ```
 
-Each new project comes with one example function that can be found in `functions/say-hello/`.
+Each new project comes with one example function that can be found in `<path/to/project>/functions/say-hello/`.
 
 ***
 ### bb functions new
@@ -33,14 +33,14 @@ You can create a new function from the root of your project with:
 
 Example:
 ```
-$ cd /Users/bettyblocks/application-functions/myexampleapp
+$ cd /Users/bettyblocks/application-functions/cli-wiki
 $ bb functions new say-goodbye
 functions/say-goodbye created
 ```
 
 This will create two new files
-* `myexampleapp/functions/say-goodbye/function.json`
-* `myexampleapp/functions/say-goodbye/index.js`
+* `cli-wiki/functions/say-goodbye/function.json`
+* `cli-wiki/functions/say-goodbye/index.js`
 
 The `function.json` describes the function following the [JSON Schema](https://github.com/bettyblocks/json-schema).
 While the `index.js` implements the actual function [Examples](https://github.com/bettyblocks/native-functions/tree/master/functions)
@@ -52,7 +52,7 @@ You can validate the function.json of your function with:
 
 Example:
 ```
-$ cd /Users/bettyblocks/application-functions/myexampleapp
+$ cd /Users/bettyblocks/application-functions/cli-wiki
 $ bb functions validate say-goodbye
 ✔ Validate: sayGoodbye
 ```
@@ -60,7 +60,7 @@ $ bb functions validate say-goodbye
 It is also possible to validate all the functions in your project by omitting the function name.
 Example:
 ```
-$ cd /Users/bettyblocks/application-functions/myexampleapp
+$ cd /Users/bettyblocks/application-functions/cli-wiki
 $ bb functions validate
 ✔ Validate: sayGoodbye
 ✔ Validate: sayHello
@@ -86,14 +86,14 @@ Publishing can be done with:
 
 Example:
 ```
-$ cd /Users/bettyblocks/application-functions/myexampleapp
+$ cd /Users/bettyblocks/application-functions/cli-wiki
 $ bb functions publish
-Validating functions in /Users/bettyblocks/application-functions/myexampleapp/functions
+Validating functions in /Users/bettyblocks/application-functions/cli-wiki/functions
 ✔ Validate: authenticateUser
 ✔ Validate: http
-Publishing to https://myexampleapp.bettyblocks.com (edge) ...
-✔ Please supply the ID for your application (actionsjs edge) … 1234567890abcdef1234567890abcdef
-✔ Fill in your e-mail address … myuser@myexampleapp.com
+Publishing to https://cli-wiki.bettyblocks.com ...
+✔ Please supply the ID for your application (cli-wiki) … 1234567890abcdef1234567890abcdef
+✔ Fill in your e-mail address … cli-user@bettyblocks.com
 ✔ Fill in your password … ********
 ✔ Fill in your 2FA code … 000000
 ✔ Create sayHello.

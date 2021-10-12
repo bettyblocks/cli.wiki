@@ -33,28 +33,39 @@ const fetchPost = async() => {
 
 Example: 
 ```
-const createPost = async() => {
-  const mutation = `
-    mutation {
-      createPost(input: $input) {
-        id
-      }
+const mutation = `
+  mutation {
+    createPost(input: $input) {
+      id
     }
-  `;
-
-  const { data, errors } = await gql(mutation, { input: {firstName: "Betty"} });
-
-  if (errors) {
-    throw new Error(errors);
   }
+`;
 
-  const { "createPost": record } = data;
-}
+const { data, errors } = await gql(mutation, { input: {title: "How to fetch records with functions"} });
 ```
 
 *** 
 ### Update
+Example:
+```
+const mutation = `
+  mutation { 
+    updatePost(id: 2, input: $input) {
+      id
+    }
+  }
+`;
+const {data, errors} = gql(mutation, { input: { title: 'How to update records with functions)', tags: { id: [1] } } })
+```
 
 *** 
 ### Delete
-
+Example:
+```
+const mutation = `
+  mutation {
+    deletePost(id: $id)
+  }
+`
+const {data, errors} = gql(mutation, {id: 1})
+```

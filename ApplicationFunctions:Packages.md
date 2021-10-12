@@ -12,7 +12,7 @@ Example:
 $ yarn add fs-extra
 ```
 
-```json
+```javascript
 // cli-wiki/package.json
 {
   "name": "cli-wiki",

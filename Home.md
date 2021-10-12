@@ -17,6 +17,11 @@ $ npm install -g @betty-blocks/cli
 $ npm update -g @betty-blocks/cli
 ```
 
+## Version
+```bash
+$ bb --version
+```
+
 ## Usage
 After install, you will have access to the `bb` command in your terminal.
 

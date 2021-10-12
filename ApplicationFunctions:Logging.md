@@ -16,9 +16,5 @@ Where `log` is an alias for `debug`. The severity used to log will reflect the s
 
 Example:
 ```
-const sayHello = async () => {
-  console.log('Hello World!')
-}
-
-export default sayHello;
+console.log('Hello World!')
 ```

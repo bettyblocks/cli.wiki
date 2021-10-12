@@ -10,7 +10,9 @@ To add a package, simply `yarn add <package>` to add it to your package.json.
 Example:
 ```bash
 $ yarn add fs-extra
+```
 
+```json
 // cli-wiki/package.json
 {
   "name": "cli-wiki",

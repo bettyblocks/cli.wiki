@@ -55,6 +55,7 @@ Example:
 ```
 $ cd /Users/bettyblocks/application-functions/cli-wiki
 $ bb functions validate say-goodbye
+
 ✔ Validate: sayGoodbye
 ```
 
@@ -63,6 +64,7 @@ Example:
 ```
 $ cd /Users/bettyblocks/application-functions/cli-wiki
 $ bb functions validate
+
 ✔ Validate: sayGoodbye
 ✔ Validate: sayHello
 ```
@@ -71,6 +73,7 @@ $ bb functions validate
 A possible validation message of invalid function.json files may be:
 ```
 bb functions validate say-goodbye
+
 ✖ Validate: sayGoodbye
 	instance.options[0] requires property "label",instance requires property "category"
 ```
@@ -89,6 +92,7 @@ Example:
 ```
 $ cd /Users/bettyblocks/application-functions/cli-wiki
 $ bb functions publish
+
 Validating functions in /Users/bettyblocks/application-functions/cli-wiki/functions
 ✔ Validate: authenticateUser
 ✔ Validate: http
@@ -105,7 +109,6 @@ Done.
 Your function is now ready to be used in the IDE!
 
 ![Publish "Say Hello" function](https://github.com/bettyblocks/cli-wiki-images/blob/master/published-function-example-1.png)
-
 
 **Note:** The first time you publish your functions for your application, you will be asked for your application's ID.
 See [this post](https://academy.bettyblocks.com/documentation/platform/platform-tips/betty-blocks-application-id-uuid-669615) on how to find your application-id

@@ -18,7 +18,7 @@ const fetchPost = async() => {
     }
   `;
 
-  const { data, errors } = await gql(query, { where: { id: { eq: id } } });
+  const { data, errors } = await gql(query, { where: { id: { eq: 1 } } });
 
   if (errors) {
     throw new Error(errors);

@@ -27,7 +27,7 @@
 * [CustomFunctions](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home)
 
 * [ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)
-  * [Usage](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage)
+  * [CLI](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI)
     * [init](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-init)
     * [new](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-new)
     * [validate](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-validate)

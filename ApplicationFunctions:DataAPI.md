@@ -8,7 +8,7 @@ Next to this, we also supported (limited) mutations to create, update and delete
 ### Read
 
 Example: 
-```
+```javascript
 const query = `
   query {
     onePost(where: $where) {
@@ -24,7 +24,7 @@ const { data, errors } = await gql(query, { where: { id: { eq: 1 } } });
 ### Create
 
 Example: 
-```
+```javascript
 const mutation = `
   mutation {
     createPost(input: $input) {
@@ -39,7 +39,7 @@ const { data, errors } = await gql(mutation, { input: {title: "How to fetch reco
 *** 
 ### Update
 Example:
-```
+```javascript
 const mutation = `
   mutation { 
     updatePost(id: 2, input: $input) {
@@ -53,7 +53,7 @@ const {data, errors} = gql(mutation, { input: { title: 'How to update records wi
 *** 
 ### Delete
 Example:
-```
+```javascript
 const mutation = `
   mutation {
     deletePost(id: $id)

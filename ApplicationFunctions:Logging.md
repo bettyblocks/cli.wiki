@@ -15,6 +15,6 @@ We support the following functions, which all accept a string as the message.:
 Where `log` is an alias for `debug`. The severity used to log will reflect the severity show in the Application Logs
 
 Example:
-```
+```javascript
 console.log('Hello World!')
 ```

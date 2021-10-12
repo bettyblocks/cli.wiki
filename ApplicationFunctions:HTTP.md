@@ -7,11 +7,6 @@ For documentation on how to use this function, it's best to look at the document
 ### fetch
 Example:
 ```
-const sendRequest = async () => {
-  const response = await fetch('https://example.com');
-  const text = await response.text();
-  return {as: text}
-}
-
-export default sendRequest;
+const response = await fetch('https://example.com');
+const text = await response.text();
 ```

@@ -35,6 +35,7 @@ Example:
 ```
 $ cd /Users/bettyblocks/application-functions/cli-wiki
 $ bb functions new say-goodbye
+
 functions/say-goodbye created
 ```
 

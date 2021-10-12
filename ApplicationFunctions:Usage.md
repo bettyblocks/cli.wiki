@@ -3,8 +3,8 @@ The `bb functions` namespace supports several commands.
 
 * [init](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-init) [identifier]    initialize functions project
 * [new](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-new) [function-name]  Initialize a new function
-* [publish](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-publish)              publish functions of current working directory
 * [validate](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-validate)             validate functions of current working directory
+* [publish](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-publish)              publish functions of current working directory
 
 ***
 ### bb functions init

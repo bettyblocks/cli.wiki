@@ -1,8 +1,11 @@
 ## HTTP
 
+As functions are run from a sandboxed environment, it's not possible to use libraries or functions that try to connect to other services over HTTP. Instead, we supply a wrapper function around [node-fetch](https://www.npmjs.com/package/node-fetch) which lets you call those services over HTTP. 
+For documentation on how to use this function, it's best to look at the documentation of [node-fetch](https://www.npmjs.com/package/node-fetch).
+
 ***
 ### fetch
-A wrapper around [node-fetch](https://www.npmjs.com/package/node-fetch).
+A wrapper around 
 
 Example:
 ```

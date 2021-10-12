@@ -48,6 +48,7 @@ export default sendRequest;
 A function to call the [DataAPI](https://academy.bettyblocks.com/documentation/api/data-api/getting-started-with-the-data-api-338036) with. No authentication is required, as this is built in.
 
 All of the queries available in the DataAPI are available with the gql helper. As well as mutations to create, update and delete data.
+
 Example - Read: 
 ```
 const fetchPost = async() => {

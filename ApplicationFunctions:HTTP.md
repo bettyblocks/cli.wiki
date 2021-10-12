@@ -5,8 +5,6 @@ For documentation on how to use this function, it's best to look at the document
 
 ***
 ### fetch
-A wrapper around 
-
 Example:
 ```
 const sendRequest = async () => {

@@ -1,12 +1,13 @@
 ## DataAPI
 
-***
-### gql
-A function to call the [DataAPI](https://academy.bettyblocks.com/documentation/api/data-api/getting-started-with-the-data-api-338036) with. No authentication is required, as this is built in.
+In order to work with application data in functions, the runtime exposes the `gql` helper, which connects with the [DataAPI](https://academy.bettyblocks.com/documentation/api/data-api/getting-started-with-the-data-api-338036).
+All of the queries available in the DataAPI are available with the gql helper. 
+Next to this, we also supported (limited) mutations to create, update and delete data.
 
-All of the queries available in the DataAPI are available with the gql helper. As well as mutations to create, update and delete data.
+*** 
+### Read
 
-Example - Read: 
+Example: 
 ```
 const fetchPost = async() => {
   const query = `
@@ -27,7 +28,10 @@ const fetchPost = async() => {
 }
 ```
 
-Example - Create: 
+*** 
+### Create
+
+Example: 
 ```
 const createPost = async() => {
   const mutation = `
@@ -47,3 +51,10 @@ const createPost = async() => {
   const { "createPost": record } = data;
 }
 ```
+
+*** 
+### Update
+
+*** 
+### Delete
+

@@ -6,7 +6,7 @@ For documentation on how to use this function, it's best to look at the document
 ***
 ### fetch
 Example:
-```
+```javascript
 const response = await fetch('https://example.com');
 const text = await response.text();
 ```

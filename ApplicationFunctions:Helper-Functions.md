@@ -6,8 +6,8 @@ To still enable some of these functionalities, the runtime ships with a few glob
 ## Logging
 * [console.log](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Logging) Print statements to the Application Logs. (Currently only available to internal developers)
 
-## HTTP(S) Requests
-* [fetch](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper-functions#fetch) Used to make HTTP(S) requests. Wrapper around [node-fetch](https://www.npmjs.com/package/node-fetch)
-
 ## Connecting to the DataAPI
 * [gql](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper-functions#fetch) Send queries and mutations to the DataAPI
+
+## HTTP(S) Requests
+* [fetch](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper-functions#fetch) Used to make HTTP(S) requests. Wrapper around [node-fetch](https://www.npmjs.com/package/node-fetch)

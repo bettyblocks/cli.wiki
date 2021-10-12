@@ -5,9 +5,9 @@ We currently only support functions written in Javascript.
 
 Functions can be initialised, validated and published using the `bb functions` namespace of the CLI.
 
-Each function consists of two parts. 
+Each Application Function consists of two parts. 
 1) The implementation of the function itself, written in Javascript
-2) A description of the function and its workings, described in a JSON format, following a predefined JSON Schema
+2) A description of the function and its workings, described in a JSON format, following a predefined [JSON Schema](https://github.com/bettyblocks/json-schema)
 
 This wiki contains information on how to create new functions, validate them and then publish them.
 

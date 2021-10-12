@@ -33,7 +33,7 @@
     * [validate](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-validate)
     * [publish](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Usage#bb-functions-publish)
   * [WIP:Helper functions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper-Functions)
-    * [WIP:console.log](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper-Functions#console.log)
+    * [WIP:console.log](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Logging)
     * [WIP:gql](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper-Functions#gql)
     * [WIP:fetch](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper-Functions#fetch)
   * [WIP:Packages](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Packages)

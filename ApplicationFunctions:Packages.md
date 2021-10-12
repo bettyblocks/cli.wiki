@@ -8,13 +8,26 @@ You can then import the package as you would in the index.js of your function.
 ### Adding packages
 Example:
 ```
-...
+yarn add fs-extra
+
+cat package.json
+{
+  "name": "cli-wiki",
+  "version": "1.0.0",
+  "dependencies": {
+    "lodash": "^4.17.21"
+  },
+  "private": "true"
+}
 ```
 
 ### Using packages
 Example:
 ```
-...
+import join from 'lodash/join';
+const sayHello = async ({ name }) => {
+  return {as: join(['Hello', name], ', ')}
+}
 ```
 
 ### Limitations

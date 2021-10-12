@@ -96,6 +96,7 @@ Publishing to https://cli-wiki.bettyblocks.com ...
 ✔ Fill in your e-mail address … cli-user@bettyblocks.com
 ✔ Fill in your password … ********
 ✔ Fill in your 2FA code … 000000
+✔ Create sayGoodbye.
 ✔ Create sayHello.
 Done.
 ```

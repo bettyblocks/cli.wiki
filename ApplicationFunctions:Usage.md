@@ -79,6 +79,8 @@ It also appears to have a list of options of which the first instance (`[0]`) se
 ***
 ### bb functions publish
 Once you've got your function implemented and the function.json finished, you're ready to publish your function.
+Your application will automatically be validated on publish. 
+
 Publishing can be done with:
 `bb functions publish`
 

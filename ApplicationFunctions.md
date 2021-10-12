@@ -14,4 +14,4 @@ This wiki contains information on how to create new functions, validate them and
 ## Additional links
 * [JSON Schema](https://github.com/bettyblocks/json-schema) This is the schema that functions should adhere to
 * [NativeFunctions](https://github.com/bettyblocks/native-functions) 
-  All of the functions that come prepackaged with each Application. Use these as examples or templates to build your own functions.
+  All of the functions that come prepackaged with each Application. Use these as examples to build your own functions.

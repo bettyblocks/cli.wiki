@@ -3,7 +3,7 @@
 To log statements to your Application Logs, you can use the `console` object that has a function for corresponding severities.
 
 ***
-### console.log
+### console
 Similar to how [loglevel](https://www.npmjs.com/package/loglevel) works. 
 We support the following functions, which all accept a string as the message.:
 * console.log

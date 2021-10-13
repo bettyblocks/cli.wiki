@@ -16,9 +16,9 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 
   ```json
   {
-    "name": "new-function",
+    "name": "exampleFunction",
     "description": "Description",
-    "label": "New Function",
+    "label": "Example Function",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [],
@@ -31,13 +31,13 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 ## Input
 
 <details>
-  <summary>Example: Text, Number, Boolean, MultilineText, Select</summary>
+  <summary>Example: Text</summary>
 
   ```json
   {
-    "name": "basic",
+    "name": "exampleFunction",
     "description": "Description",
-    "label": "Basic",
+    "label": "Example Function",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [
@@ -47,28 +47,24 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
         "meta": {
           "type": "Text"
         }
-      },
-      {
-        "name": "age",
-        "label": "Age",
-        "meta": {
-          "type": "Number"
-        }
-      },
-      {
-        "name": "active",
-        "label": "Active",
-        "meta": {
-          "type": "Boolean"
-        }
-      },
-      {
-        "name": "bio",
-        "label": "Bio",
-        "meta": {
-          "type": "MultilineText"
-        }
-      },
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+</details>
+
+<details>
+  <summary>Example: Select</summary>
+
+  ```json
+  {
+    "name": "exampleFunction",
+    "description": "Description",
+    "label": "Example Function",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
       {
         "name": "language",
         "label": "Language",

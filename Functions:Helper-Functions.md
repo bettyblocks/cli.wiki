@@ -4,10 +4,10 @@ Functions are run within an ([Isolated-vm](https://www.npmjs.com/package/isolate
 To still enable some of these functionalities, the runtime ships with a few global functions that we call 'Helper Functions'.
 
 ## Logging
-* [console.log](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Logging) Print statements to the Application Logs. (Currently only available to internal developers)
+* [console.log](https://github.com/bettyblocks/cli/wiki/Functions:Logging) Print statements to the Application Logs. (Currently only available to internal developers)
 
 ## Connecting to the DataAPI
-* [gql](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:DataAPI) Send queries and mutations to the DataAPI
+* [gql](https://github.com/bettyblocks/cli/wiki/Functions:DataAPI) Send queries and mutations to the DataAPI
 
 ## HTTP(S) Requests
-* [fetch](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:HTTP) Used to make HTTP(S) requests. Wrapper around [node-fetch](https://www.npmjs.com/package/node-fetch)
+* [fetch](https://github.com/bettyblocks/cli/wiki/Functions:HTTP) Used to make HTTP(S) requests. Wrapper around [node-fetch](https://www.npmjs.com/package/node-fetch)

@@ -8,4 +8,13 @@ This description follows strict guidelines, based on the [JSON Schema](https://g
 Below you will find several examples
 
 ***
-### Example 1
+
+<details>
+  <summary>Example 1</summary
+
+</details>
+
+<details>
+  <summary>Example 2</summary
+
+</details>

@@ -9,7 +9,7 @@ Each Function consists of two parts.
 1) The [implementation](https://github.com/bettyblocks/cli/wiki/Functions:Implementations) of the function itself, written in Javascript
 2) The [function definition](https://github.com/bettyblocks/cli/wiki/Functions:Definitions), describing the workings in a JSON format following a predefined [JSON Schema](https://github.com/bettyblocks/json-schema)
 
-This wiki contains information on how to create new functions, validate and then publish them.
+This wiki contains information on how to create new functions and then validate and publish them.
 
 ## Getting started
 

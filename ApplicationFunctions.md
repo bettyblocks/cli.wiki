@@ -1,6 +1,6 @@
 ## Introduction
 
-ApplicationFunctions are functions that can then be published to the Actions IDE so that they can be used as Steps in Actions. 
+Application Functions are functions that can then be published to the Actions IDE so that they can be used as Steps in Actions. 
 We currently only support functions written in Javascript.
 
 Functions can be initialised, validated and published using the `bb functions` namespace of the CLI.

@@ -13,13 +13,13 @@ This wiki contains information on how to create new functions, validate and then
 
 ## Getting started
 
-To get started, make sure you first install the [CLI](https://github.com/bettyblocks/cli/wiki/Home)
+1) To get started, make sure you first install the [CLI](https://github.com/bettyblocks/cli/wiki/Home)
 
-After you've installed the CLI, hop over to the documentation on how to create a [new](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-new) Functions project. 
+2) After you've installed the CLI, hop over to the documentation on how to create a [new](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-new) Functions project. 
 
 Check out these [examples](https://github.com/bettyblocks/cli/wiki/Functions:Definitions) on how to define your Function.
 
-Once you're done defining and implementing your function, you're ready to [publish](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish)
+3) Once you're done defining and implementing your function, you're ready to [publish](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish)
 
 ## Additional links
 * [JSON Schema](https://github.com/bettyblocks/json-schema) This is the schema that functions should adhere to

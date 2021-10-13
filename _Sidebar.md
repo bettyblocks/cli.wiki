@@ -46,5 +46,3 @@
   * [NativeFunctions](https://github.com/bettyblocks/native-functions)
   * [FAQ](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:FAQ) 
 </details>
-
-* [ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)

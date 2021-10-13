@@ -12,11 +12,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 ***
 ## Basic
 <details>
-  <summary>Example 1</summary>
+  <summary>Example</summary>
 
   ```json
   {
-    "name": "example1",
+    "name": "example-1",
     "description": "Description",
     "label": "Example 1",
     "category": "Misc",
@@ -31,10 +31,8 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 ## Input
 
 <details>
-  <summary>Example 2</summary>
+  <summary>Example: Text, Number, Boolean, MultilineText, Select</summary>
 
-
-  This example shows the usage of option types Text, Number, Boolean, MultilineText and Select.
   ```json
   {
     "name": "example-2",
@@ -87,4 +85,24 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
     "yields": "NONE"
   }
   ```
+</details>
+
+<details>
+  <summary>Example: Record</summary>
+</details>
+
+<details>
+  <summary>Example: Collection</summary>
+</details>
+
+***
+## Output
+<details>
+  <summary>Example 4</summary>
+</details>
+
+***
+## Validations
+<details>
+  <summary>Example 5</summary>
 </details>

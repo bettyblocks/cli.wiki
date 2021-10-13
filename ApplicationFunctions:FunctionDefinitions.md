@@ -10,12 +10,22 @@ Below you will find several examples
 ***
 
 <details>
-  <summary>Input</summary>
-
+  <summary>Basic</summary>
+  ```json
+    {
+      "name": "Example 1",
+      "description": "Description",
+      "label": "Example 1",
+      "category": "Misc",
+      "icon": "LightningIcon",
+      "options": [],
+      "yields": "NONE"
+    }
+  ```
 </details>
 
 
 <details>
-  <summary>Output</summary>
+  <summary>Input</summary>
 
 </details>

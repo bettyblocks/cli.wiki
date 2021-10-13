@@ -13,11 +13,11 @@ const query = `
   query {
     onePost(where: $where) {
       id
+      title
     }
   }
 `;
-
-const { data, errors } = await gql(query, { where: { id: { eq: 1 } } });
+const {data, errors} = await gql(query, { where: { id: { eq: id } } });
 ```
 
 *** 
@@ -32,8 +32,7 @@ const mutation = `
     }
   }
 `;
-
-const { data, errors } = await gql(mutation, { input: {title: "How to fetch records with functions"} });
+const {data, errors} = await gql(mutation, { input: { title: "New Post" } });
 ```
 
 *** 
@@ -41,13 +40,13 @@ const { data, errors } = await gql(mutation, { input: {title: "How to fetch reco
 Example:
 ```javascript
 const mutation = `
-  mutation { 
-    updatePost(id: 2, input: $input) {
+  mutation {
+    updatePost(id: $id, input: $input) {
       id
     }
   }
 `;
-const {data, errors} = gql(mutation, { input: { title: 'How to update records with functions)', tags: { id: [1] } } });
+const {data, errors} = await gql(mutation, { id: id, input: { title: "Updated Post" } });
 ```
 
 *** 
@@ -56,8 +55,10 @@ Example:
 ```javascript
 const mutation = `
   mutation {
-    deletePost(id: $id)
+    deletePost(id: $id) {
+      id
+    }
   }
 `;
-const {data, errors} = gql(mutation, {id: 1});
+const {data, errors} = await gql(mutation, { id: id });
 ```

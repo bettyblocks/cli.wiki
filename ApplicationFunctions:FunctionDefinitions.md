@@ -31,8 +31,9 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 ## Input
 
 <details>
-  <summary>Example 1</summary>
+  <summary>Example 2</summary>
 
+  Show usage of option types Text, Number, Boolean, MultilineText and Select.
   ```json
   {
     "name": "example-2",

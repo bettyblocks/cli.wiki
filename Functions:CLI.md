@@ -44,7 +44,7 @@ This will create two new files
 * `cli-wiki/functions/say-goodbye/index.js`
 
 The `function.json` describes the function following the [JSON Schema](https://github.com/bettyblocks/json-schema).
-While the `index.js` implements the actual function [Examples](https://github.com/bettyblocks/native-functions/tree/master/functions)
+While the `index.js` implements the actual function. Checkout these [functions](https://github.com/bettyblocks/native-functions/tree/master/functions) that are predefined for each application.
 
 ***
 ### bb functions validate

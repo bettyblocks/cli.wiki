@@ -1,7 +1,6 @@
 ### Table of contents
 
 * [Home](https://github.com/bettyblocks/cli/wiki)
-
 * [Components](https://github.com/bettyblocks/cli/wiki/Components:Home)
   * [Usage](https://github.com/bettyblocks/cli/wiki/Components:Usage)
   * [Core Concepts](https://github.com/bettyblocks/cli/wiki/Components:Core-Concepts)
@@ -23,9 +22,7 @@
     * [Use CI/CD to release your components](https://github.com/bettyblocks/cli/wiki/Components:%5BADVANCED%5D-Use-CI-CD-to-release-your-components)
   * [FAQ](https://github.com/bettyblocks/cli/wiki/Components:FAQ)
   * [Types](https://github.com/bettyblocks/cli/wiki/Components:Types)
-
 * [CustomFunctions](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home)
-
 * [ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)
   * [CLI](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI)
     * [init](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI#bb-functions-init)

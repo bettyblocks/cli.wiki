@@ -33,4 +33,56 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example 1</summary>
 
+  ```json
+  {
+    "name": "example-2",
+    "description": "Description",
+    "label": "Example 2",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "firstName",
+        "label": "Firstname",
+        "meta": {
+          "type": "Text"
+        }
+      },
+      {
+        "name": "age",
+        "label": "Age",
+        "meta": {
+          "type": "Number"
+        }
+      },
+      {
+        "name": "active",
+        "label": "Active",
+        "meta": {
+          "type": "Boolean"
+        }
+      },
+      {
+        "name": "bio",
+        "label": "Bio",
+        "meta": {
+          "type": "MultilineText"
+        }
+      },
+      {
+        "name": "language",
+        "label": "Language",
+        "meta": {
+          "type": "Select",
+          "values": [
+            {"label": "Dutch", "value": "NL"},
+            {"label": "English", "value": "EN"},
+            {"label": "German", "value": "DE"}
+          ]
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
 </details>

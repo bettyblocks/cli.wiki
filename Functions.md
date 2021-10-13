@@ -13,7 +13,7 @@ This wiki contains information on how to create new functions and then validate 
 
 ## Getting started
 
-1) To get started, make sure you first install the [CLI](https://github.com/bettyblocks/cli/wiki/Home)
+1) To get started, make sure you first install the [CLI](https://github.com/bettyblocks/cli/wiki/Home).
 
 2) After you've installed the CLI, hop over to the documentation to find out how to create a [new](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-new) Functions project. 
   Check out these [examples](https://github.com/bettyblocks/cli/wiki/Functions:Definitions) on how to define your Function.

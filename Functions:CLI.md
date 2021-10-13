@@ -1,4 +1,4 @@
-## CLI Getting started
+## Getting started
 The `bb functions` namespace supports several commands.
 
 * [init](https://github.com/bettyblocks/cli/wiki/Functions:Usage#bb-functions-init) [identifier]    initialize functions project

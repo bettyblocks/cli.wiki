@@ -11,7 +11,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 
 ***
 ## Basic
-<details>
+<details open>
   <summary>Example</summary>
 
   ```json

@@ -26,7 +26,8 @@
 
 * [CustomFunctions](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home)
 
-* [ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)
+<details>
+  <summary>[ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)</summary>
   * [CLI](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI)
     * [init](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI#bb-functions-init)
     * [new](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI#bb-functions-new)
@@ -41,4 +42,7 @@
   * [Packages](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Packages)
   * [JSON Schema](https://github.com/bettyblocks/json-schema)
   * [NativeFunctions](https://github.com/bettyblocks/native-functions)
-  * [FAQ](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:FAQ)
+  * [FAQ](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:FAQ) 
+</details>
+
+* [ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)

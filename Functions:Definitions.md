@@ -63,6 +63,15 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
     "yields": "NONE"
   }
   ```
+
+  `cli-wiki/functions/exampleFunction/function.json`:
+  ```javascript
+  const exampleFunction = async ({firstName}) => {
+
+  }
+  
+  export default exampleFunction;
+  ```
 </details>
 
 <details>

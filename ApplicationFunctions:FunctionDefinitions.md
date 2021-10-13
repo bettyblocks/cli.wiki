@@ -10,12 +10,12 @@ Below you will find several examples
 ***
 
 <details>
-  <summary>Example 1</summary>
+  <summary>Input</summary>
 
 </details>
 
 
 <details>
-  <summary>Example 2</summary>
+  <summary>Output</summary>
 
 </details>

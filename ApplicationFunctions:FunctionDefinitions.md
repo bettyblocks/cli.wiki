@@ -98,11 +98,15 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 ***
 ## Output
 <details>
-  <summary>Example 4</summary>
+  <summary>Example: Text</summary>
+</details>
+
+<details>
+  <summary>Example: Record</summary>
 </details>
 
 ***
 ## Validations
 <details>
-  <summary>Example 5</summary>
+  <summary>Example: Text</summary>
 </details>

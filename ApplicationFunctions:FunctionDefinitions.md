@@ -8,25 +8,27 @@ This description follows strict guidelines, based on the [JSON Schema](https://g
 Below you will find several examples
 
 ***
-
+## Basic
 <details>
-  <summary>Basic</summary>
+  <summary>Example 1</summary>
 
   ```json
-{
-  "name": "Example 1",
-  "description": "Description",
-  "label": "Example 1",
-  "category": "Misc",
-  "icon": "LightningIcon",
-  "options": [],
-  "yields": "NONE"
-}
+  {
+    "name": "Example 1",
+    "description": "Description",
+    "label": "Example 1",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [],
+    "yields": "NONE"
+  }
   ```
 </details>
 
+***
+## Input
 
 <details>
-  <summary>Input</summary>
+  <summary>Example 1</summary>
 
 </details>

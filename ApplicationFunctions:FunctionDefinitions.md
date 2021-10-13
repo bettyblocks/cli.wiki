@@ -15,9 +15,8 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   <summary>Example 1</summary>
 
   ```json
-
   {
-    "name": "Example 1",
+    "name": "example1",
     "description": "Description",
     "label": "Example 1",
     "category": "Misc",

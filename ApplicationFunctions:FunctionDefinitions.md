@@ -14,6 +14,7 @@ Below you will find several examples
 
 </details>
 
+
 <details>
   <summary>Example 2</summary
 

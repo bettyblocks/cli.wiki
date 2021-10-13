@@ -10,15 +10,15 @@ This Function Definition follows strict guidelines, based on the [JSON Schema](h
 The JSON Schema can be a bit intimidating at first sight, so we've added several examples below to help you get started.
 
 ***
-## Basic
+## New
 <details open>
-  <summary>Example</summary>
+  <summary>Example: New Function</summary>
 
   ```json
   {
-    "name": "example-1",
+    "name": "new-function",
     "description": "Description",
-    "label": "Example 1",
+    "label": "New Function",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [],
@@ -35,9 +35,9 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 
   ```json
   {
-    "name": "example-2",
+    "name": "basic",
     "description": "Description",
-    "label": "Example 2",
+    "label": "Basic",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [

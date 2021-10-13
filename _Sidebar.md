@@ -38,5 +38,5 @@
   * [Packages](https://github.com/bettyblocks/cli/wiki/Functions:Packages)
   * [JSON Schema](https://github.com/bettyblocks/json-schema)
   * [Native Functions](https://github.com/bettyblocks/native-functions)
-  * [Editor](/Functions:Logging)
+  * [Editor](/cli/wiki/Functions:Logging)
   * [FAQ](https://github.com/bettyblocks/cli/wiki/Functions:FAQ) 

@@ -23,7 +23,7 @@
   * [FAQ](https://github.com/bettyblocks/cli/wiki/Components:FAQ)
   * [Types](https://github.com/bettyblocks/cli/wiki/Components:Types)
 * [CustomFunctions](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home)
-* [ApplicationFunctions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)
+* [Application Functions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)
   * [CLI](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI)
     * [init](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI#bb-functions-init)
     * [new](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI#bb-functions-new)

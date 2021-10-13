@@ -14,6 +14,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details open>
   <summary>Example: New Function</summary>
 
+  `cli-wiki/functions/exampleFunction/function.json`:
   ```json
   {
     "name": "exampleFunction",
@@ -24,6 +25,15 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
     "options": [],
     "yields": "NONE"
   }
+  ```
+
+  `cli-wiki/functions/exampleFunction/index.js`:
+  ```javascript
+  const exampleFunction = async ({language}) => {
+
+  }
+
+  export default exampleFunction;
   ```
 </details>
 

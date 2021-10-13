@@ -13,15 +13,15 @@ Below you will find several examples
   <summary>Basic</summary>
 
   ```json
-  {
-    "name": "Example 1",
-    "description": "Description",
-    "label": "Example 1",
-    "category": "Misc",
-    "icon": "LightningIcon",
-    "options": [],
-    "yields": "NONE"
-  }
+{
+  "name": "Example 1",
+  "description": "Description",
+  "label": "Example 1",
+  "category": "Misc",
+  "icon": "LightningIcon",
+  "options": [],
+  "yields": "NONE"
+}
   ```
 </details>
 

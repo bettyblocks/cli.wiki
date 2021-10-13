@@ -11,6 +11,7 @@ Below you will find several examples
 
 <details>
   <summary>Basic</summary>
+
   ```json
     {
       "name": "Example 1",

@@ -32,6 +32,9 @@
     * [new](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI#bb-functions-new)
     * [validate](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI#bb-functions-validate)
     * [publish](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI#bb-functions-publish)
+  * Functions
+    * [Definitions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:FunctionDefinitions)
+    * [Implementation](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Functions)
   * [Helper functions](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Helper-Functions)
     * [Logging](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:Logging)
     * [DataAPI](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:DataAPI)

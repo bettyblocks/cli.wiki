@@ -14,8 +14,6 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example 1</summary>
 
-
-  `cli-wiki/example-1/function.json`
   ```json
 
   {

@@ -6,8 +6,8 @@ We currently only support functions written in Javascript.
 Functions can be initialised, validated and published using the `bb functions` namespace of the CLI.
 
 Each Function consists of two parts. 
-1) The [implementation](https://github.com/bettyblocks/cli/wiki/Functions:Implementations) of the function itself, written in Javascript
-2) The [function definition](https://github.com/bettyblocks/cli/wiki/Functions:Definitions), describing the workings in a JSON format following a predefined [JSON Schema](https://github.com/bettyblocks/json-schema)
+1) The [implementation](https://github.com/bettyblocks/cli/wiki/Functions:Implementations) of the function itself, written in Javascript.
+2) The [function definition](https://github.com/bettyblocks/cli/wiki/Functions:Definitions), describing the workings in a JSON format following a predefined [JSON Schema](https://github.com/bettyblocks/json-schema).
 
 This wiki contains information on how to create new functions and then validate and publish them.
 
@@ -18,7 +18,7 @@ This wiki contains information on how to create new functions and then validate 
 2) After you've installed the CLI, hop over to the documentation to find out how to create a [new](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-new) Functions project. 
   Check out these [examples](https://github.com/bettyblocks/cli/wiki/Functions:Definitions) on how to define your Function.
 
-3) Once you're done defining and implementing your function, you're ready to [publish](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish)
+3) Once you're done defining and implementing your function, you're ready to [publish](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish).
 
 ## Additional links
 * [JSON Schema](https://github.com/bettyblocks/json-schema) This is the schema that functions should adhere to

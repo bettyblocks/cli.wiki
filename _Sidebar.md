@@ -29,7 +29,7 @@
 <details>
   <summary>Application Functions</summary>
 
-  * [Getting started](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)
+  * [Introduction](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions)
   * [CLI](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI)
     * [init](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI#bb-functions-init)
     * [new](https://github.com/bettyblocks/cli/wiki/ApplicationFunctions:CLI#bb-functions-new)

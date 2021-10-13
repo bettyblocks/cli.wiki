@@ -4,7 +4,7 @@ A Function Definition describes the input and output of your function.
 It determines how the IDE renders the ActionStep that is based on the function. And it tells the IDE what values a no-coder can or must configure for the function to work properly.
 
 Given an application `cli-wiki` and a function called `say-hello`, you can find the function definition in 
-`cli-wiki/functions/say-hello/function.json`. See [new](https://github.com/bettyblocks/cli/ApplicationFunctions:CLI#new) on how to create a new function.
+`cli-wiki/functions/say-hello/function.json`. See [new](https://github.com/bettyblocks/cli/ApplicationFunctions:CLI#bb-functions-new) on how to create a new function.
 
 This Function Definition follows strict guidelines, based on the [JSON Schema](https://github.com/bettyblocks/json-schema).
 The JSON Schema can be a bit intimidating at first sight, so we've added several examples below to help you get started.

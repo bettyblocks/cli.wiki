@@ -2,7 +2,7 @@
 
 Using packages with Functions works the same way as it does in a regular `yarn` project.
 You can simply add them with yarn and then use them in your function files as normal. 
-You can then import the package as you would in the index.js of your function.
+You can then import the package as you would in the `index.js` of your function.
 
 ### Adding packages
 To add a package, simply `yarn add <package>` to add it to your package.json.

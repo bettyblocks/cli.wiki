@@ -89,6 +89,8 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 
 <details>
   <summary>Example: Record</summary>
+
+  TODO
 </details>
 
 <details>
@@ -99,14 +101,20 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 ## Output
 <details>
   <summary>Example: Text</summary>
+
+  TODO
 </details>
 
 <details>
   <summary>Example: Record</summary>
+
+  TODO
 </details>
 
 ***
 ## Validations
 <details>
   <summary>Example: Text</summary>
+
+  TODO
 </details>

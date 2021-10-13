@@ -11,6 +11,10 @@ Each Application Function consists of two parts.
 
 This wiki contains information on how to create new functions, validate and then publish them.
 
+## Getting started
+
+To get started, make sure you first install the [CLI](https://github.com/bettyblocks/cli/wiki/Home)
+
 ## Additional links
 * [JSON Schema](https://github.com/bettyblocks/json-schema) This is the schema that functions should adhere to
 * [NativeFunctions](https://github.com/bettyblocks/native-functions) 

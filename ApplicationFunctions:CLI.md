@@ -49,7 +49,7 @@ While the `index.js` implements the actual function [Examples](https://github.co
 ***
 ### bb functions validate
 You can validate the function.json of your function with:
-`bb functions validate <function name>`
+`bb functions validate <function-name>`
 
 Example:
 ```

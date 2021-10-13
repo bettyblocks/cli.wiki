@@ -29,7 +29,7 @@
     * [new](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-new)
     * [validate](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-validate)
     * [publish](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish)
-  * [Definitions](https://github.com/bettyblocks/cli/wiki/Functions:FunctionDefinitions)
+  * [Definitions](https://github.com/bettyblocks/cli/wiki/Functions:Definitions)
   * [Implementation](https://github.com/bettyblocks/cli/wiki/Functions:Implementations)
   * [Helper functions](https://github.com/bettyblocks/cli/wiki/Functions:Helper-Functions)
     * [Logging](https://github.com/bettyblocks/cli/wiki/Functions:Logging)

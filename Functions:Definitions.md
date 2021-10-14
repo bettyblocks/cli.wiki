@@ -3,7 +3,7 @@
 A Function Definition describes the input and output of your function.
 It determines how the IDE renders the ActionStep that is based on the function. And it tells the IDE what values a no-coder can or must configure for the function to work properly.
 
-Given an application `cli-wiki` and a function called `say-hello`, you can find the function definition in 
+Given an application `cli-wiki` and a function called `say-hello`, you can find the function definition in
 `cli-wiki/functions/say-hello/function.json`. See [new](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-new) on how to create a new function.
 
 This Function Definition follows strict guidelines, based on the [JSON Schema](https://github.com/bettyblocks/json-schema).
@@ -67,9 +67,9 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   `cli-wiki/functions/exampleFunction/index.js`:
   ```javascript
   const exampleFunction = async ({firstName}) => {
-    // firstName === "Betty"
+    // e.g.: firstName === "Betty"
   }
-  
+
   export default exampleFunction;
   ```
 </details>
@@ -101,24 +101,96 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
     "yields": "NONE"
   }
   ```
+
+  `cli-wiki/functions/exampleFunction/index.js`:
+  ```javascript
+  const exampleFunction = async ({language}) => {
+    // e.g.: language === "NL"
+  }
+
+  export default exampleFunction;
+  ```
+
 </details>
 
 <details>
   <summary>Example: Model</summary>
 
-  TODO
-</details>
+  ```json
+  {
+    "name": "exampleFunction",
+    "description": "Description",
+    "label": "Example Function",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "model",
+        "label": "Model",
+        "meta": {
+          "type": "Model"
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
 
-<details>
-  <summary>Example: Record</summary>
+  `cli-wiki/functions/exampleFunction/index.js`:
+  ```javascript
+  const exampleFunction = async ({model}) => {
+    // e.g.: model === {name: "User"}
+  }
 
-  TODO
+  export default exampleFunction;
+  ```
+
 </details>
 
 <details>
   <summary>Example: PropertyMap</summary>
 
-  TODO
+  `cli-wiki/functions/exampleFunction/index.js`:
+  ```json
+  {
+    "name": "exampleFunction",
+    "description": "Description",
+    "label": "Example Function",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "selectedModel",
+        "label": "Model",
+        "meta": {
+          "type": "Model"
+        }
+      },
+      {
+        "name": "propertyMapping",
+        "label": "Assign",
+        "meta": {
+          "type": "PropertyMap",
+          "model": "selectedModel"
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/index.js`:
+  ```javascript
+  const exampleFunction = async ({selectedModel, propertyMapping}) => {
+    // e.g.: selectedModel === {name: "User"}
+    // e.g.: propertyMapping === [{key: {name: "firstName"}, value: "Betty"}]
+  }
+
+  export default exampleFunction;
+  ```
+
+  Note: The PropertyMap requires you to set a "model" key, where the value refers to
+  a Model option. In this case the "selectedModel" in the "Assign" option refers to the "Model" option named "selectedModel".
 </details>
 
 ***

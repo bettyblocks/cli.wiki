@@ -321,8 +321,8 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 
   `cli-wiki/functions/exampleFunction/index.js`:
   ```javascript
-  const exampleFunction = async ({model}) => {
-    // e.g.: model === {name: "User"}
+  const exampleFunction = async ({age}) => {
+    // e.g.: age === 65
   }
 
   export default exampleFunction;
@@ -371,17 +371,66 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: None</summary>
 
-  TODO
-</details>
+  `cli-wiki/functions/exampleFunction/function.json`:
+  ```json
+  {
+    "name": "exampleFunction",
+    "description": "Description",
+    "label": "Example Function",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [],
+    "yields": "NONE"
+  }
+  ```
 
-<details>
-  <summary>Example: One</summary>
+  `cli-wiki/functions/exampleFunction/index.js`:
+  ```javascript
+  const exampleFunction = async () => {
 
-  TODO
+  }
+
+  export default exampleFunction;
+  ```
+
 </details>
 
 <details>
   <summary>Example: All</summary>
 
-  TODO
+  `cli-wiki/functions/exampleFunction/function.json`:
+  ```json
+  {
+    "name": "exampleFunction",
+    "description": "Description",
+    "label": "Example Function",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "firstName",
+        "label": "Firstname",
+        "meta": {
+          "type": "Text"
+        }
+      }
+    ],
+    "yields": "ALL"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/index.js`:
+  ```javascript
+  const exampleFunction = async ({firstName}, steps) => {
+    // e.g.:
+    if (firstName === "") {
+      await steps();
+    }
+
+    return {}
+  }
+
+  export default exampleFunction;
+  ```
+
 </details>

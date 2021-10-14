@@ -286,15 +286,84 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   export default exampleFunction;
   ```
 
-  Note: An "Output" option is not passed as an argument to your function. Instead, it's a key you have to set in the return object of your function.
+  Note: Output is not passed as an argument to your function. Instead, it's a key you have to set in the return object of your function.
 </details>
 
 ***
 ## Validations
 <details>
-  <summary>Example: Text</summary>
+  <summary>Example: Min/Max</summary>
 
-  TODO
+  `cli-wiki/functions/exampleFunction/function.json`:
+  ```json
+  {
+    "name": "exampleFunction",
+    "description": "Description",
+    "label": "Example Function",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "age",
+        "label": "Age",
+        "meta": {
+          "type": "Number",
+          "validations": {
+            "min": 18,
+            "max": 88
+          }
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/index.js`:
+  ```javascript
+  const exampleFunction = async ({model}) => {
+    // e.g.: model === {name: "User"}
+  }
+
+  export default exampleFunction;
+  ```
+</details>
+
+<details>
+  <summary>Example: Required</summary>
+
+  `cli-wiki/functions/exampleFunction/function.json`:
+  ```json
+  {
+    "name": "exampleFunction",
+    "description": "Description",
+    "label": "Example Function",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "model",
+        "label": "Model",
+        "meta": {
+          "type": "Model",
+          "validations": {
+            "required": true
+          }
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/index.js`:
+  ```javascript
+  const exampleFunction = async ({model}) => {
+    // e.g.: model === {name: "User"}
+  }
+
+  export default exampleFunction;
+  ```
 </details>
 
 ***

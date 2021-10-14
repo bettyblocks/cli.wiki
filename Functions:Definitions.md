@@ -64,7 +64,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/index.js`:
   ```javascript
   const exampleFunction = async ({firstName}) => {
 

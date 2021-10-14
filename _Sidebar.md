@@ -1,6 +1,6 @@
 ### Table of contents
 
-* [Getting started](https://github.com/bettyblocks/cli/wiki)
+* [Getting started](https://github.com/bettyblocks/cli/wiki/Getting-started)
 * [Components](https://github.com/bettyblocks/cli/wiki/Components:Home)
   * [Usage](https://github.com/bettyblocks/cli/wiki/Components:Usage)
   * [Core Concepts](https://github.com/bettyblocks/cli/wiki/Components:Core-Concepts)

@@ -286,7 +286,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   export default exampleFunction;
   ```
 
-  Note: Output is not passed as an argument to your function. Instead, it's a key you have to set in the return object of your function.
+  Note: An "Output" option is not passed as an argument to your function. Instead, it's a key you have to set in the return object of your function.
 </details>
 
 ***

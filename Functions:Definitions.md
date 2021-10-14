@@ -9,8 +9,9 @@ Given an application `cli-wiki` and a function called `say-hello`, you can find 
 This Function Definition follows strict guidelines, based on the [JSON Schema](https://github.com/bettyblocks/json-schema).
 The JSON Schema can be a bit intimidating at first sight, so we've added several examples below to help you get started.
 
-***
-## New
+## Function
+
+### New
 <details open>
   <summary>Example: New Function</summary>
 
@@ -38,7 +39,9 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 </details>
 
 ***
-## Input
+## Options
+
+### Input
 
 <details>
   <summary>Example: Text</summary>
@@ -195,8 +198,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   a Model option. In this case the "selectedModel" in the "Assign" option refers to the "Model" option named "selectedModel".
 </details>
 
-***
-## Output
+### Output
 <details>
   <summary>Example: Text</summary>
 
@@ -289,8 +291,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   Note: Output is not passed as an argument to your function. Instead, it's a key you have to set in the return object of your function.
 </details>
 
-***
-## Validations
+### Validations
 <details>
   <summary>Example: Min/Max</summary>
 

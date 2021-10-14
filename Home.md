@@ -1,4 +1,4 @@
-## Introduction
+## Getting-started
 
 Welcome to the GitHub repository for the Betty Blocks command-line interface (CLI). 
 This CLI lets you develop Component Sets and ApplicationFunctions among others, for Betty Blocks, a no-code platform for business users. 

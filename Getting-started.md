@@ -46,7 +46,6 @@ Commands:
   help [cmd]          display help for [cmd]
 ```
 
-## Getting started
 * To get started with `components` visit this [link](https://github.com/bettyblocks/cli/wiki/Components:Home)
 * To get started with `functions` visit this [link](https://github.com/bettyblocks/cli/wiki/Functions)
 

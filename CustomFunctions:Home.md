@@ -1,3 +1,6 @@
+| WARNING: be careful to baz the quux before initializing the retro encabulator! |
+| --- |
+
 As of version [23.9.3](https://github.com/bettyblocks/cli/releases/tag/v23.9.3) of the CLI, it is possible to maintain custom functions within your Betty Blocks application.
 
 ## What are custom functions?

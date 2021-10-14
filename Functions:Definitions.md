@@ -200,13 +200,93 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: Text</summary>
 
-  TODO
-</details>
+  `cli-wiki/functions/exampleFunction/function.json`:
+  ```json
+  {
+    "name": "exampleFunction",
+    "description": "Description",
+    "label": "Example Function",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "result",
+        "label": "Result",
+        "meta": {
+          "type": "Output",
+          "output": {
+            "type": "Text"
+          }
+        },
 
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/index.js`:
+  ```javascript
+  const exampleFunction = async () => {
+
+    return {
+      result: "Hello World!"
+    }
+  }
+
+  export default exampleFunction;
+  ```
+
+</details>
 <details>
   <summary>Example: Record</summary>
 
-  TODO
+  `cli-wiki/functions/exampleFunction/function.json`:
+  ```json
+  {
+    "name": "exampleFunction",
+    "description": "Description",
+    "label": "Example Function",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "selectedModel",
+        "label": "Model",
+        "meta": {
+          "type": "Model"
+        }
+      },
+      {
+        "name": "result",
+        "label": "Result",
+        "meta": {
+          "type": "Output",
+          "output": {
+            "type": "Record",
+            "model": "selectedModel"
+          }
+        },
+
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/index.js`:
+  ```javascript
+  const exampleFunction = async ({selectedModel}) => {
+
+    return {
+      result: "Hello World!"
+    }
+  }
+
+  export default exampleFunction;
+  ```
+
+  Note: Output is not passed as an argument to your function. Instead, it's a key you have to set in the return object of your function.
 </details>
 
 ***

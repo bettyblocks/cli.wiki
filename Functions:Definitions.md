@@ -152,7 +152,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: PropertyMap</summary>
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/function.json`:
   ```json
   {
     "name": "exampleFunction",

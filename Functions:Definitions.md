@@ -134,3 +134,23 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 
   TODO
 </details>
+
+***
+## Yields
+<details>
+  <summary>Example: None</summary>
+
+  TODO
+</details>
+
+<details>
+  <summary>Example: One</summary>
+
+  TODO
+</details>
+
+<details>
+  <summary>Example: All</summary>
+
+  TODO
+</details>

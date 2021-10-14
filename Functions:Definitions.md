@@ -11,7 +11,6 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 
 ## Function
 
-### New
 <details open>
   <summary>Example: New Function</summary>
 

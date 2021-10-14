@@ -5,27 +5,27 @@ This CLI lets you develop Component Sets and ApplicationFunctions among others, 
 Not using Betty Blocks yet? Find out more at [https://www.bettyblocks.com](https://www.bettyblocks.com).
 
 ***
-### Getting started
+## Getting started
 
-## Installation
+### Installation
 
 To install the CLI globally you will need [a recent version of Node.js](https://nodejs.org/en/).
 
 ```bash
 $ npm install -g @betty-blocks/cli
 ```
-## Update
+### Update
 
 ```bash
 $ npm update -g @betty-blocks/cli
 ```
 
-## Version
+### Version
 ```bash
 $ bb --version
 ```
 
-## Usage
+### Usage
 After install, you will have access to the `bb` command in your terminal.
 
 Use `bb help` to get a list of available commands.
@@ -52,7 +52,7 @@ Commands:
 * To get started with `components` visit this [link](https://github.com/bettyblocks/cli/wiki/Components:Home)
 * To get started with `functions` visit this [link](https://github.com/bettyblocks/cli/wiki/Functions)
 
-## Note!
+### Note!
 The ApplicationFunctions use the same `bb functions` namespace that CustomFunctions use.
 ApplicationFunctions will eventually replace the CustomFunctions. 
 Once a project is initialised, the CLI will be aware of the differentation and will automatically handle the commands accordingly.

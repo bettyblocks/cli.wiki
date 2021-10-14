@@ -104,13 +104,21 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 </details>
 
 <details>
+  <summary>Example: Model</summary>
+
+  TODO
+</details>
+
+<details>
   <summary>Example: Record</summary>
 
   TODO
 </details>
 
 <details>
-  <summary>Example: Collection</summary>
+  <summary>Example: PropertyMap</summary>
+
+  TODO
 </details>
 
 ***

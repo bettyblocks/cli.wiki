@@ -450,7 +450,7 @@ const { loading, data, error, refetch } =
         B.triggerEvent('onError', resp);
         }
     },
-    })) ||
+    }) ||
 {};
 ```
 

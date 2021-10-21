@@ -687,7 +687,7 @@ Any global interaction that is connected to your custom trigger will now be able
 	<B.InteractionScope>
     {context => (
       <Button
-      	onClick={ (event) => B.triggerEvent('MyCustomClick', event, context); }
+      	onClick={ (event) => B.triggerEvent('MyCustomClick', event, context) }
       />
     )}
 	</B.InteractionScope>

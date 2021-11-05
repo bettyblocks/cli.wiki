@@ -374,6 +374,8 @@ Helpers:
 
 The `ICON` type provides an icon selector in order to easily select one out of the available icons within the platform.
 
+![Icon option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/icon.png)
+
 ```javascript
 {
   label: "Icon",
@@ -382,8 +384,6 @@ The `ICON` type provides an icon selector in order to easily select one out of t
   type: "ICON",
 }
 ```
-
-![Icon option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/icon.png)
 
 Type: `string`
 

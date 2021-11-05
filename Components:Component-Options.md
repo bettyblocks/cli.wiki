@@ -378,7 +378,7 @@ The `ICON` type provides an icon selector in order to easily select one out of t
 {
   label: "Icon",
   key: "icon",
-  value: "None",
+  value: "Check",
   type: "ICON",
 }
 ```
@@ -387,7 +387,7 @@ The `ICON` type provides an icon selector in order to easily select one out of t
 
 Type: `string`
 
-Output: `'None'`
+Output: `'Check'`
 
 
 ## Size

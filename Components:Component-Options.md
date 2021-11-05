@@ -13,6 +13,7 @@
   - [Toggle](#toggle)
   - [Color](#color)
   - [Font](#font)
+  - [Icon](#icon)
   - [Size](#size)
   - [Sizes](#sizes)
   - [Unit](#unit)
@@ -368,6 +369,26 @@ Helpers:
   }
 }
 ```
+
+## Icon
+
+The `ICON` type provides an icon selector in order to easily select one out of the available icons within the platform.
+
+```javascript
+{
+	label: "icon",
+	key: "icon",
+	value: "Check",
+	type: "ICON",
+
+}
+```
+
+
+
+- type: `string`
+- output: `'Check'`
+
 
 ## Size
 

@@ -64,10 +64,13 @@ Children have type `JSX.Element | JSX.Element[] | undefined`.
 
 The predefined `B.Icon` component allows you to render an icon.
 
+This is best used in combination with the [icon option](https://github.com/bettyblocks/cli/wiki/Components:Component-Options#icon).
+
 ```javascript
 const { Icon } = B;
+const { icon } = options;
 
-<Icon name="Check" />;
+<Icon name={icon} />;
 ```
 
 

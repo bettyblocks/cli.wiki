@@ -3,6 +3,7 @@
 - [classes](#classes)
 - [options](#options)
 - [children](#children)
+- [B.Icon](#bicon)
 - [B.Link](#blink)
 - [B.getVariable()](#bgetvariable)
 - [B.getProperty()](#bgetproperty)
@@ -58,6 +59,17 @@ Options have type `{ [key: string]: any }`.
 Marks the place to render child components. [Read more about child components](https://reactjs.org/docs/react-api.html#reactchildren).
 
 Children have type `JSX.Element | JSX.Element[] | undefined`.
+
+## <B.Icon>
+
+The predefined `B.Icon` component allows you to render an icon.
+
+```javascript
+const { Icon } = B;
+
+<Icon name="Check" />;
+```
+
 
 ## <B.Link>
 

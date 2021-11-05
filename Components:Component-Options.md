@@ -376,11 +376,10 @@ The `ICON` type provides an icon selector in order to easily select one out of t
 
 ```javascript
 {
-	label: "icon",
-	key: "icon",
-	value: "Check",
-	type: "ICON",
-
+  label: "icon",
+  key: "icon",
+  value: "Check",
+  type: "ICON",
 }
 ```
 

@@ -383,7 +383,7 @@ The `ICON` type provides an icon selector in order to easily select one out of t
 }
 ```
 
-
+![Icon option](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/options/icon.png)
 
 Type: `string`
 

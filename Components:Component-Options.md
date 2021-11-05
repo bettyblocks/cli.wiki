@@ -385,8 +385,8 @@ The `ICON` type provides an icon selector in order to easily select one out of t
 
 
 
-- type: `string`
-- output: `'Check'`
+Type: `string`
+Output: `'Check'`
 
 
 ## Size

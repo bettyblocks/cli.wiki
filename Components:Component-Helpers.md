@@ -72,7 +72,7 @@ A `className` can be given to the `Icon` component to apply styling.
 const { Icon } = B;
 const { icon } = options;
 
-<Icon name={icon} className="MyIcon" />;
+<Icon name={icon} className={classes.icon} />;
 ```
 
 

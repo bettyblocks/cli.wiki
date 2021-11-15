@@ -20,6 +20,16 @@ This wiki contains information on how to create new functions and then validate 
 
 3) Once you're done defining and implementing your function, you're ready to [publish](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish).
 
+## Too long; didn't read
+
+For an application called my-own-app
+```
+$ npm install -g @betty-blocks/cli
+$ bb functions init my-own-app --app
+$ bb functions new hello-world
+$ bb functions publish
+```
+
 ## Additional links
 * [JSON Schema](https://github.com/bettyblocks/json-schema) This is the schema that functions should adhere to
 * [Native Functions](https://github.com/bettyblocks/native-functions) 

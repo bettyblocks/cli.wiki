@@ -38,5 +38,3 @@
   * [Packages](/bettyblocks/cli/wiki/Functions:Packages)
   * [JSON Schema](/bettyblocks/json-schema)
   * [Native Functions](/bettyblocks/native-functions)
-  * [Editor](/bettyblocks/cli/wiki/Functions:Editor)
-  * [FAQ](/bettyblocks/cli/wiki/Functions:FAQ) 

@@ -38,3 +38,4 @@
   * [Packages](/bettyblocks/cli/wiki/Functions:Packages)
   * [JSON Schema](/bettyblocks/json-schema)
   * [Native Functions](/bettyblocks/native-functions)
+  * [Remote Data Sources](/bettyblocks/cli/wiki/Functions:Remote-Data-Sources)

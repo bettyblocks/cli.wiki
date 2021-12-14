@@ -31,6 +31,7 @@
     * [publish](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish)
   * [Definitions](/bettyblocks/cli/wiki/Functions:Definitions)
   * [Implementation](/bettyblocks/cli/wiki/Functions:Implementations)
+    * [Remote Data Sources](/bettyblocks/cli/wiki/Functions:Implementations#Remote-Data-Sources)
   * [Helper functions](/bettyblocks/cli/wiki/Functions:Helper-Functions)
     * [Logging](https://github.com/bettyblocks/cli/wiki/Functions:Logging)
     * [DataAPI](/bettyblocks/cli/wiki/Functions:DataAPI)
@@ -38,4 +39,3 @@
   * [Packages](/bettyblocks/cli/wiki/Functions:Packages)
   * [JSON Schema](/bettyblocks/json-schema)
   * [Native Functions](/bettyblocks/native-functions)
-  * [Remote Data Sources](/bettyblocks/cli/wiki/Functions:Remote-Data-Sources)

@@ -4,6 +4,7 @@ In conjunction with the [function definition](https://github.com/bettyblocks/cli
 That is the Javascript function that gets executed at runtime.
 
 Provided to the function is the input as described in the corresponding function definition. The no-coder should have specified the actual values within de IDE.
+The function needs to returns an object that complies to the output described in the function definition.
 
 ### The say-hello example
 
@@ -70,8 +71,13 @@ const sayHello = async ({ name }) => {
 export default sayHello;
 ```
 
-The actual Javascript file default exports an asynchronous `sayHello` function. Please note that the name of the function should be the lower camelcased format of the kebabcased directory name.
+### The rules of the game
 
-Input options are contained in the first argument as an object which is `{ name }` in this case.
+The implementation should comply to the following:
 
-It is **required** for the function to always return an object containing keys corresponding to its function definition which in this case is `{ greet }`.
+* advised is to create an asynchronous function
+* input options are contained in the first argument as an object - `{ name }`
+* it always has to return an object corresponding to the output options - `{ greet }`
+* it has to default export the function - `export default sayHello;`
+
+Please note that the name of the function should be the lower camelcased format of the kebabcased directory name.

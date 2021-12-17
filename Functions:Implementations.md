@@ -4,7 +4,6 @@ In conjunction with the [function definition](https://github.com/bettyblocks/cli
 That is the Javascript function that gets executed at runtime.
 
 Provided to the function is the input as described in the corresponding function definition. The no-coder should have specified the actual values within de IDE.
-The function needs to returns an object that complies to the output described in the function definition.
 
 ### The say-hello example
 

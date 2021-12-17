@@ -204,4 +204,5 @@ export default sapData;
 
 So what happens is that in its essence the `sapData` function translates the incoming GQL query to an HTTP request towards the SAP Hana API.
 The JSON data which is not DataAPI compliant gets converted to what the Data API consumers expects which is `{ results, totalCount }`.
+
 Please note that you should return the **exact** requested fields or the Pages Data table component will not display any data.

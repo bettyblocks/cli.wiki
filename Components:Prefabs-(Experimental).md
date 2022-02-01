@@ -1,3 +1,5 @@
+*THIS VERSION OF WRITING PREFABS IS EXPERIMENTAL AND SUBJECT TO CHANGE*
+
 A Prefab is something you can drag onto the canvas inside the Page Builder. Prefabs appear in the sidebar of the Page Builder. The following screenshot shows four Prefabs in the category `NAVIGATION` in the sidebar of the Page Builder.
 
 ![A category in the sidebar with several Prefabs.](https://github.com/bettyblocks/cli-wiki-images/raw/master/sidebar_category.png)
@@ -22,27 +24,21 @@ interface PrefabStructure {
 This example configures a heading Prefab containing a single `Heading` Component:
 
 ```javascript
-(function Prefab() {
-  return {
-    name: "Hello World",
-    icon: "HEADING_ICON",
-    category: "CONTENT",
-    structure: [
-      {
-        name: "Heading",
-        options: [
-          {
-            label: "Heading text",
-            key: "text",
-            value: "Hello World",
-            type: "TEXT"
-          }
-        ],
-        descendants: []
-      }
-    ]
-  };
-})();
+import { component, prefab, text } from '@betty-blocks/component-sdk';
+
+const attributes = {
+  category: 'CONTENT',
+  icon: 'HEADING_ICON',
+}
+
+const options = {
+  text: text('Heading text')
+}
+
+export default prefab('Hello World', attributes, undefined, [
+  component('Heading', { options }, []);
+])
+
 ```
 
 ### Keys

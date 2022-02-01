@@ -11,7 +11,6 @@
     * [beforeCreate helpers](https://github.com/bettyblocks/cli/wiki/Components:beforecreate-helpers)
     * [Additional entities](https://github.com/bettyblocks/cli/wiki/Components:Additional-entities)
     * [Style names & overwrites](https://github.com/bettyblocks/cli/wiki/Components:Style-names-&-overwrites)
-  * [Prefabs (experimental)](https://github.com/bettyblocks/cli/wiki/Components:Prefabs-(Experimental))
   * [Components](https://github.com/bettyblocks/cli/wiki/Components:Components)
     * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Components:Component-Helpers)
   * [Component Interactions](https://github.com/bettyblocks/cli/wiki/Components:Component-Interactions)

@@ -27,6 +27,38 @@ You can use "bb functions" to publish it:
 Each new project comes with one example function that can be found in `<path/to/project>/functions/say-hello/`.
 
 ***
+### bb functions publish
+Once you've got your function implemented and the function.json finished, you're ready to publish your function.
+All your functions will automatically be validated on publish. 
+
+Publishing can be done with:
+`bb functions publish`
+
+Example:
+```
+$ cd /Users/bettyblocks/application-functions/cli-wiki
+$ bb functions publish
+
+Validating functions in /Users/bettyblocks/application-functions/cli-wiki/functions
+✔ Validate: authenticateUser
+✔ Validate: http
+Publishing to https://cli-wiki.bettyblocks.com ...
+✔ Please supply the ID for your application (cli-wiki) … 1234567890abcdef1234567890abcdef
+✔ Fill in your e-mail address … cli-user@bettyblocks.com
+✔ Fill in your password … ********
+✔ Fill in your 2FA code … 000000
+✔ Create sayGoodbye.
+✔ Create sayHello.
+Done.
+```
+
+Your function is now ready to be used in the IDE!
+
+![Publish "Say Hello" function](https://github.com/bettyblocks/cli-wiki-images/blob/master/published-function-example-1.png)
+
+**Note:** The first time you publish your functions for your application, you will be asked for your application's ID.
+See [this post](https://academy.bettyblocks.com/documentation/platform/platform-tips/betty-blocks-application-id-uuid-669615) on how to find your application-id
+***
 ### bb functions new
 You can create a new function from the root of your project with:
 `bb functions new <function name>`
@@ -80,35 +112,3 @@ bb functions validate say-goodbye
 In this instance, the function.json appears to be missing a `"category"` key in the root of the json.
 It also appears to have a list of options of which the first instance (`[0]`) seems to be missing a `"label"` key.
 
-***
-### bb functions publish
-Once you've got your function implemented and the function.json finished, you're ready to publish your function.
-All your functions will automatically be validated on publish. 
-
-Publishing can be done with:
-`bb functions publish`
-
-Example:
-```
-$ cd /Users/bettyblocks/application-functions/cli-wiki
-$ bb functions publish
-
-Validating functions in /Users/bettyblocks/application-functions/cli-wiki/functions
-✔ Validate: authenticateUser
-✔ Validate: http
-Publishing to https://cli-wiki.bettyblocks.com ...
-✔ Please supply the ID for your application (cli-wiki) … 1234567890abcdef1234567890abcdef
-✔ Fill in your e-mail address … cli-user@bettyblocks.com
-✔ Fill in your password … ********
-✔ Fill in your 2FA code … 000000
-✔ Create sayGoodbye.
-✔ Create sayHello.
-Done.
-```
-
-Your function is now ready to be used in the IDE!
-
-![Publish "Say Hello" function](https://github.com/bettyblocks/cli-wiki-images/blob/master/published-function-example-1.png)
-
-**Note:** The first time you publish your functions for your application, you will be asked for your application's ID.
-See [this post](https://academy.bettyblocks.com/documentation/platform/platform-tips/betty-blocks-application-id-uuid-669615) on how to find your application-id

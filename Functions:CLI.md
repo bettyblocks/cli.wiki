@@ -34,6 +34,9 @@ All your functions will automatically be validated on publish.
 Publishing can be done with:
 `bb functions publish`
 
+**Note:** The first time you publish your functions for your application, you will be asked for your application's ID.
+See [this post](https://academy.bettyblocks.com/documentation/platform/platform-tips/betty-blocks-application-id-uuid-669615) on how to find your application-id
+
 Example:
 ```
 $ cd /Users/bettyblocks/application-functions/cli-wiki
@@ -56,8 +59,6 @@ Your function is now ready to be used in the IDE!
 
 ![Publish "Say Hello" function](https://github.com/bettyblocks/cli-wiki-images/blob/master/published-function-example-1.png)
 
-**Note:** The first time you publish your functions for your application, you will be asked for your application's ID.
-See [this post](https://academy.bettyblocks.com/documentation/platform/platform-tips/betty-blocks-application-id-uuid-669615) on how to find your application-id
 ***
 ### bb functions new
 You can create a new function from the root of your project with:

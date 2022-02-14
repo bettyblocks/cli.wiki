@@ -28,6 +28,8 @@ export default prefab('Hello World', attributes, undefined, [
 
 ```
 
+Checkout https://github.com/bettyblocks/component-sdk to see what is supported in the SDK.
+
 #### beforeCreate
 
 A React component which will be rendered in a pop-up when the user drags the prefab on the canvas.

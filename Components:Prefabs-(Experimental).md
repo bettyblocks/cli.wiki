@@ -4,20 +4,7 @@ A Prefab is something you can drag onto the canvas inside the Page Builder. Pref
 
 ![A category in the sidebar with several Prefabs.](https://github.com/bettyblocks/cli-wiki-images/raw/master/sidebar_category.png)
 
-A Prefab is configured by a function returning a JavaScript object with predefined keys.
-
-### Type
-
-```typescript
-type Prefab = () => PrefabStructure;
-
-interface PrefabStructure {
-  category: string;
-  icon: string;
-  name: string;
-  structure: ComponentConfiguration[];
-}
-```
+A Prefab is configured by a typescript file returning a prefab structure.
 
 ### Example
 
@@ -39,146 +26,6 @@ export default prefab('Hello World', attributes, undefined, [
   component('Heading', { options }, []);
 ])
 
-```
-
-### Keys
-
-The following keys are required:
-
-#### name
-
-The name of the Prefab in the Page Builder sidebar.
-
-In the following screenshot, the Prefab names have been marked Betty red.
-
-![Prefab names as they appear in the Page Builder sidebar.](https://github.com/bettyblocks/cli-wiki-images/blob/master/name_highlighted.png)
-
-The name has type `string`.
-
-#### icon
-
-The icon in the Page Builder sidebar next to the Prefab name.
-
-In the following screenshot, the Prefab icons have been given a Betty red background.
-
-![Icons as they appear in the Page Builder sidebar, marked red.](https://github.com/bettyblocks/cli-wiki-images/raw/master/icon_highlighted.png)
-
-The icon has the following type:
-
-```typescript
-type Icon =
-  | "AccordionIcon"
-  | "AccordionItemIcon"
-  | "AlertIcon"
-  | "AutoCompleteIcon"
-  | "BreadcrumbIcon"
-  | "BreadcrumbItemIcon"
-  | "ButtonGroupIcon"
-  | "ButtonIcon"
-  | "CheckboxIcon"
-  | "Column2Icon"
-  | "Column3Icon"
-  | "ColumnIcon"
-  | "ContainerIcon"
-  | "CreateFormIcon"
-  | "DataContainer"
-  | "DataTable"
-  | "DataTableBody"
-  | "DataTableColumn"
-  | "DataTableHead"
-  | "DataTableRow"
-  | "DatePickerIcon"
-  | "DateTimePickerIcon"
-  | "DefinitionListIcon"
-  | "DynamicFormIcon"
-  | "DynamicTableIcon"
-  | "DynamicTilesIcon"
-  | "EmailInputIcon"
-  | "FileInputIcon"
-  | "FormIcon"
-  | "GridIcon"
-  | "HiddenInputIcon"
-  | "HorizontalRuleIcon"
-  | "HtmlIcon"
-  | "IbanInputIcon"
-  | "IconIcon"
-  | "ImageIcon"
-  | "ImageInputIcon"
-  | "IncludeIcon"
-  | "LabelIcon"
-  | "Layout1Icon"
-  | "Layout2Icon"
-  | "Layout363Icon"
-  | "Layout444Icon"
-  | "Layout48Icon"
-  | "Layout66Icon"
-  | "Layout3333Icon"
-  | "Layout84Icon"
-  | "ListItemIcon"
-  | "LoginFormIcon"
-  | "MultiLineIcon"
-  | "MultiSelectIcon"
-  | "NavbarIcon"
-  | "NavItemIcon"
-  | "NavSidebarIcon"
-  | "NumberInputIcon"
-  | "OrderedListIcon"
-  | "PanelIcon"
-  | "ParagraphIcon"
-  | "PasswordInputIcon"
-  | "PhoneInputIcon"
-  | "PriceInputIcon"
-  | "ProgressBarIcon"
-  | "RadioButtonIcon"
-  | "RowIcon"
-  | "RowColumnIcon"
-  | "SelectIcon"
-  | "SubmitButtonIcon"
-  | "TabGroupIcon"
-  | "Table"
-  | "TextareaIcon"
-  | "TextInputIcon"
-  | "TimePickerIcon"
-  | "TitleIcon"
-  | "UnorderedListIcon"
-  | "UpdateFormIcon"
-  | "UrlInputIcon";
-```
-
-#### category
-
-The category among which the Prefab will appear in the Page Builder sidebar.
-
-The order of the first 6 categories cannot be changed. Custom categories are ordered alphabetically:
-
-1. `LAYOUT`
-2. `CONTENT`
-3. `DATA`
-4. `TABLE`
-5. `NAVIGATION`
-6. `FORM`
-7. ... Custom categories
-
-In the following screenshot the category has been marked Betty red.
-
-![A category name as it appears in the Page Builder sidebar.](https://github.com/bettyblocks/cli-wiki-images/raw/master/category_highlighted.png)
-
-The category has the following type:
-
-```typescript
-type Category =
-  CustomCategory
-  | DefaultCategory
-
-type CustomCategory = string;
-
-type DefaultCategory =
-  "LAYOUT"
-  | "CONTENT"
-  | "DATA"
-  | "TABLE"
-  | "NAVIGATION"
-  | "FORM";
 ```
 
 #### beforeCreate
@@ -210,28 +57,6 @@ interface ComponentConfiguration {
   options: ComponentOption[];
 }
 ```
-
-### Keys
-
-The following keys are required:
-
-#### name
-
-Name of the Component. Has to correspond to the name of [one of the Components in the Component Set](#name-2).
-
-The name has type `string`.
-
-#### descendants
-
-An array of nested Component Configurations, as described in the current section.
-
-The descendants have type `ComponentConfiguration[]`.
-
-#### options
-
-An array of Component Options. These represent the Options available within the Component. [Read more about Component Option](https://github.com/bettyblocks/cli/wiki/Components:Component-Options).
-
-Options have type `Option[]`.
 
 ## References
 

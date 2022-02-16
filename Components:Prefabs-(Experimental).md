@@ -30,7 +30,9 @@ export default prefab('Hello World', attributes, undefined, [
 
 ### Options
 
-* ```javascript variable('Content', { value: ['Default text']})```
+* ```javascript
+variable('Content', { value: ['Default text']})
+```
 * `toggle('Show', { value: false })`
 * `color('Background Color', { value: 'Accent3' })`
 

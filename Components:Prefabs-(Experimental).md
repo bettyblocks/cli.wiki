@@ -67,3 +67,63 @@ When you want to create a React component in the `beforeCreate` make sure you im
 import * as React from 'react';
 ```
 Another important note, files in the root of the prefabs directory are assumed to result in a prefab. If you want to reuse pieces of code, please put them in a subdirectory (e.g. `./src/prefabs/data-table/Column.tsx`)
+
+### Interactions
+
+Following is an example for a login form that we created in the experimental set, it also contains an example of how to include an interaction. It looks much the same as it did in the previous prefab style.
+
+```typescript
+import * as React from 'react';
+import {
+  component,
+  option,
+  prefab,
+  BeforeCreateArgs,
+  PrefabInteraction,
+  InteractionType,
+} from '@betty-blocks/component-sdk';
+
+const beforeCreate = ({
+  close,
+  components: { CreateLoginFormWizard },
+  prefab,
+  prefabs,
+  save,
+}: BeforeCreateArgs) => {
+  return (
+    <CreateLoginFormWizard
+      close={close}
+      prefab={prefab}
+      prefabs={prefabs}
+      save={save}
+    />
+  );
+};
+
+const interactions: PrefabInteraction[] = [
+  {
+    name: 'login',
+    sourceEvent: 'onActionSuccess',
+    ref: {
+      sourceComponentId: '#formId',
+    },
+    parameters: [],
+    type: InteractionType.Global,
+  },
+];
+
+const attributes = {
+  category: 'FORM',
+  icon: 'LoginFormIcon',
+  interactions,
+};
+
+const options = {
+  actionId: option('ACTION_JS', { label: 'Action', value: '' }),
+};
+
+export default prefab('Login Form', attributes, beforeCreate, [
+  component('Form', { options, ref: { id: '#formId' } }, []),
+]);
+
+```

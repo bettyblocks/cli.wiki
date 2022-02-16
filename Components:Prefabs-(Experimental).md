@@ -45,7 +45,12 @@ const options = {
 There are some convenience functions for creating conditions in configurations, these are used to show or hide options based on the value of another option (e.g. show styling options, show advanced options, etc.)
 
 ```javascript
-const backgroundColor = color('Background color', { value: 'Accent3', configuration: { condition: showIfTrue('styling') }})
+const backgroundColor = color('Background color', { 
+  value: 'Accent3',
+  configuration: { 
+    condition: showIfTrue('styling') 
+  }
+})
 ```
 
 Checkout https://github.com/bettyblocks/component-sdk to see what is supported in the SDK.

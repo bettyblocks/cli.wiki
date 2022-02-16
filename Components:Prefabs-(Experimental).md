@@ -30,6 +30,8 @@ export default prefab('Hello World', attributes, undefined, [
 
 ### Options
 
+Options are created by functions that can be imported from the component-sdk, they take a label as the first argument and the second argument takes a configuration object that looks the same as it did in the old prefab system.
+
 ```javascript
 variable('Content', { value: ['Default text']})
 toggle('Show', { value: false })

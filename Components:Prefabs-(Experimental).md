@@ -66,3 +66,4 @@ When you want to create a React component in the `beforeCreate` make sure you im
 ```javascript
 import * as React from 'react';
 ```
+Another important note, files in the root of the prefabs directory are assumed to result in a prefab. If you want to reuse pieces of code, please put them in a subdirectory (e.g. `./src/prefabs/data-table/Column.tsx`)

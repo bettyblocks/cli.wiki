@@ -68,7 +68,7 @@ import * as React from 'react';
 ```
 Another important note, files in the root of the prefabs directory are assumed to result in a prefab. If you want to reuse pieces of code, please put them in a subdirectory (e.g. `./src/prefabs/data-table/Column.tsx`)
 
-### Interactions
+### Real world example
 
 Following is an example for a login form that we created in the experimental set, it also contains an example of how to include an interaction. It looks much the same as it did in the previous prefab style.
 

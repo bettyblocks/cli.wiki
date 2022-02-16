@@ -30,10 +30,10 @@ export default prefab('Hello World', attributes, undefined, [
 
 ### Options
 
-* ```javascript
+```javascript
 variable('Content', { value: ['Default text']})
+toggle('Show', { value: false })
+color('Background Color', { value: 'Accent3' })
 ```
-* `toggle('Show', { value: false })`
-* `color('Background Color', { value: 'Accent3' })`
 
 Checkout https://github.com/bettyblocks/component-sdk to see what is supported in the SDK.

@@ -32,10 +32,14 @@ export default prefab('Hello World', attributes, undefined, [
 
 Options are created by functions that can be imported from the component-sdk, they take a label as the first argument and the second argument takes a configuration object that looks the same as it did in the old prefab system.
 
+Examples:
+
 ```javascript
-variable('Content', { value: ['Default text']})
-toggle('Show', { value: false })
-color('Background Color', { value: 'Accent3' })
+const options = {
+  content: variable('Content', { value: ['Default text']}),
+  show: toggle('Show', { value: false }),
+  backgroundColor: color('Background Color', { value: 'Accent3' })
+}
 ```
 
 Checkout https://github.com/bettyblocks/component-sdk to see what is supported in the SDK.

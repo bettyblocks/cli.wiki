@@ -55,4 +55,8 @@ const backgroundColor = color('Background color', {
 })
 ```
 
-Checkout https://github.com/bettyblocks/component-sdk to see what is supported in the SDK.
+Refer to the component-sdk documentation for all the types of options and convenience functions we support.
+
+### Reusing code
+
+Now that the component set is being properly compiled by the typescript compiler, it is now possible to import files and/or libraries to generate your prefabs. **This needs to be thoroughly tested**.

@@ -48,7 +48,9 @@ There are some convenience functions for creating conditions in configurations, 
 const backgroundColor = color('Background color', { 
   value: 'Accent3',
   configuration: { 
-    condition: showIfTrue('styling') 
+    condition: showIfTrue('styling'),
+    /* condition: showIf('styling', false) */
+    /* condition: hideIf('styling', false) */
   }
 })
 ```

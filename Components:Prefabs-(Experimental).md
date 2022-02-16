@@ -59,4 +59,10 @@ Refer to the component-sdk documentation for all the types of options and conven
 
 ### Reusing code
 
-Now that the component set is being properly compiled by the typescript compiler, it is now possible to import files and/or libraries to generate your prefabs. **This needs to be thoroughly tested**.
+Now that the component set is being properly transpiled by the typescript compiler, it is now possible to import files and/or libraries to generate your prefabs. **This needs to be thoroughly tested**.
+
+When you want to create a React component in the `beforeCreate` make sure you import React the following way and give your file the `.tsx` extension.
+
+```javascript
+import * as React from 'react';
+```

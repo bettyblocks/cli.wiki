@@ -5,7 +5,7 @@
   * [Usage](https://github.com/bettyblocks/cli/wiki/Components:Usage)
   * [Core Concepts](https://github.com/bettyblocks/cli/wiki/Components:Core-Concepts)
   * [Component System](https://github.com/bettyblocks/cli/wiki/Components:Component-System)
-  * [Prefabs (Experimental)](https://github.com/bettyblocks/cli/wiki/Components:Prefabs-(Experimental))
+  * [Typescript Prefabs (Experimental)](https://github.com/bettyblocks/cli/wiki/Components:Prefabs-(Experimental))
   * [Prefabs](https://github.com/bettyblocks/cli/wiki/Components:Prefabs)
     * [Component Options](https://github.com/bettyblocks/cli/wiki/Components:Component-Options)
     * [beforeCreate](https://github.com/bettyblocks/cli/wiki/Components:beforecreate)

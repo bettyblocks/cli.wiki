@@ -25,7 +25,7 @@
   * [Types](https://github.com/bettyblocks/cli/wiki/Components:Types)
 * [CustomFunctions (deprecated)](/bettyblocks/cli/wiki/CustomFunctions:Home)
 * [Functions](/bettyblocks/cli/wiki/Functions)
-  * [FAQ](/bettyblocks/cli/wiki/Functions:FAQ)
+  * [Frequently Asked Questions](/bettyblocks/cli/wiki/Functions:FAQ)
   * [CLI](/bettyblocks/cli/wiki/Functions:CLI)
     * [init](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-init)
     * [publish](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish)

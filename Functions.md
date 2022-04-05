@@ -30,6 +30,10 @@ $ bb functions new hello-world
 $ bb functions publish
 ```
 
+## FAQ
+
+If you have any questions, be sure to check out our [FAQ](https://github.com/bettyblocks/cli/wiki/Functions:FAQ)
+
 ## Additional links
 * [JSON Schema](https://github.com/bettyblocks/json-schema) This is the schema that functions should adhere to
 * [Native Functions](https://github.com/bettyblocks/native-functions) 

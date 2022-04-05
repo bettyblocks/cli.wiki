@@ -30,7 +30,7 @@ $ bb functions new hello-world
 $ bb functions publish
 ```
 
-## FaQ
+## FAQ
 
 If you have any questions, be sure to check out our [FAQ](https://github.com/bettyblocks/cli/wiki/Functions:FAQ)
 

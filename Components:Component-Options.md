@@ -54,7 +54,7 @@ An example of a basic component option configuration is shown below:
 
 The type of option will configure what data type the option will accept and return. It also determines what visual interface will represent the option (text field, checkbox, dropdown, etc.). In some cases, the visual representation of the option is configurable.
 
-The type is one of `ACTION`, `ACTION_INPUT`, `TEXT`, `NUMBER`, `TOGGLE`, `COLOR`, `FONT`, `SIZE`, `SIZES`, `ENDPOINT`, `MODEL`, `PROPERTY`, `PROPERTIES`, `FILTER`, `VARIABLE` or `CUSTOM`. Subtypes include `MULTILINE`, `UNIT`, `DROPDOWN` and `BUTTONGROUP`.
+The type is one of `ACTION`, `ACTION_INPUT`, `TEXT`, `NUMBER`, `TOGGLE`, `COLOR`, `FONT`, `SIZE`, `SIZES`, `ENDPOINT`, `MODEL`, `PROPERTY`, `FILTER`, `VARIABLE` or `CUSTOM`. Subtypes include `MULTILINE`, `UNIT`, `DROPDOWN` and `BUTTONGROUP`.
 
 The type is a capitalized `string.`
 

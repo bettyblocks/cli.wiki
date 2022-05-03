@@ -284,14 +284,14 @@ export default prefab('Text Field Beta', attributes, beforeCreate, [
 ### New Options examples
 These new ActionJs options are introduced to connect the components directly to the action, any change made is directly change in the action, whether you add, remove or duplicate components the action variables will be in sync.
 
-* ACTION_JS_PROPERTY
-Option that contains the model property.
+* **ACTION_JS_PROPERTY**
+> Option that contains the model property.
 
-* ACTION_JS_VARIABLE
-Option that contains action variable information connected to this component, usually being used to get the action variable id.
+* **ACTION_JS_VARIABLE**
+> Option that contains action variable information connected to this component, usually being used to get the action variable id.
 
-* ACTION_JS
-Option that contains data about the action itself, usually being used to get the action id.
+* **ACTION_JS**
+> Option that contains data about the action itself, usually being used to get the action id.
 
 <details>
   <summary>ACTION_JS_PROPERTY</summary>

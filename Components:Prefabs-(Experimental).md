@@ -71,7 +71,7 @@ Another important note, files in the root of the prefabs directory are assumed t
 ### BeforeCreate examples
 
 Before create functions allow you to configure what models and/or properties you want to use in your component.
-Following examples are for many usecases expand them to see the full code, the LoginFormWizard also contains an example of how to include an interaction. It looks much the same as it did in the previous prefab style.
+Following examples are for many usecases expand them to see the full code, the LoginFormWizard also contains an example of how to include an interaction (not required). It looks much the same as it did in the previous prefab style.
 <details>
   <summary>LoginFormWizard</summary>
   
@@ -280,6 +280,7 @@ export default prefab('Text Field Beta', attributes, beforeCreate, [
 
   ```
 </details>
+NOTE: The CreateFormInputWizard does need a ACTION_JS_VARIABLE option to fill the actionVariableOption variable you see in the example above.
 
 ### New Options examples
 These new ActionJs options are introduced to connect the components directly to the action, any change made is directly change in the action, whether you add, remove or duplicate components the action variables will be in sync.
@@ -319,3 +320,18 @@ These new ActionJs options are introduced to connect the components directly to 
   ```
 </details>
 
+### What does this mean for my component?
+Make sure that your component uses the FormHelper to wrap all form inputs.
+  ```typescript
+const { Form } = B;
+
+<Form>
+  <input id="example">
+</Form>
+  ```
+It is important that your inputs use the name of the action variable as part of their name attribute. Like so
+  ```typescript
+const { actionVariableId } = options;
+
+<input name={actionVariableId} value={...} />
+  ```

@@ -68,11 +68,13 @@ import * as React from 'react';
 ```
 Another important note, files in the root of the prefabs directory are assumed to result in a prefab. If you want to reuse pieces of code, please put them in a subdirectory (e.g. `./src/prefabs/data-table/Column.tsx`)
 
-### Real world example
+### Real world examples
 
-Following is an example for a login form that we created in the experimental set, it also contains an example of how to include an interaction. It looks much the same as it did in the previous prefab style.
-
-```typescript
+Following examples are for many usecases expand them to see the full code, it also contains an example of how to include an interaction. It looks much the same as it did in the previous prefab style.
+<details>
+  <summary>LoginFormWizard</summary>
+  
+ ```typescript
 import * as React from 'react';
 import {
   component,
@@ -127,10 +129,13 @@ export default prefab('Login Form', attributes, beforeCreate, [
 ]);
 
 ```
+</details>
+
+
 <details>
-  <summary>Create form example</summary>
+  <summary>(Create)FormWizard</summary>
   
-  ```javascript
+  ```typescript
    import * as React from 'react';
 import {
   component,
@@ -173,6 +178,104 @@ const options = {
 export default prefab('Create Form Beta', attributes, beforeCreate, [
   component('Action Form Beta', { options }, []),
 ]);
+
+```
+</details>
+<details>
+  <summary>UpdateFormWizard</summary>
+
+  ```typescript
+import * as React from 'react';
+import {
+  component,
+  option,
+  prefab,
+  model,
+  filter,
+  BeforeCreateArgs,
+} from '@betty-blocks/component-sdk';
+import { Icon } from '@betty-blocks/component-sdk';
+
+const beforeCreate = ({
+  close,
+  components: { CreateFormUpdateWizard },
+  prefab,
+  prefabs,
+  save,
+}: BeforeCreateArgs) => {
+  return (
+    <CreateFormUpdateWizard
+      close={close}
+      prefab={prefab}
+      prefabs={prefabs}
+      save={save}
+    />
+  );
+};
+
+const attributes = {
+  category: 'FORMV2',
+  icon: Icon.UpdateFormIcon,
+};
+
+const options = {
+  actionId: option('ACTION_JS', { label: 'Action', value: '' }),
+  modelId: model('Model'),
+  filter: filter('Filter', { configuration: { dependsOn: 'modelId' } }),
+};
+
+export default prefab('Update Form Beta', attributes, beforeCreate, [
+  component('Action Form Beta', { options }, []),
+]);
+
+```
+</details>
+<details>
+  <summary>CreateInputWizard</summary>
+  
+  ```typescript
+    import * as React from 'react';
+import { BeforeCreateArgs, Icon, prefab } from '@betty-blocks/component-sdk';
+import { TextInput } from './structures/TextInput';
+
+const beforeCreate = ({
+  close,
+  components: { CreateFormInputWizard },
+  prefab,
+  save,
+}: BeforeCreateArgs) => {
+
+  const actionVariableOption = prefab.structure[0].options.find(
+    (option: { type: string }) => option.type === 'ACTION_JS_VARIABLE',
+  );
+
+  if (!actionVariableOption) {
+    return <div>Prefab is missing the actionVariable component option</div>;
+  }
+
+  return (
+    <CreateFormInputWizard
+      supportedKinds={['TEXT', 'URL', 'IBAN', 'STRING']}
+      actionVariableOption={actionVariableOption.key}
+      labelOptionKey="label"
+      nameOptionKey="actionVariableId"
+      close={close}
+      prefab={prefab}
+      save={save}
+    />
+  );
+};
+
+const attributes = {
+  category: 'FORMV2',
+  icon: Icon.TextInputIcon,
+  keywords: ['Form', 'input'],
+};
+
+export default prefab('Text Field Beta', attributes, beforeCreate, [
+  TextInput({ label: 'Textfield', type: 'text' }),
+]);
+
 
   ```
 </details>

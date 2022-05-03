@@ -294,7 +294,7 @@ These new ActionJs options are introduced to connect the components directly to 
 > Option that contains data about the action itself, usually being used to get the action id.
 
 <details>
-  <summary>ACTION_JS_PROPERTY</summary>
+  <summary>ACTION_JS_PROPERTY example</summary>
   
   ```typescript
     actionProperty: option('ACTION_JS_PROPERTY', {
@@ -304,7 +304,7 @@ These new ActionJs options are introduced to connect the components directly to 
   ```
 </details>
 <details>
-  <summary>ACTION_JS_VARIABLE</summary>
+  <summary>ACTION_JS_VARIABLE example</summary>
   
   ```typescript
       actionVariableId: option('ACTION_JS_VARIABLE', { label: 'Name', value: '' }),
@@ -312,7 +312,7 @@ These new ActionJs options are introduced to connect the components directly to 
 </details>
 
 <details>
-  <summary>ACTION_JS</summary>
+  <summary>ACTION_JS example</summary>
   
   ```typescript
         actionId: option('ACTION_JS', { label: 'Action', value: '' }),

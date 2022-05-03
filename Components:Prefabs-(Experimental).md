@@ -68,9 +68,10 @@ import * as React from 'react';
 ```
 Another important note, files in the root of the prefabs directory are assumed to result in a prefab. If you want to reuse pieces of code, please put them in a subdirectory (e.g. `./src/prefabs/data-table/Column.tsx`)
 
-### Real world examples
+### BeforeCreate examples
 
-Following examples are for many usecases expand them to see the full code, it also contains an example of how to include an interaction. It looks much the same as it did in the previous prefab style.
+Before create functions allow you to configure what models and/or properties you want to use in your component.
+Following examples are for many usecases expand them to see the full code, the LoginFormWizard also contains an example of how to include an interaction. It looks much the same as it did in the previous prefab style.
 <details>
   <summary>LoginFormWizard</summary>
   
@@ -279,3 +280,42 @@ export default prefab('Text Field Beta', attributes, beforeCreate, [
 
   ```
 </details>
+
+### New Options examples
+These new ActionJs options are introduced to connect the components directly to the action, any change made is directly change in the action, whether you add, remove or duplicate components the action variables will be in sync.
+
+* ACTION_JS_PROPERTY
+Option that contains the model property.
+
+* ACTION_JS_VARIABLE
+Option that contains action variable information connected to this component, usually being used to get the action variable id.
+
+* ACTION_JS
+Option that contains data about the action itself, usually being used to get the action id.
+
+<details>
+  <summary>ACTION_JS_PROPERTY</summary>
+  
+  ```typescript
+    actionProperty: option('ACTION_JS_PROPERTY', {
+     label: 'Property',
+     value: '',
+    }),
+  ```
+</details>
+<details>
+  <summary>ACTION_JS_VARIABLE</summary>
+  
+  ```typescript
+      actionVariableId: option('ACTION_JS_VARIABLE', { label: 'Name', value: '' }),
+  ```
+</details>
+
+<details>
+  <summary>ACTION_JS</summary>
+  
+  ```typescript
+        actionId: option('ACTION_JS', { label: 'Action', value: '' }),
+  ```
+</details>
+

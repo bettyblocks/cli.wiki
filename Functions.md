@@ -26,6 +26,7 @@ For an application called my-own-app
 ```
 $ npm install -g @betty-blocks/cli
 $ bb functions init my-own-app --app
+$ cd my-own-app
 $ bb functions new hello-world
 $ bb functions publish
 ```

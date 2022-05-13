@@ -23,6 +23,7 @@ The following props are available inside the beforeCreate component:
   * [ModelSelector](#modelselector)
   * [ComponentSelector](#componentselector)
   * [AuthenticationProfileSelector](#authenticationprofileselector)
+  * [PartialSelector](#partialselector)
   * [PropertySelector](#propertyselector)
   * [PropertiesSelector](#propertiesselector)
   * [EndpointSelector](#endpointselector)
@@ -452,6 +453,40 @@ Example usage:
         setAuthProfileId(id);
       }}
       value={authProfileId}
+    />
+  );
+}
+```
+
+### PartialSelector
+
+Use it to select a partial from the current application.
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| disabled | `boolean` | `false` | Disable all interactions with component.
+| fill | `boolean` | `false` | Fill the component width to its parent.
+| onChange | `(id: string) => void` | | Function which executes when a partial is selected in the partial selector.
+| size | `"small" \| "medium" \| "large"` | `"large"` | Size of the partial selector.
+| value | `string` | | value is the id of the selected partial.
+| allowedTypes | `string[]` | | allowedTypes is used to disable the selection of certain partials. Only the partials with a root component that matches with a type in the array will be selectable
+
+Example usage:
+
+```jsx
+({ components : { PartialSelector } }) => {
+  const [partialId, setPartialId] = React.useState('');
+  return (
+    <PartialSelector
+      onChange={(id) => {
+        setPartialId(partialId);
+      }}
+      value={partialId}
+      allowedTypes={[
+        'BODY_COMPONENT',
+        'CONTAINER_COMPONENT',
+        'CONTENT_COMPONENT',
+      ]}
     />
   );
 }

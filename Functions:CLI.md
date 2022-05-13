@@ -6,6 +6,7 @@ The `bb functions` namespace supports several commands.
 * [validate](https://github.com/bettyblocks/cli/wiki/Functions:Usage#bb-functions-validate)             validate functions of current working directory
 * [publish](https://github.com/bettyblocks/cli/wiki/Functions:Usage#bb-functions-publish)              publish functions of current working directory
 * [autoversion](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-autoversion)   migrate existing projects to a project with versioning
+* [bump](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-bump)   bump the version of existing functions
 
 ***
 ### bb functions init

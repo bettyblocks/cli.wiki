@@ -102,6 +102,17 @@ $ bb functions validate
 ✔ Validate: sayHello
 ```
 
+#### Debugging invalid function.json
+A possible validation message of invalid function.json files may be:
+```
+bb functions validate say-goodbye
+
+✖ Validate: sayGoodbye
+	instance.options[0] requires property "label",instance requires property "category"
+```
+In this instance, the function.json appears to be missing a `"category"` key in the root of the json.
+It also appears to have a list of options of which the first instance (`[0]`) seems to be missing a `"label"` key.
+
 ***
 ### bb functions autoversion
 Existing projects can be migrated to the new structure that supports versioning by the following command
@@ -121,15 +132,4 @@ Checking for unversioned functions ...
 ✔ Version: loop => loop/1.0
 ✔ Version: update => update/1.0
 ```
-
-#### Debugging invalid function.json
-A possible validation message of invalid function.json files may be:
-```
-bb functions validate say-goodbye
-
-✖ Validate: sayGoodbye
-	instance.options[0] requires property "label",instance requires property "category"
-```
-In this instance, the function.json appears to be missing a `"category"` key in the root of the json.
-It also appears to have a list of options of which the first instance (`[0]`) seems to be missing a `"label"` key.
 

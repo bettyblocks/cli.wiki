@@ -120,6 +120,8 @@ It also appears to have a list of options of which the first instance (`[0]`) se
 Existing projects can be migrated to the new structure that supports versioning by the following command
 `bb functions autoversion`. This will create a `1.0` folder inside each function folder unless a version already exists.
 
+**Note:** Projects created with CLI version v25.25 or older need to migrate to this new structure.
+
 Example:
 ```
 $ bb functions autoversion

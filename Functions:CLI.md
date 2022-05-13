@@ -116,7 +116,7 @@ It also appears to have a list of options of which the first instance (`[0]`) se
 ***
 ### bb functions autoversion
 Existing projects can be migrated to the new structure that supports versioning by the following command
-`bb functions autoversion`
+`bb functions autoversion` this will create a `1.0` folder inside each function folder.
 
 Example:
 ```

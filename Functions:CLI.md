@@ -102,6 +102,26 @@ $ bb functions validate
 ✔ Validate: sayHello
 ```
 
+***
+### bb functions autoversion
+Existing projects can be migrated to the new structure that supports versioning by the following command
+`bb functions autoversion`
+
+Example:
+```
+$ bb functions autoversion
+
+Checking for unversioned functions ...
+✔ Version: authenticateUser => authenticateUser/1.0
+✔ Version: condition => condition/1.0
+✔ Version: create => create/1.0
+✔ Version: deleteRecord => deleteRecord/1.0
+✔ Version: http => http/1.0
+✔ Version: log => log/1.0
+✔ Version: loop => loop/1.0
+✔ Version: update => update/1.0
+```
+
 #### Debugging invalid function.json
 A possible validation message of invalid function.json files may be:
 ```

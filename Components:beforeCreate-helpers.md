@@ -479,7 +479,7 @@ Example usage:
   return (
     <PartialSelector
       onChange={(id) => {
-        setPartialId(partialId);
+        setPartialId(id);
       }}
       value={partialId}
       allowedTypes={[

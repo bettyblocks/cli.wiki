@@ -133,3 +133,27 @@ Checking for unversioned functions ...
 ✔ Version: update => update/1.0
 ```
 
+***
+### bb functions bump
+You can bump versions of existing functions from the root of your project with:
+`bb functions bump`
+
+Example:
+```
+$ bb functions bump
+
+? Which function do you want to bump?
+    Authenticate User
+    Condition
+❯   Create Record
+    Delete Record
+    HTTP(S)
+    Log Message
+    Loop
+    Update Record
+✔ Which function do you want to bump? › Create Record
+
+? To which version do you want to bump your function? › 1.1 / 2.0
+✔ Version bumped to create/2.0
+```
+

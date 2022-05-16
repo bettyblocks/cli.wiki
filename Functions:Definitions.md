@@ -14,12 +14,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details open>
   <summary>Example: New Function</summary>
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
   {
-    "name": "exampleFunction",
-    "description": "Description",
     "label": "Example Function",
+    "description": "Description",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [],
@@ -27,7 +26,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async () => {
     // Your implementation
@@ -45,12 +44,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: Text</summary>
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
   {
-    "name": "exampleFunction",
-    "description": "Description",
     "label": "Example Function",
+    "description": "Description",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [
@@ -66,7 +64,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async ({firstName}) => {
     // e.g.: firstName === "Betty"
@@ -79,12 +77,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: Select</summary>
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
   {
-    "name": "exampleFunction",
-    "description": "Description",
     "label": "Example Function",
+    "description": "Description",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [
@@ -105,7 +102,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async ({language}) => {
     // e.g.: language === "NL"
@@ -119,12 +116,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: Model</summary>
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
   {
-    "name": "exampleFunction",
-    "description": "Description",
     "label": "Example Function",
+    "description": "Description",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [
@@ -140,7 +136,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async ({model}) => {
     // e.g.: model === {name: "User"}
@@ -154,12 +150,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: PropertyMap</summary>
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
   {
-    "name": "exampleFunction",
-    "description": "Description",
     "label": "Example Function",
+    "description": "Description",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [
@@ -183,7 +178,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async ({selectedModel, propertyMapping}) => {
     // e.g.: selectedModel === {name: "User"}
@@ -201,12 +196,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: Text</summary>
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
   {
-    "name": "exampleFunction",
-    "description": "Description",
     "label": "Example Function",
+    "description": "Description",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [
@@ -226,7 +220,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async () => {
 
@@ -242,12 +236,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: Record</summary>
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
   {
-    "name": "exampleFunction",
-    "description": "Description",
     "label": "Example Function",
+    "description": "Description",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [
@@ -275,7 +268,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async ({selectedModel}) => {
 
@@ -294,12 +287,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: Min/Max</summary>
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
   {
-    "name": "exampleFunction",
-    "description": "Description",
     "label": "Example Function",
+    "description": "Description",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [
@@ -319,7 +311,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async ({age}) => {
     // e.g.: age === 65
@@ -332,12 +324,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: Required</summary>
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
   {
-    "name": "exampleFunction",
-    "description": "Description",
     "label": "Example Function",
+    "description": "Description",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [
@@ -356,7 +347,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async ({model}) => {
     // e.g.: model === {name: "User"}
@@ -371,12 +362,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: None</summary>
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
   {
-    "name": "exampleFunction",
-    "description": "Description",
     "label": "Example Function",
+    "description": "Description",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [],
@@ -384,7 +374,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async () => {
 
@@ -398,12 +388,11 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 <details>
   <summary>Example: All</summary>
 
-  `cli-wiki/functions/exampleFunction/function.json`:
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
   {
-    "name": "exampleFunction",
-    "description": "Description",
     "label": "Example Function",
+    "description": "Description",
     "category": "Misc",
     "icon": "LightningIcon",
     "options": [
@@ -419,7 +408,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   }
   ```
 
-  `cli-wiki/functions/exampleFunction/index.js`:
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async ({firstName}, steps) => {
     // e.g.:

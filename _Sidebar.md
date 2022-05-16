@@ -30,6 +30,8 @@
     * [publish](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish)
     * [new](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-new)
     * [validate](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-validate)
+    * [autoversion](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-autoversion)
+    * [bump](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-bump)
   * [Definitions](/bettyblocks/cli/wiki/Functions:Definitions)
   * [Implementation](/bettyblocks/cli/wiki/Functions:Implementations)
     * [Remote Data Sources](/bettyblocks/cli/wiki/Functions:Implementations#Remote-Data-Sources)

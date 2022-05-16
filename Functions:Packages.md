@@ -33,6 +33,8 @@ import join from 'lodash/join';
 const sayHello = async ({ name }) => {
   return {as: join(['Hello', name], ', ')}
 }
+
+export default sayHello;
 ```
 
 ### Limitations

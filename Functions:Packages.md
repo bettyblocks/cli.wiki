@@ -27,7 +27,7 @@ $ yarn add fs-extra
 ### Using packages
 Example:
 ```javascript
-// cli-wiki/functions/say-hello/index.js
+// cli-wiki/functions/say-hello/1.0/index.js
 import join from 'lodash/join';
 
 const sayHello = async ({ name }) => {

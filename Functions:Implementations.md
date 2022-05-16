@@ -7,15 +7,14 @@ Provided to the function is the input as described in the corresponding function
 
 ### The say-hello example
 
-Whenever you have created a new project, it will include the [say-hello](https://github.com/bettyblocks/cli/blob/master/assets/app-functions/templates/functions/say-hello/function.json) example.
+Whenever you have created a new project, it will include the [say-hello](https://github.com/bettyblocks/cli/blob/master/assets/app-functions/templates/functions/say-hello/1.0/function.json) example.
 
-Its function definition (`functions/say-hello/function.json`):
+Its function definition (`functions/say-hello/1.0/function.json`):
 
 ```JSON
 {
-  "description": "Say Hello to the world",
-  "name": "sayHello",
   "label": "Say Hello",
+  "description": "Say Hello to the world",
   "category": "Misc",
   "icon": "CreateIcon",
   "options": [
@@ -52,7 +51,7 @@ As you can see, the `sayHello` function definition describes two options:
 * `name` - the name to say hello to (`input` of type `Text`)
 * `greet` - the return value containing the greet (`output` of type `Text`)
 
-Its function implementation (`functions/say-hello/index.js`):
+Its function implementation (`functions/say-hello/1.0/index.js`):
 
 ```javascript
 import join from 'lodash/join';
@@ -98,9 +97,8 @@ Its function definition:
 
 ```JSON
 {
-  "name": "sapData",
-  "description": "Fetch data from SAP",
   "label": "SAP Data",
+  "description": "Fetch data from SAP",
   "category": "External",
   "icon": "LightningIcon",
   "options": [

@@ -42,6 +42,42 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 ### Input
 
 <details>
+  <summary>Example: AuthenticationProfile</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "authenticationProfile",
+        "label": "Authentication Profile",
+        "meta": {
+           "type": "AuthenticationProfile",
+           "validations": {
+             "required": true
+           }
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({authenticationProfile}) => {
+    // e.g.: authenticationProfile === "Betty"
+  }
+
+  export default exampleFunction;
+  ```
+</details>
+
+<details>
   <summary>Example: Text</summary>
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:

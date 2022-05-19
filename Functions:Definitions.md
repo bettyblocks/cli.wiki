@@ -142,10 +142,10 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async ({
-  selectedRecord: {
-    data: { id },
-    model: { name: modelName },
-  }
+    selectedRecord: {
+      data: { id },
+      model: { name: modelName },
+    }
 }) => {}
 
   export default exampleFunction;

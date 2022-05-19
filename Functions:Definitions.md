@@ -39,6 +39,8 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 ***
 ## Options
 
+For more information about the available options you can also check the [JSON Schema](https://github.com/bettyblocks/json-schema/tree/master/schemas/actions/function/option/types)
+
 ### Input
 
 <details>

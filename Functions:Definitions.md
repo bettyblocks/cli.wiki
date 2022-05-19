@@ -317,7 +317,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async ({headers}) => {
-    // e.g.: headers === [{key: "Betty", value: "Blocks"}]
+    // e.g.: headers === [{"key":"Betty","value":"Blocks"}]
   }
 
   export default exampleFunction;

@@ -79,6 +79,39 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 </details>
 
 <details>
+  <summary>Example: Collection</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "collection",
+        "label": "Collection",
+        "meta": {
+          "type": "Collection"
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({ collection: { data: collection } }) => {
+    // e.g.: collection === [{id: 1, name: "John Doe"}, {id: 2, name: "Jane Doe"}]
+  }
+
+  export default exampleFunction;
+  ```
+</details>
+
+<details>
   <summary>Example: Text</summary>
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:

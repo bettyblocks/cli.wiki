@@ -291,6 +291,39 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   a Model option. In this case the "selectedModel" in the "Assign" option refers to the "Model" option named "selectedModel".
 </details>
 
+<details>
+  <summary>Example: Map</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "headers",
+        "label": "Headers",
+        "meta": {
+          "type": "Map"
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({headers}) => {
+    // e.g.: headers === [{key: "Betty", value: "Blocks"}]
+  }
+
+  export default exampleFunction;
+  ```
+</details>
+
 ### Output
 <details>
   <summary>Example: Text</summary>

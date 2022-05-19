@@ -153,6 +153,38 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 </details>
 
 <details>
+  <summary>Example: Value</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "anyValue",
+        "label": "Value",
+        "meta": {
+          "type": "Value",
+          "allowedKinds": [] // "Boolean" | "JSON", "Number" | "Object" | "Record" | "String"
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({anyValue}) => {}
+
+  export default exampleFunction;
+  ```
+</details>
+
+<details>
   <summary>Example: Text</summary>
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:

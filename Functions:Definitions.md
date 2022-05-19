@@ -71,6 +71,8 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   ```javascript
   const exampleFunction = async ({authenticationProfile}) => {
     // e.g.: authenticationProfile === {"authenticationProfile":{"id":"4fd6d526ae36494680ae2ba6a5397482","kind":"usernamePassword"},"password":"1234","username":"John Doe"}
+
+   // e.g.: authenticationProfile === {"authenticationProfile":{"id":"fda8ec953030423ea139e203f6cfcbc0","kind":"customAuthentication"},"userId":1}
   }
 
   export default exampleFunction;

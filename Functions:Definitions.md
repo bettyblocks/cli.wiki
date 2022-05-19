@@ -112,6 +112,47 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 </details>
 
 <details>
+  <summary>Example: Record</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "record",
+        "label": "Record",
+        "meta": {
+          "type": "Record",
+          "additional": {
+            "model": [
+              "name"
+            ]
+          },
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({
+  selectedRecord: {
+    data: { id },
+    model: { name: modelName },
+  }
+}) => {}
+
+  export default exampleFunction;
+  ```
+</details>
+
+<details>
   <summary>Example: Text</summary>
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:

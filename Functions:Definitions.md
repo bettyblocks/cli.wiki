@@ -168,7 +168,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
         "label": "Value",
         "meta": {
           "type": "Value",
-          "allowedKinds": [] // "Boolean" | "JSON", "Number" | "Object" | "Record" | "String"
+          "allowedKinds": []
         }
       }
     ],

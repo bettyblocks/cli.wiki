@@ -99,7 +99,7 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 
   `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
-  const exampleFunction = async ({firstName}) => {
+  const exampleFunction = async ({age}) => {
     // e.g.: age >= 18
   }
 
@@ -107,6 +107,38 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
   ```
 </details>
 
+<details>
+  <summary>Example: Boolean</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": "LightningIcon",
+    "options": [
+      {
+        "name": "adult",
+        "label": "Adult",
+        "meta": {
+          "type": "Boolean"
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({adult}) => {
+    // e.g.: adult === true
+  }
+
+  export default exampleFunction;
+  ```
+</details>
 
 <details>
   <summary>Example: Select</summary>

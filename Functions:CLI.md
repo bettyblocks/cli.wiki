@@ -161,3 +161,56 @@ $ bb functions bump
 ✔ Version bumped to create/2.0
 ```
 
+***
+### bb functions test
+As of version `25.29.0`, it is possible to test your application functions locally within an IsolatedVM environment (so in an "ActionJS lite" environment so to say).
+
+**How it works**
+
+This command basically does the following:
+
+1. It zips your application functions
+2. It creates a Webpack bundle based on the test files (`*.test.js`) you want to run
+3. It runs the tests in an IsolatedVM environment in which you can assert expected values
+
+**Writing your test files**
+
+It is advised to put your test files in the `/test` of your functions project.
+The test files need to match `*.test.js` (e.g. `say-hello.test.js`).
+
+Provided are the following functions: 
+
+* `test(description, asyncFunction)` - Provide a unique description and an async function
+* `assert(left, right)` - Use this function to assert expected values
+
+**Mock ActionsJS provided functions**
+
+You can define helper functions to mock ActionsJS provided functions (e.g. `gql()`) at `test/helpers.js` within your functions project.
+
+**Example**
+
+*(in test/helpers.js)*
+```javascript
+const gql = async (query) => {
+  return [{ id: 1, name: 'Bruce Wayne' }];
+};
+```
+
+*(in test/say-hello.test.js)*
+```javascript
+test('sayHello 1.0', async () => {
+  const output = await $app['sayHello 1.0']({ name: 'Bruce' });
+  assert(output, { greet: 'Hello, Bruce' });
+});
+```
+
+```
+$ bb functions test
+› Building artifacts ...
+✔ Build succeeded
+› Running tests ...
+✔ test "sayHello 1.0"
+
+Finished in 3.426 seconds (build: 3.418s, tests: 0.008)
+1 tests, 0 failures
+```

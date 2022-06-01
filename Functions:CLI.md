@@ -216,3 +216,5 @@ $ bb functions test
 Finished in 3.426 seconds (build: 3.418s, tests: 0.008)
 1 tests, 0 failures
 ```
+
+**Please note** that you can use [glob patterns](https://www.digitalocean.com/community/tools/glob) to specify which test files to run.

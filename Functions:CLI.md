@@ -205,6 +205,7 @@ test('sayHello 1.0', async () => {
 });
 ```
 
+*(in your terminal)*
 ```
 $ bb functions test
 › Building artifacts ...

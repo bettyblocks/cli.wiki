@@ -12,7 +12,7 @@
 - [B.GetAll](#bgetall)
 - [B.GetMe](#bgetme)
 - [B.GetOne](#bgetone)
-- [B.ModelProvider] (#bmodelprovider)
+- [B.ModelProvider](#bmodelprovider)
 - [B.Property](#bproperty)
 - [B.useAllQuery()](#buseallquery)
 - [B.useGetAll()](#busegetall)

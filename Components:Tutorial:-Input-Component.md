@@ -48,7 +48,7 @@ We need to supply a [category](https://github.com/bettyblocks/cli/wiki/Component
 (() => ({
   name: "Input",
   icon: "TextInputIcon",
-  category: "FORM"
+  category: "FORMS"
 }))();
 ```
 
@@ -60,7 +60,7 @@ The structure determines which Components belong to the Prefab, along with their
 (() => ({
   name: "Input",
   icon: "TextInputIcon",
-  category: "FORM",
+  category: "FORMS",
   structure: []
 }))();
 ```
@@ -152,7 +152,7 @@ To make the Component available inside the Page Builder, we add it to the Prefab
 (() => ({
   name: "Input",
   icon: "TextInputIcon",
-  category: "FORM",
+  category: "FORMS",
   structure: [
     {
       name: "Input",

@@ -56,7 +56,7 @@ The Component contains a simple HTML unordered list.
 ```jsx
 (() => ({
   name: 'List',
-  type: 'DATALIST',
+  type: 'CONTENT_COMPONENT',
   allowedTypes: [],
   orientation: 'HORIZONTAL',
   jsx: (

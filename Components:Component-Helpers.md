@@ -290,6 +290,17 @@ const { modelId, filter } = options;
 
 GetOne is based on the Query component from Apollo React, see [the Apollo GraphQL documentation on the queries](https://www.apollographql.com/docs/react/v2.5/essentials/queries/) for more information.
 
+## <B.ModelProvider>
+The modelprovider is like a getone except it is used as a wrapper to pass the model to children components.
+
+```jsx
+<ModelProvider key={record.id} value={record} id={model}>
+  <InteractionScope model={model}>
+     {children}
+  </InteractionScope>
+</ModelProvider>
+```
+
 ## <B.Property>
 
 The `B.Property` component can be used to render record values by property ID when in the scope of `B.GetOne` component. See the following example:

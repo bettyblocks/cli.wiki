@@ -41,3 +41,6 @@ export default sayHello;
 Due to the nature in which Functions are compiled and executed, it may not be possible to use a desired package because of the functionality it uses. For example, packages relying on [fs](https://nodejs.org/api/fs.html) will not install or may not function correctly.
 We currently do not have a defined list of packages that are not supported.
 
+Also, any package that uses `require` is currently not supported.
+Trying to use such a package may result in a `require is not defined` error.
+

@@ -470,7 +470,7 @@ Use it to select a partial from the current application.
 | size | `"small" \| "medium" \| "large"` | `"large"` | Size of the partial selector.
 | value | `string` | | value is the id of the selected partial.
 | allowedTypes | `string[]` | | allowedTypes is used to disable the selection of certain partials. Only the partials with a root component that matches with a type in the array will be selectable
-| preSelected | `string` | | Allows the auto-generation of partials. When you fill in a name, it will look under prefabs -> partials and when the name matches one of the partial templates an auto-generate button will appear with which u can generate a new partial based on the template, When the user already has a partial with said name. It will automatically select it. When neither is the case nothing will happen
+| preSelected | `string` | | Allows the auto-generation of partials. When you fill in a name, it will look under prefabs -> partials and when the name matches one of the partial templates, an 'auto-generate' button will appear with which u can generate a new partial based on the template. When the user already has a partial with said name, It will automatically select it. When neither is the case, nothing will happen.
 
 Example usage:
 

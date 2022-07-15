@@ -7,6 +7,14 @@ Not using Betty Blocks yet? Find out more at [https://www.bettyblocks.com](https
 ***
 ## Getting started
 
+### Prerequisites
+
+As of version 25.29.0, you will need to install the [requirements for IsolatedVM](https://www.npmjs.com/package/isolated-vm#requirements) which include:
+
+make
+g++
+python
+
 ### Installation
 
 To install the CLI globally you will need [a recent version of Node.js](https://nodejs.org/en/).

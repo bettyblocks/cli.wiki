@@ -638,7 +638,7 @@ For more information about the available options you can also check the [JSON Sc
 ## Yields
 
 The Yields field gives functions the option to execute nested steps within your function.
-We currently support three different types of "yielding", namely: NONE, ALL, PATHS
+We currently support three different values for this field, namely: NONE, ALL, PATHS
 
 ### NONE
   You can use this if you don't want any steps to be nested within your function.

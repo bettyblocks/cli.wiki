@@ -700,3 +700,54 @@ For more information about the available options you can also check the [JSON Sc
   ```
 
 </details>
+
+<details>
+  <summary>Example: All</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",    
+    "description": "Description",
+    "category": "Flow",
+    "icon": "ConditionIcon",
+    "paths": {
+      "min": 1,
+      "max": 1,
+      "filterOption": {
+        "meta": {
+          "type": "Value",
+          "allowedKinds": ["BOOLEAN"],
+          "validations": {
+            "required": true
+          }
+        },
+        "name": "value",
+        "label": "Value",
+        "info": "If this value is evaluated truthy the child steps will be executed."
+      },
+      "values": [
+        {
+          "label": "True"
+        }
+      ]
+    },
+    "yields": "PATHS"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async (_, paths) => {
+    await paths.forEach(async ({ value, steps }, halt) => {
+      if (value) {
+        await steps();
+        halt();
+      }
+    });
+  };
+
+  export default exampleFunction;
+  ```
+
+</details>

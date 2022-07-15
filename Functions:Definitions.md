@@ -668,6 +668,8 @@ We currently support three different values for this field, namely: NONE, ALL, P
   export default exampleFunction;
   ```
 
+  ![Yields all](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/functions/examples/yields-none.png)
+
 </details>
 
 ### ALL
@@ -770,4 +772,5 @@ An example of this is the [condition](https://github.com/bettyblocks/native-func
   export default exampleFunction;
   ```
 
+  ![Yields all](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/functions/examples/yields-paths.png)
 </details>

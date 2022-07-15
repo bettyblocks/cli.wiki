@@ -640,7 +640,7 @@ For more information about the available options you can also check the [JSON Sc
 The Yields field gives functions the option to execute nested steps within your function.
 We currently support three different types of "yielding", namely: NONE, ALL, PATHS
 
-### None
+### NONE
   You can use this if you don't want any steps to be nested within your function.
   An example of this is the [log](https://github.com/bettyblocks/native-functions/tree/master/functions/log) function.
 
@@ -714,7 +714,7 @@ An example of this is the [loop](https://github.com/bettyblocks/native-functions
 
 </details>
 
-### Paths
+### PATHS
 You can use this if you want to execute sets of steps based on whether one or more conditions are met.
 Your function implementation is reponsible for deciding which sets of steps, if any, to execute.
 An example of this is the [condition](https://github.com/bettyblocks/native-functions/tree/master/functions/condition) function. Which executes the first set of steps for which the condition is truthy.

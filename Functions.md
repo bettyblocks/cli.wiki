@@ -20,7 +20,7 @@ This wiki contains information on how to create new functions and then validate 
 
 3) Once you're done defining and implementing your function, you're ready to [publish](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish).
 
-## Too Long Didn't Read;
+## Quickstart;
 
 For an application called my-own-app
 ```

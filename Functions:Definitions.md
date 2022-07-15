@@ -637,7 +637,7 @@ For more information about the available options you can also check the [JSON Sc
 ***
 ## Yields
 <details>
-  <summary>Example: None</summary>
+  <summary>Example: NONE</summary>
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
@@ -663,7 +663,7 @@ For more information about the available options you can also check the [JSON Sc
 </details>
 
 <details>
-  <summary>Example: All</summary>
+  <summary>Example: ALL</summary>
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json

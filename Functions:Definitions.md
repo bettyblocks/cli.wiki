@@ -712,6 +712,8 @@ An example of this is the [loop](https://github.com/bettyblocks/native-functions
   export default exampleFunction;
   ```
 
+  ![Yields all](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/functions/examples/yields-all.png)
+
 </details>
 
 ### PATHS

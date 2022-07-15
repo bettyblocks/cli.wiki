@@ -702,7 +702,7 @@ For more information about the available options you can also check the [JSON Sc
 </details>
 
 <details>
-  <summary>Example: All</summary>
+  <summary>Example: PATHS</summary>
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json

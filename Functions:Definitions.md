@@ -736,6 +736,7 @@ An example of this is the [loop](https://github.com/bettyblocks/native-functions
   ```javascript
   const exampleFunction = async ({ collection: { data: collection } }, steps) => {
     for (let index = 0; index < collection.length; index += 1) {
+      // steps contains all steps nested within the loop. Which all have "iterator" and "index" as available variables.
       await steps({ iterator: collection[index], index });
     }
     return {}

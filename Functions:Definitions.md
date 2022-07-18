@@ -682,32 +682,62 @@ An example of this is the [loop](https://github.com/bettyblocks/native-functions
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
-  {
-    "label": "Example Function",
-    "description": "Description",
-    "category": "Misc",
-    "icon": "LightningIcon",
-    "options": [
-      {
-        "name": "firstName",
-        "label": "Firstname",
-        "meta": {
-          "type": "Text"
+{
+  "description": "Loops through a given collection.",
+  "label": "Loop",
+  "category": "FLOW",
+  "icon": "LoopIcon",
+  "options": [
+    {
+      "meta": {
+        "type": "Collection",
+        "validations": {
+          "required": true
         }
-      }
-    ],
-    "yields": "ALL"
-  }
+      },
+      "name": "collection",
+      "label": "Collection",
+      "info": "The collection you want to loop through."
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Record",
+          "model": "collection",
+          "scoped": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      "name": "iterator",
+      "label": "Iterator name",
+      "info": "Iterator info."
+    },
+    {
+      "meta": {
+        "type": "Output",
+        "output": {
+          "type": "Number",
+          "scoped": true
+        }
+      },
+      "name": "index",
+      "label": "Index",
+      "info": "Index info."
+    }
+  ],
+  "yields": "ALL"
+}
   ```
 
   `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
-  const exampleFunction = async ({firstName}, steps) => {
-    // e.g.:
-    if (firstName === "") {
-      await steps();
+  const exampleFunction = async ({ collection: { data: collection } }, steps) => {
+    for (let index = 0; index < collection.length; index += 1) {
+      await steps({ iterator: collection[index], index });
     }
-
     return {}
   }
 

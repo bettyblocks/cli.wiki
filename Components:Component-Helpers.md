@@ -23,6 +23,7 @@
 - [B.Action](#baction)
 - [B.getActionInput](#bgetactioninput)
 - [B.Children](#bchildren)
+- [B.cloneStructure](#bclonestructure)
 - [B.env](#benv)
 - [B.InteractionScope](#binteractionscope)
 - [B.useEndpoint()](#buseendpoint)
@@ -666,6 +667,31 @@ return <button type="button" onClick={() => setState(true)} />
 // Direct child component
 return <span>{index}<span>
 ```
+
+## B.cloneStructure
+
+[ONLY AVAILABLE IN A BEFORE CREATE]
+
+The B.cloneStructure allows you to clone the root structure of another prefab. You can then modify this clone and re-insert it into your prefab like so:
+
+
+```js
+
+const prefabName = 'Image`; // an ImagePrefab
+urls.forEach(url => {
+
+  const imageStructure = B.cloneStructure(prefabName);
+
+  setOption(imageStructure, 'url', (option) => ({
+      ...option,
+      value: [url]
+    })
+  );
+
+  prefab.structure.push(imageStructure);
+});
+```
+
 
 ## B.env
 

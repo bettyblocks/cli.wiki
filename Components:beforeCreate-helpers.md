@@ -13,6 +13,7 @@ The following props are available inside the beforeCreate component:
   * [Button](#button)
   * [ButtonGroup](#buttongroup)
   * [ButtonGroupButton](#buttongroupbutton)
+  * [cloneStructure](#clonestructure)
   * [Content](#content)
   * [DeleteButton](#deletebutton)
   * [DestructiveButton](#destructivebutton)
@@ -30,6 +31,7 @@ The following props are available inside the beforeCreate component:
   * [Text](#text)
   * [TextInput](#textinput)
 * [helpers](#helpers)
+  * [prepareAction](#prepareAction)
   * [camelToSnakecase](#camelToSnakecase)
   * [useCurrentPageId](#useCurrentPageId)
   * [useModelQuery](#usemodelquery)
@@ -45,6 +47,71 @@ A function that accepts a (mutated) prefab as an argument. When called the `befo
 ## close
 
 A function which closes the pop-up and prevents the prefab from being dropped on the canvas when called.
+
+## cloneStructure
+
+[ONLY AVAILABLE IN A BEFORE CREATE]
+
+The B.cloneStructure allows you to clone the root structure of another prefab. You can then modify this clone and re-insert it into your prefab like so:
+
+
+```js
+
+const prefabName = 'Image`; // an ImagePrefab
+urls.forEach(url => {
+
+  const imageStructure = cloneStructure(prefabName);
+
+  setOption(imageStructure, 'url', (option) => ({
+      ...option,
+      value: [url]
+    })
+  );
+
+  prefab.structure.push(imageStructure);
+});
+```
+
+## prepareAction
+
+prepareAction will create a new action action based on a model and it's properties.
+
+
+```js
+const result = await prepareAction(
+            componentId,    // the component you would like to bind the action to
+            idProperty,     // the id property of the model the user has selected
+            properties,     // all the properties that you would like to create actionInputs for.
+            'update',       // the name of the template for the action that you would like to create.
+          );
+```
+
+The type of result is:
+
+```ts
+export interface PreparedAction {
+  action: {
+    actionId: string;
+  };
+  variables: Record<string, [Property, ActionVariable]>;      // for each propertyId, the property and the associated input variable
+  relatedIdProperties: Record<string, string>;                // for each propertyId, if the user selects relational properties, this contains the id properties of the related models.
+  resultVariable: ActionVariable;
+}
+```
+
+Once you have a an action and input variables you can then create components based on this action. Here are the steps to do that:
+
+1. If you would like to associate a component with the action, for example a form set up the following action.
+
+| option                                                                 	| description         	| value           	|
+|------------------------------------------------------------------------	|---------------------	|-----------------	|
+| ```option ( 'ACTION_JS' , {  label :   'Action' ,  value :   ''  })``` 	| stores the actionId 	| action.actionId 	|
+
+2. If you would like components that are connected to the property and the action variables that were created add this.
+
+| option                                                                                        	| description                                                                                                                                                                          	| value             	|
+|-----------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------------	|
+| ```option  ( 'ACTION_JS_PROPERTY' , {      label :   'Property' ,      value :   '' ,   })``` 	| stores the association between property and action variable. When you're component get's deleted, the backend can take care of deleting the associated action input variable for you 	| actionVariable.id 	|
 
 ## components
 

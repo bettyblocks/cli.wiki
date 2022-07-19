@@ -34,6 +34,7 @@ The following props are available inside the beforeCreate component:
   * [prepareAction](#prepareAction)
   * [setOption](#setoption)
   * [makeBettyInput](#makebettyinput)
+  * [constants](#constants)
   * [camelToSnakecase](#camelToSnakecase)
   * [useCurrentPageId](#useCurrentPageId)
   * [useModelQuery](#usemodelquery)
@@ -147,6 +148,11 @@ This will configure a form input that is bound to a form. You may use your own p
 
 If you do provide your own prefab make sure that at minimum it has the component options, documented under [prepareAction()](#prepareaction).
 
+## constants
+
+BettyPrefabs includes: `AUTO_COMPLETE ,BOOLEAN ,DATE ,DATE_TIME ,DECIMAL ,EMAIL_ADDRESS ,HIDDEN ,IBAN ,INTEGER ,LIST ,PASSWORD ,PHONE_NUMBER ,PRICE ,RADIO ,SELECT ,STRING ,SUBMIT_BUTTON ,TEXT ,TIME ,UPDATE_FORM ,URL`
+
+PropertyKinds includes: `AUTO_INCREMENT, BELONGS_TO, BOOLEAN, BOOLEAN_EXPRESSION, DATE, DATE_TIME, DECIMAL, EMAIL_ADDRESS, FILE, FLOAT, HAS_AND_BELONGS_TO_MANY, HAS_MANY, HAS_ONE, IBAN, IMAGE, INTEGER, LIST, PASSWORD, PDF, PHONE_NUMBER, PRICE, SERIAL, STRING, SUM, TEXT, TIME, URL`
 
 
 ## components

@@ -33,6 +33,7 @@ The following props are available inside the beforeCreate component:
 * [helpers](#helpers)
   * [prepareAction](#prepareAction)
   * [setOption](#setoption)
+  * [makeBettyInput](#makebettyinput)
   * [camelToSnakecase](#camelToSnakecase)
   * [useCurrentPageId](#useCurrentPageId)
   * [useModelQuery](#usemodelquery)
@@ -128,6 +129,23 @@ setOption(structure, 'modelId', (option) => ({
 ```
 
 If the option is not found, it will log to the browser console.
+
+
+## makeBettyInput
+
+```ts
+makeBettyInput(
+  BettyPrefabs.AUTO_COMPLETE, 
+  model,
+  property,
+  variable,
+  result.relatedIdProperties,
+)
+```
+
+This will configure a form input that is bound to a form. You may use your own prefabs as well, or you can use names from the default set `BettyPrefabs.*`.
+
+If you do provide your own prefab make sure that at minimum it has the component options, documented under [prepareAction()](#prepareaction).
 
 
 

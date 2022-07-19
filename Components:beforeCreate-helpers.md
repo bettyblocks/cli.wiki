@@ -32,6 +32,7 @@ The following props are available inside the beforeCreate component:
   * [TextInput](#textinput)
 * [helpers](#helpers)
   * [prepareAction](#prepareAction)
+  * [setOption](#setoption)
   * [camelToSnakecase](#camelToSnakecase)
   * [useCurrentPageId](#useCurrentPageId)
   * [useModelQuery](#usemodelquery)
@@ -49,8 +50,6 @@ A function that accepts a (mutated) prefab as an argument. When called the `befo
 A function which closes the pop-up and prevents the prefab from being dropped on the canvas when called.
 
 ## cloneStructure
-
-[ONLY AVAILABLE IN A BEFORE CREATE]
 
 The B.cloneStructure allows you to clone the root structure of another prefab. You can then modify this clone and re-insert it into your prefab like so:
 
@@ -112,6 +111,25 @@ Once you have a an action and input variables you can then create components bas
 | option                                                                                        	| description                                                                                                                                                                          	| value             	|
 |-----------------------------------------------------------------------------------------------	|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------------	|
 | ```option  ( 'ACTION_JS_PROPERTY' , {      label :   'Property' ,      value :   '' ,   })``` 	| stores the association between property and action variable. When you're component get's deleted, the backend can take care of deleting the associated action input variable for you 	| actionVariable.id 	|
+
+
+## setOption
+
+setOption allows you to update an option.
+
+```ts
+setOption(structure, 'modelId', (option) => ({
+  ...option,               // the original option as configured in the prefab
+  value: modelId,          // the new value for the option
+  configuration: {         // the new configuration for the option
+    disabled: true,
+  },
+}));
+```
+
+If the option is not found, it will log to the browser console.
+
+
 
 ## components
 

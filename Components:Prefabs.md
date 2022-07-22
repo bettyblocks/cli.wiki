@@ -201,41 +201,7 @@ An array of Component Configurations for the Components in the Prefab. Read more
 
 The structure has type `ComponentConfiguration[]`.
 
-## Component Configurations
-
-Component Configurations are defined in the `structure` of a Prefab, and recursively in the `descendants` of another Component Configuration.
-
-### Type
-
-```typescript
-interface ComponentConfiguration {
-  descendants: ComponentConfiguration[];
-  name: string;
-  options: ComponentOption[];
-}
-```
-
-### Keys
-
-The following keys are required:
-
-#### name
-
-Name of the Component. Has to correspond to the name of [one of the Components in the Component Set](#name-2).
-
-The name has type `string`.
-
-#### descendants
-
-An array of nested Component Configurations, as described in the current section.
-
-The descendants have type `ComponentConfiguration[]`.
-
-#### options
-
-An array of Component Options. These represent the Options available within the Component. [Read more about Component Option](https://github.com/bettyblocks/cli/wiki/Components:Component-Options).
-
-Options have type `Option[]`.
+[Read more about ComponentConfiguration](https://github.com/bettyblocks/cli/wiki/Components:Prefabs:ComponentConfiguration).
 
 ## References
 

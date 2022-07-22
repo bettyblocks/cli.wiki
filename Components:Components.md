@@ -12,7 +12,7 @@ interface ComponentStructure {
   type: string;
 }
 ```
-
+ 
 ## Example
 
 This example configures a heading Component:

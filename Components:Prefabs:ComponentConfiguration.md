@@ -43,7 +43,7 @@ interface Partial {
 ## Component keys
 
 ### type (optional)
-The type field is used to determine its behaviour. 
+The type field is used to determine the behaviour of the component.
 By default its set to `COMPONENT` by the CLI.
 
 When this field is set to `WRAPPER` or `PARTIAL` read the next sections about their keys and behaviour.
@@ -72,17 +72,17 @@ An array of Component Options. These represent the Options available within the 
 
 Options have type `Option[]`.
 
-## Keys Wrapper
+## Wrapper keys
 
 ### type
 
-The type field is used to determine its behaviour. 
+The type field is used to determine its behaviour.
 
-When this is set to `WRAPPER` it will behave as a box component but is not a real component but a container for a complex structure.
+When this is set to `WRAPPER` it will behave as a box component. It is a container for a complex structure.
 
 This means the wrapper will lock his descendants structure for the no-coder, but is still able to access it by unlocking the wrapper.
 
-besides that the wrapper only can have options of type `LINKED_OPTION`. giving the no-coder easy access to the most used options within this wrapper structure.
+besides that the wrapper only can have options of type `LINKED_OPTION`. Giving the no-coder easy access to the most used options within this wrapper structure.
 
 ### label (optional)
 
@@ -108,7 +108,7 @@ Options have type `LinkedOption[]`.
 
 ### type
 
-The type field is used to determine its behaviour. 
+The type field is used to determine its behaviour.
 When this is set to `PARTIAL` it will behave as a partial container.
 
 ### partialId

@@ -4,7 +4,7 @@
 - [Wrapper option fields](#wrapper-option-fields)
 - [Advanced configuration](#advanced-configuration)
 
-Wrapper options appear in the sidebar of Page Builder when a component is on the canvas. Wrapper options are defined in the prefab structure of a component of type `WRAPPER`.
+Wrapper options appear in the sidebar of the Page Builder when a wrapper component is selected on the canvas. Wrapper options are defined in the prefab structure of a component of type `WRAPPER`.
 
 ## Wrapper option example
 
@@ -25,23 +25,22 @@ An example of a linked option configuration is shown below:
 
 ## Wrapper option fields
 
-### Type
-The type field only accepts `LINKED_OPTION` as a valid type.
-This type will search the referenced option from your wraper structure and displays this in the Page Builder sidebar.
+### `type`
+`type` field only accepts `LINKED_OPTION` as a valid type. This type will search the referenced option from your Prefab structure and displays this in the Page Builder sidebar.
 
-### Label (optional)
+### `label` (optional)
 
-The label represents the option name shown in the sidebar of Page Builder once the component is selected.
+`label` represents the text shown above the option input in the sidebar of Page Builder once the component is selected.
 
-When the label is not selected it will fallback to the label of the referenced option.
+When `label` is not set it will fallback to the label of the referenced option.
 
-The label has type `string.`
+`label` is of type `string.`
 
 ### Key
 
-The key will refer to the option value inside a component. For example, the value of the option with key `title` will be available in a component as `options.title`.
+`key` will refer to the option value inside a component. For example, the value of the option with key `"title"` will be available in a component as `options.title`.
 
-The key has type `string`.
+`key` is of type `string`.
 
 ### Value
 

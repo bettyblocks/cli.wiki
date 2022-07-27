@@ -13,4 +13,4 @@ To still enable some of these functionalities, the runtime ships with a few glob
 * [fetch](https://github.com/bettyblocks/cli/wiki/Functions:HTTP) Used to make HTTP(S) requests. Wrapper around [node-fetch](https://www.npmjs.com/package/node-fetch)
 
 ## Storing files
-* [storeFile](https://github.com/bettyblocks/cli/wiki/Functions:Storing files) Store files in the asset store
+* [storeFile](https://github.com/bettyblocks/cli/wiki/Functions:storeFile) Store files in the asset store

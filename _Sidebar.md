@@ -42,6 +42,7 @@
     * [Logging](https://github.com/bettyblocks/cli/wiki/Functions:Logging)
     * [DataAPI](/bettyblocks/cli/wiki/Functions:DataAPI)
     * [HTTP](/bettyblocks/cli/wiki/Functions:HTTP)
+    * [Storing files](/bettyblocks/cli/wiki/Functions:storeFile)
   * [Packages](/bettyblocks/cli/wiki/Functions:Packages)
   * [Frequently Asked Questions](/bettyblocks/cli/wiki/Functions:FAQ)
   * [JSON Schema](/bettyblocks/json-schema)

@@ -1,0 +1,29 @@
+## Storing files
+
+In order to store files in the asset store and use the file in a file or image property, the runtime exposes the `storeFile` helper. This helper downloads the file, generates a file reference, uploads the file to the asset store and finally returns the file reference. You can assign the returned file reference to a file or image property in a create or update.
+
+The `storeFile` helper expects three string arguments: the model name, the property name you want to upload a file for (this should be a file or image property) and the url of the file you want to store. It returns a promise which, once resolved, results in the file reference as a string.
+
+```javascript
+const storeFile = async (
+  modelName: string,
+  propertyName: string,
+  fileUrl: string
+): Promise<string>
+```
+
+Example:
+
+```javascript
+const uploadFile = async ({
+  model: { name: modelName },
+  propertyName,
+  url,
+}) => {
+  const reference = await storeFile(modelName, propertyName, url);
+
+  return {
+    reference,
+  };
+}
+```

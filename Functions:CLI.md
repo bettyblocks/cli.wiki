@@ -123,7 +123,11 @@ Existing projects can be migrated to the new structure that supports versioning 
 
 **Note:** Projects created with CLI version v25.25 or older need to migrate to this new structure.
 
-Example:
+**NB:** If you use relative imports in your functions you should update those import lines manually. 
+
+For example: `import { fetchRecord } from '../utils';` should be updated to `import { fetchRecord } from '../../utils';`
+
+**Example:**
 ```
 $ bb functions autoversion
 

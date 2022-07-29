@@ -25,10 +25,10 @@ An example of a linked option configuration is shown below:
 
 ## Wrapper option fields
 
-### `type`
+### type
 `type` field only accepts `LINKED_OPTION` as a valid type. This type will search the referenced option from your Prefab structure and displays this in the Page Builder sidebar.
 
-### `label` (optional)
+### label (optional)
 
 `label` represents the text shown above the option input in the sidebar of Page Builder once the component is selected.
 

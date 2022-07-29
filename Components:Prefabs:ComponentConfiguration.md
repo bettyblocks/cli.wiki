@@ -18,6 +18,7 @@ interface Component {
   label?: string;
   descendants: ComponentConfiguration[];
   name: string;
+  optionCategories: OptionCategories[],
   options: ComponentOption[];
 }
 ```
@@ -27,6 +28,7 @@ interface Component {
 interface Wrapper {
   type: 'WRAPPER';
   label?: string;
+  optionCategories: OptionCategories[],
   options: LinkedOption[];
   descendants: ComponentConfiguration[];
 }
@@ -66,6 +68,14 @@ An array of nested Component Configurations, as described in the current section
 
 The descendants have type `ComponentConfiguration[]`.
 
+### optionCategories
+
+An array of option Categories to organize your options available within the component.
+
+[Read more about Component Option Categories](https://github.com/bettyblocks/cli/wiki/Components:Component-Option-Categories).
+
+optionCategories have type `OptionCategories[]`
+
 ### options
 
 An array of Component Options. These represent the Options available within the Component. [Read more about Component Options](https://github.com/bettyblocks/cli/wiki/Components:Component-Options).
@@ -95,6 +105,14 @@ The label has type `string`.
 An array of nested Component Configurations, as described in the current section.
 
 The descendants have type `ComponentConfiguration[]`.
+
+### optionCategories
+
+An array of option Categories to organize your options available within the component.
+
+[Read more about Component Option Categories](https://github.com/bettyblocks/cli/wiki/Components:Component-Option-Categories).
+
+optionCategories have type `OptionCategories[]`
 
 ### options
 

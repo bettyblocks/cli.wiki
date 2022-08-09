@@ -84,6 +84,7 @@ const result = await prepareAction(
             idProperty,     // the id property of the model the user has selected
             properties,     // all the properties that you would like to create actionInputs for.
             'update',       // the name of the template for the action that you would like to create.
+            authProfile     // the authentication profile object for creating a login template (optional)
           );
 ```
 
@@ -147,6 +148,20 @@ makeBettyInput(
 This will configure a form input that is bound to a form. You may use your own prefabs as well, or you can use names from the default set `BettyPrefabs.*`.
 
 If you do provide your own prefab make sure that at minimum it has the component options, documented under [prepareAction()](#prepareaction).
+
+## makeBettyUpdateInput
+
+```ts
+makeBettyUpdateInput(
+  BettyPrefabs.AUTO_COMPLETE, 
+  model,
+  property,
+  variable,
+  result.relatedIdProperties,
+)
+```
+
+If you want to have a form input with a prefilled value, you can use this helper.
 
 ## constants
 

@@ -97,6 +97,7 @@ export interface PreparedAction {
   };
   variables: Record<string, [Property, ActionVariable]>;      // for each propertyId, the property and the associated input variable
   relatedIdProperties: Record<string, string>;                // for each propertyId, if the user selects relational properties, this contains the id properties of the related models.
+  recordInputVariable: ActionVariable | null;
   resultVariable: ActionVariable;
 }
 ```

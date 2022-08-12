@@ -31,6 +31,7 @@ The following props are available inside the beforeCreate component:
   * [Text](#text)
   * [TextInput](#textinput)
 * [helpers](#helpers)
+  * [addActionVariable](#addActionVariable)
   * [prepareAction](#prepareAction)
   * [setOption](#setoption)
   * [makeBettyInput](#makebettyinput)
@@ -163,6 +164,28 @@ makeBettyUpdateInput(
 ```
 
 If you want to have a form input with a prefilled value, you can use this helper.
+
+
+# addActionVariable
+
+Adds a new action input variable to an existing action
+
+```ts
+addActionVariable(
+    actionId,       // id of an existing action
+    name,           // name of the new variable
+    kind,           // kind of the variable on of "INTEGER", "STRING" or "ARRAY"
+    options          // see below
+)
+```
+
+ActionVariables have different options depending on the action variables. By default they all support a value option like so: `{ value: "some-value" }`.
+
+When using the `ARRAY` kind remember to set the kind of array in the option like so: `{ kind: "INTEGER" }`. To be clear:
+
+```ts
+addActionVariable('001', 'my integer array', kind: 'ARRAY', options: { value: '', kind: 'INTEGER' });
+```
 
 ## constants
 

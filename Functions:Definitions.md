@@ -808,3 +808,21 @@ An example of this is the [condition](https://github.com/bettyblocks/native-func
 
   ![Yields all](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/functions/examples/yields-paths.png)
 </details>
+
+***
+## Icons
+
+These are the available icons that can be used in the function definition
+
+* AuthenticateIcon
+* ConditionIcon
+* CreateIcon
+* DeleteIcon
+* EmailIcon
+* FinishFlagIcon
+* HttpRequestIcon
+* LightningIcon
+* LogsIcon
+* LoopIcon
+* UpdateIcon
+* UploadIcon

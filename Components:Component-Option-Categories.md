@@ -8,6 +8,7 @@ Just like component options they appear in the sidebar of the PageBuilder when a
 ```typescript
 type OptionCategory = {
   label: string;
+  condition: Condition | null;
   members: string[];
   expanded: boolean;
 }
@@ -21,6 +22,12 @@ An example of a basic component categorie configuration is shown below:
 {
   label: 'styling',
   expanded: false,
+  condition: {
+    type: 'show',
+    option: 'optionKey',
+    comparator: 'EQ',
+    value: true,
+  },
   members: ['borderColor', 'width', 'padding', 'size'],
 }
 ```
@@ -47,3 +54,12 @@ when set to false it in a closed state.
 when a option key is defined and its not present as a key value in the options it will not compile your componentset and gives you an error instead.
 
 `members` is of type `string[]`
+
+### Condition
+
+The condition object allows you to conditionally show/hide a component option category based on another component option's value.
+The condition object consists of the following parts:
+- `type`, which can either be 'SHOW' or 'HIDE.'
+- `option`, string referring to the key of the option that you want to relate.
+- `comparator`, which at this moment can only be 'EQ.'
+- `value`, the value you want to compare.

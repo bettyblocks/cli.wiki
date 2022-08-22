@@ -14,6 +14,14 @@ An example of a linked option configuration is shown below:
 {
   key: '0',
   type: 'LINKED_OPTION',
+  configuration: {
+    condition: {
+      type: 'HIDE',
+      option: '1',
+      comparator: 'EQ',
+      value: false,
+    },
+  },
   value: {
     ref: {
       componentId: '#componentId1',
@@ -23,10 +31,23 @@ An example of a linked option configuration is shown below:
 },
 ```
 
+```javascript
+{
+  key: '0',
+  type: 'LINKED_PARTIAL',
+
+  value: {
+    ref: {
+      componentId: '#componentId1',
+    },
+  },
+},
+```
+
 ## Wrapper option fields
 
 ### type
-`type` field only accepts `LINKED_OPTION` as a valid type. This type will search the referenced option from your Prefab structure and displays this in the Page Builder sidebar.
+`type` field only accepts `LINKED_OPTION` or `LINKED_PARTIAL`  as a valid type. This type will search the referenced option from your Prefab structure and displays this in the Page Builder sidebar.
 
 ### label (optional)
 
@@ -48,7 +69,8 @@ The default value of the option for a linked option this is set through the ref 
 
 [Read more about References](https://github.com/bettyblocks/cli/wiki/Components:Prefabs#References).
 
-The value has type `LinkedOptionRef`.
+The value has type `LinkedOptionRef` for `LINKED_OPTION`
+or `LinkedPartialRef` for `LINKED_PARTIAL`
 
 ```typescript
 interface LinkedOptionRef {
@@ -59,4 +81,28 @@ interface LinkedOptionRef {
     optionId: string;
   };
 }
+
+interface LinkedPartialRef {
+  componentId: string;
+  ref?: {
+    componentId: string;
+  };
+}
 ```
+
+### configuration
+
+#### As
+
+The `As` field will render an alternative visual representation of the option. Text and variable can be rendered multiline, size as a unit, and custom options as a dropdown or button group.
+
+The type is `string`.
+
+### Condition
+
+The condition object allows you to conditionally show/hide a component option based on another component option's value.
+The condition object consists of the following parts:
+- `type`, which can either be 'SHOW' or 'HIDE.'
+- `option`, string referring to the key of the option that you want to relate.
+- `comparator`, which at this moment can only be 'EQ.'
+- `value`, the value you want to compare.

@@ -44,6 +44,7 @@
     * [HTTP](/bettyblocks/cli/wiki/Functions:HTTP)
     * [Storing files](/bettyblocks/cli/wiki/Functions:storeFile)
   * [Packages](/bettyblocks/cli/wiki/Functions:Packages)
+  * [Action Endpoint](https://github.com/bettyblocks/cli/wiki/Functions:Action-Endpoint)
   * [Frequently Asked Questions](/bettyblocks/cli/wiki/Functions:FAQ)
   * [JSON Schema](/bettyblocks/json-schema)
   * [Native Functions](/bettyblocks/native-functions)

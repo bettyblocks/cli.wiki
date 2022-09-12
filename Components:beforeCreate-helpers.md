@@ -144,6 +144,7 @@ makeBettyInput(
   property,
   variable,
   result.relatedIdProperties,
+  result.relatedModelIds,
 )
 ```
 
@@ -160,6 +161,7 @@ makeBettyUpdateInput(
   property,
   variable,
   result.relatedIdProperties,
+  result.relatedModelIds,
 )
 ```
 

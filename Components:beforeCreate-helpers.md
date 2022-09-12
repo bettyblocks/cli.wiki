@@ -168,6 +168,16 @@ makeBettyUpdateInput(
 If you want to have a form input with a prefilled value, you can use this helper.
 
 
+The parameters makeBettyInput and makeBettyUpdateInput needs are:
+1. The name of the prefab
+2. The model of the input
+3. The property of the input
+4. The action variable the input needs to fill in
+
+In case of relational properties like a belongs-to, has-many or has-and-belongs-to-many:
+5. The ids of the properties of a related model 
+6. The ids of the related models
+
 # addActionVariable
 
 Adds a new action input variable to an existing action

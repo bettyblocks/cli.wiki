@@ -36,6 +36,14 @@ $ npm update -g @betty-blocks/cli
 $ bb --version
 ```
 
+### Starting your local development server
+Go to the folder where you're developing a component and start the server.
+
+```
+$ npm run dev
+
+```
+
 ### Usage
 After install, you will have access to the `bb` command in your terminal.
 

@@ -25,7 +25,7 @@
     * [Use CI/CD to release your components](https://github.com/bettyblocks/cli/wiki/Components:%5BADVANCED%5D-Use-CI-CD-to-release-your-components)
   * [FAQ](https://github.com/bettyblocks/cli/wiki/Components:FAQ)
   * [Types](https://github.com/bettyblocks/cli/wiki/Components:Types)
-* [Functions](/bettyblocks/cli/wiki/Functions)
+* [Action Functions](/bettyblocks/cli/wiki/Functions)
   * [CLI](/bettyblocks/cli/wiki/Functions:CLI)
     * [init](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-init)
     * [publish](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish)

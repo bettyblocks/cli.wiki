@@ -39,7 +39,7 @@ $ bb --version
 ### Starting your local development server
 Go to the folder where you're developing a component and start the server.
 
-```
+```bash
 $ npm run dev
 
 ```

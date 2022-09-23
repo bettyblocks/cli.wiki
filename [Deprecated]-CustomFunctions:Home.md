@@ -1,14 +1,21 @@
-As of version [23.9.3](https://github.com/bettyblocks/cli/releases/tag/v23.9.3) of the CLI, it is possible to maintain custom functions within your Betty Blocks application.
+# This feature is deprecated
 
-## What are custom functions?
+Please use Action Functions to add coded solutions to your application. All functions need to be migrated as this feature will be shut down over time.
+
+The documentation below serves solely to help to migrate functions to the new Actions Functions setup.
+
+***
+
+
+### What are custom functions?
 
 Custom functions (also referred as custom code) enable application builders to extend their actions toolset (the "native" events) with their own written Javascript code. They are seemlessly executed with native events.
 
-## Can I use NPM packages?
+### Can I use NPM packages?
 
 Yes **but not all** of them. As custom functions are labelled as untrusted code, they will be executed in an isolated environment. There are certain restrictions in what you can and cannot do within the code (e.g. using the file system is not allowed).
 
-## Getting started
+### Getting started
 
 In order to use custom functions within your Betty Blocks application, please follow these steps:
 
@@ -17,7 +24,7 @@ In order to use custom functions within your Betty Blocks application, please fo
 3. [Build your project](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home#3-build-your-project)
 4. [Publish the custom code to your application](https://github.com/bettyblocks/cli/wiki/CustomFunctions:Home#4-publish-the-custom-code-to-your-application)
 
-## 1. Install the CLI
+### 1. Install the CLI
 
 To install the CLI globally you will need [a recent version of Node.js](https://nodejs.org/en/).
 
@@ -25,7 +32,7 @@ To install the CLI globally you will need [a recent version of Node.js](https://
 $ npm install -g @betty-blocks/cli
 ```
 
-## 2. Initialize the custom functions project
+### 2. Initialize the custom functions project
 
 The `init` command initializes an NPM based Javascript project containing two example custom functions:
 
@@ -48,7 +55,7 @@ You can use "bb functions" to build and/or publish it:
 
 Please note that It is recommended to create a separate Javascript file for every custom function. Do not forget to export your custom functions in  `src/index.js`.
 
-### Available helper functions
+#### Available helper functions
 
 The following helper functions are available in custom functions:
 
@@ -79,7 +86,7 @@ Entrypoint main = custom.js
 Done.
 ```
 
-## 4. Publish the custom code to your application
+### 4. Publish the custom code to your application
 
 The `publish` command does the following:
 

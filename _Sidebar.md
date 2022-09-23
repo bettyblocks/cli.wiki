@@ -25,7 +25,6 @@
     * [Use CI/CD to release your components](https://github.com/bettyblocks/cli/wiki/Components:%5BADVANCED%5D-Use-CI-CD-to-release-your-components)
   * [FAQ](https://github.com/bettyblocks/cli/wiki/Components:FAQ)
   * [Types](https://github.com/bettyblocks/cli/wiki/Components:Types)
-* [CustomFunctions (deprecated)](/bettyblocks/cli/wiki/CustomFunctions:Home)
 * [Functions](/bettyblocks/cli/wiki/Functions)
   * [CLI](/bettyblocks/cli/wiki/Functions:CLI)
     * [init](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-init)
@@ -48,3 +47,4 @@
   * [Frequently Asked Questions](/bettyblocks/cli/wiki/Functions:FAQ)
   * [JSON Schema](/bettyblocks/json-schema)
   * [Native Functions](/bettyblocks/native-functions)
+* [[deprecated] CustomFunctions](/bettyblocks/cli/wiki/CustomFunctions:Home)

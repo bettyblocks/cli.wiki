@@ -81,11 +81,16 @@ prepareAction will create a new action action based on a model and it's properti
 
 ```js
 const result = await prepareAction(
-            componentId,    // the component you would like to bind the action to
-            idProperty,     // the id property of the model the user has selected
-            properties,     // all the properties that you would like to create actionInputs for.
-            'update',       // the name of the template for the action that you would like to create.
-            authProfile     // the authentication profile object for creating a login template (optional)
+            componentId,        // the component you would like to bind the action to
+            idProperty,         // the id property of the model the user has selected
+            properties,         // all the properties that you would like to create actionInputs for.
+            'update',           // the name of the template for the action that you would like to create.
+            authProfile         // the authentication profile object for creating a login template (optional)
+            permissions         // used to set the permission of the action. 'private' | 'public' | 'inherit':
+                                   -  when set to private, the action is set to private with the admin execute permission set to true.
+                                   -  public set the action to public which allows everyone to be able to execute it.
+                                   -  inherit will act as public or private depending if the page has a pageAuthenticationProfileId.
+            pageAuthenticationProfileId // used to determine if action should be private or public.
           );
 ```
 

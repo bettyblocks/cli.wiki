@@ -87,9 +87,9 @@ const result = await prepareAction(
             'update',           // the name of the template for the action that you would like to create.
             authProfile         // the authentication profile object for creating a login template (optional)
             permissions         // used to set the permission of the action. 'private' | 'public' | 'inherit':
-                                   -  when set to private, the action is set to private with the admin execute permission set to true.
-                                   -  public set the action to public which allows everyone to be able to execute it.
-                                   -  inherit will act as public or private depending if the page has a pageAuthenticationProfileId.
+                                  // -  when set to private, the action is set to private with the admin execute permission set to true.
+                                  // -  public set the action to public which allows everyone to be able to execute it.
+                                  // -  inherit will act as public or private depending if the page has a pageAuthenticationProfileId.
             pageAuthenticationProfileId // used to determine if action should be private or public.
           );
 ```

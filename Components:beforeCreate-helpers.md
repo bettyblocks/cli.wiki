@@ -30,6 +30,8 @@ The following props are available inside the beforeCreate component:
   * [EndpointSelector](#endpointselector)
   * [Text](#text)
   * [TextInput](#textinput)
+  * [CircleQuestion](#circlequestion)
+  * [BBTooltip](#bbtooltip)
 * [helpers](#helpers)
   * [addActionVariable](#addActionVariable)
   * [prepareAction](#prepareAction)
@@ -39,6 +41,10 @@ The following props are available inside the beforeCreate component:
   * [camelToSnakecase](#camelToSnakecase)
   * [useCurrentPageId](#useCurrentPageId)
   * [useModelQuery](#usemodelquery)
+  * [createBlacklist](#createBlacklist)
+  * [useModelIdSelector](#useModelIdSelector)
+  * [useActionIdSelector](#useActionIdSelector)
+  * [usePrefabSelector](#usePrefabSelector)
 
 ## prefab
 

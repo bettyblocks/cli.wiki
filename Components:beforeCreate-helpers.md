@@ -832,10 +832,11 @@ Most important props:
 
 | Props | type | default | description
 | :--- | :--- | :--- | :---
-| color | `string` |  | Give the icon the color
+| color | `string` |  | Optional, Give the icon the color
 | data-tip | `string` | | The text that is displayed on icon hover
 | data-for | `string` | | Id of bind BBToltip
-| size | `"medium" \| "large"` | `"medium"` | Size of the icon
+| a11yTitle | `string` | | Optional, allignment of the title
+| size | \| "small"` \| `"medium" \| "large"` \| "xlarge"` \| string | Optional, Size of the icon
 
 Example:
 

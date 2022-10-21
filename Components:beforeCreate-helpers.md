@@ -830,13 +830,13 @@ Focussed:
 `CircleQuestion` is an Icon. Used to display an Icon in form of question mark. Can be used in combination with BBToltip component: If user hovers on it, the tooltip with the given text(data-tip) appears.
 Most important props:
 
-| Props | type | default | description
-| :--- | :--- | :--- | :---
-| color | `string` |  | Optional, Give the icon the color
-| data-tip | `string` | | The text that is displayed on icon hover
-| data-for | `string` | | Id of bind BBToltip
-| a11yTitle | `string` | | Optional, allignment of the title
-| size | \| "small"` \| `"medium" \| "large"` \| "xlarge"` \| string | Optional, Size of the icon
+| Props | type |  description
+| :--- | :--- | :---
+| color | `string` | Optional, Give the icon the color
+| data-tip | `string` | The text that is displayed on icon hover
+| data-for | `string` | Id of bind BBToltip
+| a11yTitle | `string` | Optional, allignment of the title
+| size | `"small"` \| `"medium"` \| `"large"` \| `"xlarge"` \| `string` | Optional, Size of the icon
 
 Example:
 
@@ -846,6 +846,35 @@ Example:
   size="medium"
   data-tip="You can use this action input variable in the action itself."
   data-for="variable-tooltip"
+/>
+```
+
+### bbtooltip
+
+`BBTooltip` is a component that displays a tooltip on hover, this can be used in combination with `CircleQuestion`, see above.
+Most important props:
+
+| Props | type |  description
+| :--- | :--- | :---
+| id | `string` | Id that corresponds to data-for of component that triggers tooltip show
+| place | `'top'` \| `'right'` \| `'bottom'` \| `'left'` | Placement of tooltip
+| type | `'dark'` \| `'success'` \| `'warning'` \| `'error'` \| `'info'` \| `'light'` | Tooltip styling theme
+| effect | `'float'` \| `'solid'` | Behavior of tooltip
+
+Example:
+
+```jsx
+<CircleQuestion
+  color="grey500"
+  size="medium"
+  data-tip="You can use this action input variable in the action itself."
+  data-for="variable-tooltip"
+/>
+<BBTooltip
+  id="variable-tooltip"
+  place="top"
+  type="dark"
+  effect="solid"
 />
 ```
 
@@ -895,4 +924,105 @@ const { data, loading, error } = useModelQuery({
   variables: { id: modelId },
   skip: !modelId,
 });
+```
+
+### createBlacklist
+
+This helper receives an array of white list types and based on that excludes those types from a standard array of allowed types. So the result is an array of unsupported types.
+
+This is the whole list of allowed types: 
+```
+[ 'AUTO_INCREMENT',
+  'BELONGS_TO',
+  'BOOLEAN',
+  'BOOLEAN_EXPRESSION',
+  'COUNT',
+  'DATE',
+  'DATE_EXPRESSION',
+  'DATE_TIME',
+  'DATE_TIME_EXPRESSION',
+  'DECIMAL',
+  'DECIMAL_EXPRESSION',
+  'EMAIL',
+  'EMAIL_ADDRESS',
+  'ENUM',
+  'FILE',
+  'FLOAT',
+  'GOOGLE_DOCUMENT',
+  'HAS_AND_BELONGS_TO_MANY',
+  'HAS_MANY',
+  'HAS_ONE',
+  'IBAN',
+  'IMAGE',
+  'INTEGER',
+  'INTEGER_EXPRESSION',
+  'LIST',
+  'LOGIN_TOKEN',
+  'MINUTES',
+  'MINUTES_EXPRESSION',
+  'MULTI_FILE',
+  'MULTI_IMAGE',
+  'PASSWORD',
+  'PDF',
+  'PERIODIC_COUNT',
+  'PHONE_NUMBER',
+  'PRICE',
+  'PRICE_EXPRESSION',
+  'RICH_TEXT',
+  'SERIAL',
+  'SIGNED_PDF',
+  'STRING',
+  'STRING_EXPRESSION',
+  'SUM',
+  'TEXT',
+  'TEXT_EXPRESSION',
+  'TIME',
+  'URL',
+  'ZIPCODE',
+}
+```
+Example of usage:
+
+```
+const unsupportedKinds = createBlacklist(['TEXT', 'URL', 'IBAN', 'STRING']);
+```
+
+### useModelIdSelector
+
+This helper searches through the parent component's tree for the closest component that uses a model, and returns its id. Helpers makes usage of global state. Does not require any input arguments.
+In material-ui-component-set this helper can be used like that:
+
+```
+const modelId = useModelIdSelector();
+```
+
+### useActionIdSelector
+
+When you want to retrieve id of the action that is used in the upper component tree, you can use this selector helper. Does not require any input arguments.
+In material-ui-component-set this helper can be used like that:
+
+```
+const actionId = useActionIdSelector();
+```
+
+### usePrefabSelector
+
+That helper uses the value of the global state. It checks the components' tree and returns the object with the name and id of the closest form where the component was dragged to if such was found.
+
+this function:
+```
+export const usePrefabSelector = (): { name: string; id: string } => {
+  return useSelector((state: State): { name: string; id: string } | null => {
+    const { components } = state.page;
+    const formId = state.page.beforeCreate.targetId;
+    const { prefabName: name, id } = components[formId];
+    return { name, id };
+  });
+};
+```
+
+In material-ui-component-set this helper can be used like that:
+
+```
+const selectedPrefab = usePrefabSelector();
 ```

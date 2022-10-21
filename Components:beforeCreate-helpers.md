@@ -825,6 +825,29 @@ Focussed:
 
 ![Text input helper active](https://raw.githubusercontent.com/bettyblocks/cli-wiki-images/master/before-create-helper-textinput-2.png)
 
+### circlequestion
+
+`CircleQuestion` is an Icon. Used to display an Icon in form of question mark. Can be used in combination with BBToltip component: If user hovers on it, the tooltip with the given text(data-tip) appears.
+Most important props:
+
+| Props | type | default | description
+| :--- | :--- | :--- | :---
+| color | `string` |  | Give the icon the color
+| data-tip | `string` | | The text that is displayed on icon hover
+| data-for | `string` | | Id of bind BBToltip
+| size | `"medium" \| "large"` | `"medium"` | Size of the icon
+
+Example:
+
+```jsx
+<CircleQuestion
+  color="grey500"
+  size="medium"
+  data-tip="You can use this action input variable in the action itself."
+  data-for="variable-tooltip"
+/>
+```
+
 ## helpers
 
 ### camelToSnakecase

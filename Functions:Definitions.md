@@ -872,7 +872,7 @@ An example of this is the [condition](https://github.com/bettyblocks/native-func
 ***
 ## Icons
 
-**Note:** _As of the 25th of October, 2022 we have changed the JSON schema requirement of the icon field from a string to an object._
+**Note:** _As of the 25th of October, 2022 we have changed the [JSON schema](https://github.com/bettyblocks/json-schema) requirement of the icon field from a string to an object._
 
 You can provide your action functions with an icon and color as follows:
 ```json

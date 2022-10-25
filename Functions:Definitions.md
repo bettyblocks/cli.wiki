@@ -686,7 +686,10 @@ An example of this is the [loop](https://github.com/bettyblocks/native-functions
   "description": "Loops through a given collection.",
   "label": "Loop",
   "category": "FLOW",
-  "icon": "LoopIcon",
+  "icon": {
+    "name": "LoopIcon",
+    "color": "Blue"
+  },
   "options": [
     {
       "meta": {
@@ -812,17 +815,22 @@ An example of this is the [condition](https://github.com/bettyblocks/native-func
 ***
 ## Icons
 
-These are the available icons that can be used in the function definition
+**Note:** _As of the 25th of October, 2022 we have changed the JSON schema requirement of the icon field from a string to an object._
 
-* AuthenticateIcon
-* ConditionIcon
-* CreateIcon
-* DeleteIcon
-* EmailIcon
-* FinishFlagIcon
-* HttpRequestIcon
-* LightningIcon
-* LogsIcon
-* LoopIcon
-* UpdateIcon
-* UploadIcon
+You can provide your action functions with an icon and color as follows:
+```json
+{
+  "name": "ActionsIcon",
+  "color": "Orange"
+}
+```
+The available icons can be found [here](https://bettyblocks-core-icons.netlify.app/?path=/story/icons-icons--all) and 
+the available colors are:
+* Yellow
+* Green
+* Pink
+* Orange
+* Purple
+* Blue
+* Teal
+* Grey

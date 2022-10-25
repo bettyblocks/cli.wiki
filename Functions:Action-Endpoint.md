@@ -99,7 +99,10 @@ In the function.json
   "description": "Description",
   "label": "HttpBin",
   "category": "Misc",
-  "icon": "CreateIcon",
+  "icon": {
+   "name": "PlusIcon",
+   "color": "Green"
+  },
   "options": [
     {
       "meta": {
@@ -156,7 +159,10 @@ In the function.json
   "description": "Render html template",
   "label": "Templater",
   "category": "Misc",
-  "icon": "CreateIcon",
+  "icon": {
+   "name": "PlusIcon",
+   "color": "Green"
+  },
   "options": [
     {
       "meta": {
@@ -248,7 +254,10 @@ in function.json
   "description": "Description",
   "label": "Redirecter",
   "category": "Misc",
-  "icon": "CreateIcon",
+  "icon": {
+   "name": "PlusIcon",
+   "color": "Green"
+  },
   "options": [
     {
       "meta": {

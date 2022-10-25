@@ -20,7 +20,10 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [],
     "yields": "NONE"
   }
@@ -52,7 +55,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "authenticationProfile",
@@ -89,7 +95,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "collection",
@@ -122,7 +131,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "record",
@@ -163,7 +175,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "anyValue",
@@ -195,7 +210,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "firstName",
@@ -228,7 +246,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "age",
@@ -261,7 +282,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "adult",
@@ -294,7 +318,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "info",
@@ -327,7 +354,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "language",
@@ -366,7 +396,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "model",
@@ -400,7 +433,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "selectedModel",
@@ -445,7 +481,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "headers",
@@ -479,7 +518,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "result",
@@ -519,7 +561,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "selectedModel",
@@ -570,7 +615,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "age",
@@ -607,7 +655,10 @@ For more information about the available options you can also check the [JSON Sc
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [
       {
         "name": "model",
@@ -653,7 +704,10 @@ We currently support three different values for this field, namely: NONE, ALL, P
     "label": "Example Function",
     "description": "Description",
     "category": "Misc",
-    "icon": "LightningIcon",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
     "options": [],
     "yields": "NONE"
   }
@@ -767,7 +821,10 @@ An example of this is the [condition](https://github.com/bettyblocks/native-func
     "label": "Example Function",    
     "description": "Description",
     "category": "Flow",
-    "icon": "ConditionIcon",
+    "icon": {
+     "name": "ConditionIcon",
+     "color": "Yellow"
+    },
     "paths": {
       "min": 1,
       "max": 1,

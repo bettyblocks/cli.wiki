@@ -16,7 +16,10 @@ Its function definition (`functions/say-hello/1.0/function.json`):
   "label": "Say Hello",
   "description": "Say Hello to the world",
   "category": "Misc",
-  "icon": "CreateIcon",
+  "icon": {
+   "name": "PlusIcon",
+   "color": "Green"
+  },
   "options": [
     {
       "meta": {
@@ -100,7 +103,10 @@ Its function definition:
   "label": "SAP Data",
   "description": "Fetch data from SAP",
   "category": "External",
-  "icon": "LightningIcon",
+  "icon": {
+   "name": "ActionsIcon",
+   "color": "Orange"
+  },
   "options": [
     {
       "meta": {

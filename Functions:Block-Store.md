@@ -28,7 +28,7 @@ This command will create a blocks folder in the root of your function project an
 ```
 
 ### functions
-A function block can contain multiple functions. The `functions` key inside the JSON file will accept an array of string values that should trace back to the function names and versions in your project. So if you have a folder structure like `functions/say-hello/1.0` you can use it as follows in your block:
+A function block can contain multiple functions. The `functions` key inside the JSON file will accept an array of string values that should trace back to the function names and versions in your project. If you have a folder structure like `functions/say-hello/1.0` you can use it as follows in your block:
 
 ```JSON
 {

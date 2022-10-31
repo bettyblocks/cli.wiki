@@ -55,5 +55,5 @@ $ bb blocks publish
 ◯   my-second-block
 ```
 
-After a successful publish you can view and manage your block [here](https://my.bettyblocks.com/block-store?filter=user&status=dev).
+After a successful publish you can view and manage your block [My Betty Blocks](https://my.bettyblocks.com/block-store?filter=user&status=dev).
 

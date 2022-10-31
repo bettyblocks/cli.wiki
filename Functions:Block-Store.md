@@ -38,6 +38,8 @@ A function block can contain multiple functions. The `functions` key inside the 
 }
 ```
 
+This will create a function block that contains two functions `Say Hello 1.0` and `Delete Many 1.0`.
+
 ### includes
 
 ### dependencies

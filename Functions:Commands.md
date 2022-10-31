@@ -1,13 +1,13 @@
 ## Getting started
 The `bb functions` namespace supports several commands.
 
-* [init](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-init) [identifier]    initialize functions project
-* [new](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-new) [function-name]  Initialize a new function
-* [validate](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-validate)             validate functions of current working directory
-* [publish](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-publish)              publish functions of current working directory
-* [autoversion](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-autoversion)   migrate existing projects to a project with versioning
-* [bump](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-bump)   bump the version of existing functions
-* [test](https://github.com/bettyblocks/cli/wiki/Functions:CLI#bb-functions-test)   test your application functions within an IsolatedVM ("ActionsJS lite") environment
+* [init](https://github.com/bettyblocks/cli/wiki/Functions:Commands#bb-functions-init) [identifier]    initialize functions project
+* [new](https://github.com/bettyblocks/cli/wiki/Functions:Commands#bb-functions-new) [function-name]  Initialize a new function
+* [validate](https://github.com/bettyblocks/cli/wiki/Functions:Commands#bb-functions-validate)             validate functions of current working directory
+* [publish](https://github.com/bettyblocks/cli/wiki/Functions:Commands#bb-functions-publish)              publish functions of current working directory
+* [autoversion](https://github.com/bettyblocks/cli/wiki/Functions:Commands#bb-functions-autoversion)   migrate existing projects to a project with versioning
+* [bump](https://github.com/bettyblocks/cli/wiki/Functions:Commands#bb-functions-bump)   bump the version of existing functions
+* [test](https://github.com/bettyblocks/cli/wiki/Functions:Commands#bb-functions-test)   test your application functions within an IsolatedVM ("ActionsJS lite") environment
 
 ***
 ### bb functions init

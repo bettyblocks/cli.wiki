@@ -34,7 +34,7 @@
     * [Icons](/bettyblocks/cli/wiki/Functions:Definitions#icons)  
   * [Implementation](/bettyblocks/cli/wiki/Functions:Implementations)
     * [Remote Data Sources](/bettyblocks/cli/wiki/Functions:Implementations#Remote-Data-Sources)
-  * [Helper functions](/bettyblocks/cli/wiki/Functions:Helper-Functions)
+  * [Helper Functions](/bettyblocks/cli/wiki/Functions:Helper-Functions)
     * [Logging](https://github.com/bettyblocks/cli/wiki/Functions:Logging)
     * [DataAPI](/bettyblocks/cli/wiki/Functions:DataAPI)
     * [HTTP](/bettyblocks/cli/wiki/Functions:HTTP)

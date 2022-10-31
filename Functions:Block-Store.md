@@ -43,7 +43,7 @@ This will create a function block that contains two functions `Say Hello 1.0` an
 ### includes
 
 ### dependencies
-If your function is using external dependencies you also need to include them in your block. For example, if you use `lodash` you do this as follows:
+If a function in your block is using external dependencies you also need to include them in your block. For example, if you use `lodash` you do this as follows:
 ```JSON
 {
   "dependencies": ["lodash"],

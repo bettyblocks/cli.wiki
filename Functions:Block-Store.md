@@ -47,8 +47,6 @@ This will create a function block that contains two functions `Say Hello 1.0` an
 ## Publishing blocks
 
 You can publish one or multiple blocks to the block store as follows: 
-
-Example:
 ```
 $ bb blocks publish
 

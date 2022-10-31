@@ -35,7 +35,7 @@
     * [bump](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-bump)
     * [test](/bettyblocks/cli/wiki/Functions:CLI#bb-functions-test)
   * [Definitions](/bettyblocks/cli/wiki/Functions:Definitions)
-    * function(/bettyblocks/cli/wiki/Functions:Definitions#function) 
+    * [Function](/bettyblocks/cli/wiki/Functions:Definitions#function) 
   * [Implementation](/bettyblocks/cli/wiki/Functions:Implementations)
     * [Remote Data Sources](/bettyblocks/cli/wiki/Functions:Implementations#Remote-Data-Sources)
   * [Helper functions](/bettyblocks/cli/wiki/Functions:Helper-Functions)

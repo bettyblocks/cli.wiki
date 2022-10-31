@@ -17,5 +17,28 @@ $ bb blocks new my-first-block
 blocks/my-first-block.json created
 ```
 
-This command will create a blocks folder in the root of your function project and inside that folder there will be a JSON file named by the given identifier.
+This command will create a blocks folder in the root of your function project and inside that folder there will be a JSON file named by the given identifier. The JSON file will have the following structure:
+
+```JSON
+{
+  "dependencies": [],
+  "functions": [],
+  "includes": []
+}
+```
+
+### functions
+A function block can contain multiple functions. The `functions` key inside the JSON file will accept an array of string values that should trace back to the function names and versions in your project. So if you have a folder structure like `functions/say-hello/1.0` you can use it as follows in your block:
+
+```JSON
+{
+  "dependencies": [],
+  "functions": ["sayHello 1.0", "deleteMany 1.4"],
+  "includes": []
+}
+```
+
+### includes
+
+### dependencies
 

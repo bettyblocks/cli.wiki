@@ -26,7 +26,7 @@
   * [FAQ](https://github.com/bettyblocks/cli/wiki/Components:FAQ)
   * [Types](https://github.com/bettyblocks/cli/wiki/Components:Types)
 * [Action Functions](/bettyblocks/cli/wiki/Functions)
-  * [CLI commands](/bettyblocks/cli/wiki/Functions:CLI)
+  * [Commands](/bettyblocks/cli/wiki/Functions:CLI)
   * [Definitions](/bettyblocks/cli/wiki/Functions:Definitions)
     * [Function](/bettyblocks/cli/wiki/Functions:Definitions#function)
     * [Options](/bettyblocks/cli/wiki/Functions:Definitions#options) 

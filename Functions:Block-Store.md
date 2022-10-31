@@ -44,3 +44,18 @@ This will create a function block that contains two functions `Say Hello 1.0` an
 
 ### dependencies
 
+## Publishing blocks
+
+You can publish one or multiple blocks to the block store as follows: 
+
+Example:
+```
+$ bb blocks publish
+
+? Which blocks do you want to publish? ›
+◯   my-first-block
+◯   my-second-block
+```
+
+After a successful publish you can view and manage your block [here](https://my.bettyblocks.com/block-store?filter=user&status=dev).
+

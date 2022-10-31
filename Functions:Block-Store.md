@@ -12,10 +12,10 @@ New blocks can be initialized with:
 
 Example:
 ```
-$ bb blocs new my-first-block
+$ bb blocks new my-first-block
 
 blocks/my-first-block.json created
 ```
 
-This command will create a blocks folder in your function project and inside that folder there will be a JSON file named by the given identifier.
+This command will create a blocks folder in the root of your function project and inside that folder, there will be a JSON file named by the given identifier.
 

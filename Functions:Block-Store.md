@@ -75,3 +75,13 @@ $ bb blocks publish
 
 After a successful publish you can view and manage your blocks in [My Betty Blocks](https://my.bettyblocks.com/block-store?filter=user&status=dev).
 
+### Dev blocks versus Released blocks
+
+Keep in mind that publishing a block with the CLI does not immediately make it available for other builders.
+
+Published block functions have the following states:
+
+1. `Dev` - The block is in the Block Store but cannot be shared with others (or installed) yet
+2. `Released` - The block has been released and will be available for installation based on the (install) permissions.
+
+After installing a function block the functions will be visible in the palette of the Actions IDE.

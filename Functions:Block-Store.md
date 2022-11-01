@@ -82,6 +82,6 @@ Keep in mind that publishing a block with the CLI does **not** immediately make 
 Published block functions have the following states:
 
 1. `Dev` - The block is in the Block Store but it cannot be shared with others yet.
-2. `Released` - The block has been released and will be available for installation based on the (install) permissions of the block.
+2. `Released` - The block has been released and will be available for installation based on the permissions of the block.
 
 After installing a function block the functions will be visible in the palette of the Actions IDE for the builder to use.

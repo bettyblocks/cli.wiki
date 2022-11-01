@@ -4,7 +4,7 @@ Via the Block Store, you can share action functions between organizations and ap
 
 ## Introduction
 
-It often happens that you want to share action functions with other builders. This can be done by sharing action functions via the Block Store. You can publish function blocks from your functions project. [Click here](https://github.com/bettyblocks/cli/wiki/Functions:Commands) for more information about initializing a new function project.
+It often happens that you want to share action functions with other builders or even another application of your own. This can be done by sharing action functions via the Block Store. You can publish function blocks from your functions project. [Click here](https://github.com/bettyblocks/cli/wiki/Functions:Commands) for more information about initializing a new function project.
 
 ## Initialize a new block
 New blocks can be initialized with:
@@ -17,7 +17,7 @@ $ bb blocks new my-first-block
 blocks/my-first-block.json created
 ```
 
-This command will create a blocks folder in the root of your function project and inside that folder there will be a JSON file named by the given identifier. The JSON file will have the following structure:
+This command will create a `blocks` folder in the root of your functions project and inside that folder there will be a JSON file named by the given identifier. The JSON file will have the following structure:
 
 ```JSON
 {
@@ -41,12 +41,12 @@ A function block can contain multiple functions. The `functions` key inside the 
 This will create a function block that contains two functions `Say Hello 1.0` and `Delete Many 1.0`.
 
 ### includes
-It is also possible to include other files or folders outside your function. If you use a function that is declared in another file/folder you can use the `includes` to add them to your block.
+It is also possible to include other files or folders outside your function directory. If you use a function that is declared in another file/folder you can use the `includes` to add them to your block.
 ```JSON
 {
   "dependencies": ["lodash"],
   "functions": ["sayHello 1.0", "deleteMany 1.4"],
-  "includes": ["./utils"]
+  "includes": ["./utils", "./helpers/parse-name.js"]
 }
 ```
 
@@ -59,6 +59,8 @@ If a function in your block is using external dependencies you also need to incl
   "includes": []
 }
 ```
+
+Please note that the version of the dependency is **not** included as the CLI will use the version specified in the `package.json` file.
 
 ## Publishing blocks
 

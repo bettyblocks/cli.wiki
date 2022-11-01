@@ -41,6 +41,14 @@ A function block can contain multiple functions. The `functions` key inside the 
 This will create a function block that contains two functions `Say Hello 1.0` and `Delete Many 1.0`.
 
 ### includes
+It is also possible to include other files outside your function. If you use a function that is declared in another file you can use the `includes` to add them to your block.
+```JSON
+{
+  "dependencies": ["lodash"],
+  "functions": ["sayHello 1.0", "deleteMany 1.4"],
+  "includes": ["./utils"]
+}
+```
 
 ### dependencies
 If a function in your block is using external dependencies you also need to include them in your block. For example, if you use `lodash` you do this as follows:

@@ -39,6 +39,7 @@
     * [DataAPI](/bettyblocks/cli/wiki/Functions:DataAPI)
     * [HTTP](/bettyblocks/cli/wiki/Functions:HTTP)
     * [Storing files](/bettyblocks/cli/wiki/Functions:storeFile)
+  * [Block Store](/bettyblocks/cli/wiki/Functions:Block-Store)
   * [Packages](/bettyblocks/cli/wiki/Functions:Packages)
   * [Action Endpoint](https://github.com/bettyblocks/cli/wiki/Functions:Action-Endpoint)
   * [Frequently Asked Questions](/bettyblocks/cli/wiki/Functions:FAQ)

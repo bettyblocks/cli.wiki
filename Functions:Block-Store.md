@@ -73,7 +73,7 @@ $ bb blocks publish
 ◯   my-second-block
 ```
 
-Please note that you can switch between blocks using the ↑ and ↓ arrow keys and in order to select, you can use either the spacebar or the ← and → arrow keys to (de)select a block.
+Please note that you can switch between blocks using the ↑ and ↓ arrow keys and you can use either the spacebar or the ← and → arrow keys to (de)select a block.
 
 After a successful publish you can view and manage your blocks in [My Betty Blocks](https://my.bettyblocks.com/block-store?filter=user&status=dev).
 

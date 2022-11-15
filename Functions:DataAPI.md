@@ -4,6 +4,8 @@ In order to work with application data in functions, the runtime exposes the `gq
 All of the queries available in the DataAPI are available with the gql helper. 
 Next to this, we also supported mutations to create, update and delete data. 
 
+For more info/details on [DataAPI Mutations](/bettyblocks/cli/wiki/Functions:DataAPI:Mutations)
+
 Couple of examples:
 
 *** 

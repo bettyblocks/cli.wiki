@@ -185,7 +185,7 @@ mutation {
 ​
 const { data, errors } = await gql(mutation, {
   input: {
-    webUsers: { \_add: [{ id: 5 }] },
+    webUsers: { _add: [{ id: 5 }] },
   }
 })
 ```
@@ -198,7 +198,7 @@ Here are some examples:
 ​
 #### Creating a WebUser with roles
 ​
-When creating a record you should use the "\_add" operation:
+When creating a record you should use the "_add" operation:
 ​
 ```javascript
 const mutation = `
@@ -212,7 +212,7 @@ mutation {
 const { data, errors } = await gql(mutation, { id: 1, input: {
   firstName: "Betty",
   ...
-  roles: {\_add: [{id: 1}, {id: 2}, {id: 3}]},
+  roles: {_add: [{id: 1}, {id: 2}, {id: 3}]},
 }})
 ```
 ​
@@ -230,7 +230,7 @@ mutation {
 `
 ​
 const { data, errors } = await gql(mutation, { id: 1, input: {
-  roles: {\_add: [{id: 1}, {id: 2}, {id: 3}]},
+  roles: {_add: [{id: 1}, {id: 2}, {id: 3}]},
 }})
 ```
 ​
@@ -238,7 +238,7 @@ The user is now associated with the roles with ids 1, 2 and 3.
 ​
 ```javascript
 const { data, errors } = await gql(mutation, { id: 1, input: {
-  roles: {\_remove: [{id: 2}, {id: 3}]},
+  roles: {_remove: [{id: 2}, {id: 3}]},
 }})
 ```
 ​
@@ -246,7 +246,7 @@ The association with roles 2 and 3 are removed. That means the user is only asso
 ​
 ```javascript
 const { data, errors } = await gql(mutation, { id: 1, input: {
-  roles: {\_replace: [{id: 3}, {id: 4}]},
+  roles: {_replace: [{id: 3}, {id: 4}]},
 }})
 ```
 ​
@@ -254,7 +254,7 @@ All existing roles on the user were removed, and the user is now associated with
 ​
 #### Deprecated!
 ​
-Below is an example of the old syntax for updating has and belongs to many relationships. It works the same way as the "\_replace" method of the current API. This method will be removed in the future, so we strongly recommend you not to use it.
+Below is an example of the old syntax for updating has and belongs to many relationships. It works the same way as the "_replace" method of the current API. This method will be removed in the future, so we strongly recommend you not to use it.
 ​
 ```javascript
 const { data, errors } = await gql(mutation, { id: 1, input: {
@@ -287,4 +287,3 @@ const { data: {generateJwt: { jwtToken }} } = await gql(mutation, {
 const payload = JSON.parse(atob(jwtToken.split('.')[1]))
 ​
 console.log(payload.custom_fields) // { some: ["extra", "fields"] }
-```

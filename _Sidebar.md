@@ -37,6 +37,7 @@
   * [Helper Functions](/bettyblocks/cli/wiki/Functions:Helper-Functions)
     * [Logging](https://github.com/bettyblocks/cli/wiki/Functions:Logging)
     * [DataAPI](/bettyblocks/cli/wiki/Functions:DataAPI)
+      * [DataAPI Mutations](/bettyblocks/cli/wiki/Functions:DataAPI:Mutations)
     * [HTTP](/bettyblocks/cli/wiki/Functions:HTTP)
     * [Storing files](/bettyblocks/cli/wiki/Functions:storeFile)
   * [Block Store](/bettyblocks/cli/wiki/Functions:Block-Store)

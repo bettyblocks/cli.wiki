@@ -1,4 +1,4 @@
-# SQL
+# SQL [BETA]
 With the **sql** helper, pro-coders can connect with an external database and execute raw SQL.
 
 The **sql** helper accepts the following arguments:

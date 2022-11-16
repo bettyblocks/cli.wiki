@@ -19,7 +19,7 @@ interface Options {
   timeout?: number; // default 20s
 }
 
-const result = await queryMsSQL(credentials: DBCredentials, options: Options);
+const result = await sql(credentials: DBCredentials, options: Options);
 ```
 
 This helper makes use of [KnexJS](https://knexjs.org/). We accept the following database libraries:

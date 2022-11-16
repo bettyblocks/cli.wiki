@@ -32,3 +32,5 @@ interface MailDetails {
 const smtp = async (credentials: SMTPCredentials, mailDetails: MailDetails): Promise<SMTPPool.SentMessageInfo | Error>
 ```
 
+The helper function uses [nodemailer](https://nodemailer.com/), see [SMTP transport: Nodemailer](https://nodemailer.com/smtp/) for documentation on the SMTPCredentials.
+

@@ -1,4 +1,4 @@
-## generateDocx
+## Generate Docx
 
 With the **generateDocx** helper you can generate docx files. This helper uses the [docxtemplater package](https://www.npmjs.com/package/docxtemplater).
 

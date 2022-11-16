@@ -34,3 +34,49 @@ const smtp = async (credentials: SMTPCredentials, mailDetails: MailDetails): Pro
 
 The helper function uses [nodemailer](https://nodemailer.com/), see [SMTP transport: Nodemailer](https://nodemailer.com/smtp/) for documentation on the SMTPCredentials.
 
+Function example:
+```js
+const sendMail = async ({
+  host,
+  port,
+  username,
+  password,
+  from,
+  replyTo,
+  to,
+  cc,
+  bcc,
+  subject,
+  body,
+}) => {
+  const result = await smtp(
+    {
+      host,
+      port,
+      username,
+      password,
+      requireTLS: true
+    },
+    {
+      sender: {
+        from,
+        replyTo,
+      },
+      recipient: {
+        to,
+        cc,
+        bcc,
+      },
+      subject,
+      body,
+    }
+  );
+
+  return { result };
+};
+
+export default sendMail;
+```
+
+If you want to use a name in the from, to, cc, and bcc fields you can add it using "John Doe" <john.doe@email.com>
+

@@ -17,3 +17,6 @@ To still enable some of these functionalities, the runtime ships with a few glob
 
 ## SQL
 * [SQL](https://github.com/bettyblocks/cli/wiki/Functions:SQL) Send raw SQL queries to external databases
+
+## Generate Docx files
+* [generateDocx](https://github.com/bettyblocks/cli/wiki/Functions:generateDocx) Generate Docx files based on a template

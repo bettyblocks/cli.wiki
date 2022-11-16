@@ -1,6 +1,8 @@
 ## SQL
 With the **sql** helper, pro-coders can connect with an external database and execute raw SQL.
 
+> WARNING: Please be aware that using this helper function requires extra CAUTION in terms of the security and integrity of your database. Take the necessary safety measures to avoid threats like SQL injection or unwanted table or records deletions. Use at own risk.
+
 The **sql** helper accepts the following arguments:
 ```ts
 interface DBCredentials {

@@ -29,22 +29,6 @@ interface MailDetails {
   body: string;
 }
 
-const smtp = async (
-  {
-    host,
-    port,
-    username,
-    password,
-    secure = false,
-    ignoreTLS = false,
-    requireTLS,
-  }: SMTPCredentials,
-  {
-    sender: { from, replyTo },
-    recipient: { to, cc, bcc },
-    subject,
-    body,
-  }: MailDetails
-): Promise<SMTPPool.SentMessageInfo | Error>
+const smtp = async (credentials: SMTPCredentials, mailDetails: MailDetails): Promise<SMTPPool.SentMessageInfo | Error>
 ```
 

@@ -40,6 +40,7 @@
       * [DataAPI Mutations](/bettyblocks/cli/wiki/Functions:DataAPI:Mutations)
     * [HTTP](/bettyblocks/cli/wiki/Functions:HTTP)
     * [Storing files](/bettyblocks/cli/wiki/Functions:storeFile)
+    * [SQL](/bettyblocks/cli/wiki/Functions:SQL)
   * [Block Store](/bettyblocks/cli/wiki/Functions:Block-Store)
   * [Packages](/bettyblocks/cli/wiki/Functions:Packages)
   * [Action Endpoint](https://github.com/bettyblocks/cli/wiki/Functions:Action-Endpoint)

@@ -27,6 +27,10 @@ interface Options {
   };
   subject: string;
   body: string;
+  attachments?: {
+    filename: string;
+    path: string;
+  }[];
 }
 
 const smtp = async (credentials: Credentials, mailDetails: Options): Promise<SMTPPool.SentMessageInfo | Error>
@@ -69,6 +73,12 @@ const sendMail = async ({
       },
       subject,
       body,
+      attachments: [
+        {
+          filename: 'The name and extension for the file',
+          path: 'Path to the file',
+        },
+      ]
     }
   );
 

@@ -15,7 +15,7 @@ interface Credentials {
   requireTLS: boolean;
 }
 
-interface MailOptions {
+interface Options {
   sender: {
     from: string;
     replyTo?: string;
@@ -29,7 +29,7 @@ interface MailOptions {
   body: string;
 }
 
-const smtp = async (credentials: Credentials, mailDetails: MailOptions): Promise<SMTPPool.SentMessageInfo | Error>
+const smtp = async (credentials: Credentials, mailDetails: Options): Promise<SMTPPool.SentMessageInfo | Error>
 ```
 
 The helper function uses [nodemailer](https://nodemailer.com/), see [SMTP transport: Nodemailer](https://nodemailer.com/smtp/) for documentation on the SMTPCredentials.

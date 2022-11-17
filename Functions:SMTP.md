@@ -76,7 +76,7 @@ const sendMail = async ({
       attachments: [
         {
           filename: 'The name and extension for the file',
-          path: 'Path to the file',
+          path: 'Url of the file',
         },
       ]
     }

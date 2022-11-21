@@ -81,7 +81,7 @@ Commands:
 ```
 
 * To get started with `components` visit this [link](https://github.com/bettyblocks/cli/wiki/Components:Home)
-* To get started with `functions` visit this [link](https://github.com/bettyblocks/cli/wiki/Functions)
+* To get started with `functions` visit this [link](https://github.com/bettyblocks/cli/wiki/Functions:Commands)
 
 ### Note!
 The ApplicationFunctions use the same `bb functions` namespace that CustomFunctions use.

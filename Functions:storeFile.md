@@ -32,7 +32,8 @@ const uploadFile = async ({
   headers,
 }) => {
   const reference = await storeFile(modelName, propertyName, url, {
-    headers: [{
+    headers: [
+      {
         key: 'X-Auth-Token',
         value: 'token',
       },

@@ -11,13 +11,16 @@ const storeFile = async (
     fileBuffer: ArrayBuffer;
     fileName: string;
   }
+  options?: {
+    headers: { [key: string]: string };
+  }
 ): Promise<string>
 ```
 
 ### From URL
 To store files from a URL this helper downloads the file, generates a file reference, uploads the file to the asset store and finally returns the file reference. You can assign the returned file reference to a file or image property in a create or update.
 
-The `storeFile` helper expects three string arguments: the model name, the property name you want to upload a file for (this should be a file or image property) and the url of the file you want to store. It returns a promise which, once resolved, results in the file reference as a string.
+The `storeFile` helper expects three string arguments: the model name, the property name you want to upload a file for (this should be a file or image property) and the url of the file you want to store. It returns a promise which, once resolved, results in the file reference as a string. You can enter a fourth optional argument to pass headers which is an array of key value pairs (Where key is the name of the header and the value is the actual value itself.)
 
 Example:
 
@@ -26,8 +29,15 @@ const uploadFile = async ({
   model: { name: modelName },
   propertyName,
   url,
+  headers,
 }) => {
-  const reference = await storeFile(modelName, propertyName, url);
+  const reference = await storeFile(modelName, propertyName, url, {
+    headers: [{
+        key: 'X-Auth-Token',
+        value: 'token',
+      },
+    ]
+  });
 
   return {
     reference,

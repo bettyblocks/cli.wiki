@@ -49,3 +49,20 @@ Besides storing files using a URL this helper can also be used to store files us
   fileName: string;
 }
 ```
+
+Example:
+
+```javascript
+const file = await fetch(url);
+const fileRef = await storeFile(
+  "Import",
+  "file",
+  {
+    contentType: "text/csv",
+    extension: "csv",
+    fileBuffer: file.blob().buffer,
+    fileName: "Employee",
+  },
+  { headers: {} }
+);
+```

@@ -11,7 +11,9 @@ const response = await fetch('https://example.com');
 const text = await response.text();
 ```
 
-### fetch
+### Form data
+To send form data with the fetch helper, the fetch helper accepts a third optional argument.
+
 Example:
 ```javascript
 const response = await fetch('https://example.com');

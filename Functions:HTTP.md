@@ -16,7 +16,7 @@ To send form data with the fetch helper, the fetch helper accepts an optional ar
 
 Example:
 ```javascript
-const response = await fetch(fileURL);
+const response = await fetch('https://example.com/file.pdf');
 
 const blob = await response.blob();
 

@@ -10,3 +10,11 @@ Example:
 const response = await fetch('https://example.com');
 const text = await response.text();
 ```
+
+***
+### fetch
+Example:
+```javascript
+const response = await fetch('https://example.com');
+const text = await response.text();
+```

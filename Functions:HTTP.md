@@ -12,7 +12,7 @@ const text = await response.text();
 ```
 
 ### Form data
-To send form data with the fetch helper, the fetch helper accepts an optional argument. This value has to be an ArrayBuffer which the fetch helper will parse to an actual file.
+To send form data with the fetch helper, the fetch helper accepts an optional argument. To send a file in the form data the value has to be an [ArrayBuffer] and there should be passed a type property with value [buffer]. If this structure is being received by the fetch helper, it will parse it to an actual file.
 
 Example:
 ```javascript

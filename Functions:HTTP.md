@@ -16,6 +16,20 @@ To send form data with the fetch helper, the fetch helper accepts an optional ar
 
 Example:
 ```javascript
-const response = await fetch('https://example.com');
-const text = await response.text();
+const response = await fetch(fileURL);
+
+const blob = await response.blob();
+
+const buffer = blob.buffer;
+
+const request = {
+  method: 'POST',
+  headers: { 'X-Auth-Token': authToken },
+  formData: [
+    { key: 'text', value: 'Example text' },
+    { key: 'secondFile', type: 'buffer', value: buffer },
+  ],
+};
+
+const response = await fetch('https://example.com', request);
 ```

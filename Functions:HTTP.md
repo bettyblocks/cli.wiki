@@ -24,7 +24,7 @@ const buffer = blob.buffer;
 
 const request = {
   method: 'POST',
-  headers: { 'X-Auth-Token': authToken },
+  headers: { 'X-Auth-Token': 'testKey' },
   formData: [
     { key: 'text', value: 'Example text' },
     { key: 'secondFile', type: 'buffer', value: buffer },

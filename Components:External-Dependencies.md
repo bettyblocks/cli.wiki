@@ -28,7 +28,7 @@ We will pass the dependencies to the component before it is rendering.
 In the meantime we will generate a javascript bundle with your extra dependencies next to the bundle for the default component set.
 
 ### How?
-Make sure you use the updated CLI version, 25.58.1 or newer.
+Make sure you use the updated CLI version, 25.58.4 or newer.
 Add the field `dependencies` to the component structure.
 This field consists of a list of dependencies, so you can add multiple.
 A dependency consists of three fields: `label`, `package`, `imports`.

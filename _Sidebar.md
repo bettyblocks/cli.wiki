@@ -16,6 +16,7 @@
     * [Style names & overwrites](https://github.com/bettyblocks/cli/wiki/Components:Style-names-&-overwrites)
   * [Components](https://github.com/bettyblocks/cli/wiki/Components:Components)
     * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Components:Component-Helpers)
+    * [External Dependencies](https://github.com/bettyblocks/cli/wiki/Components:External-Dependencies)
   * [Component Interactions](https://github.com/bettyblocks/cli/wiki/Components:Component-Interactions)
   * [Conventions](https://github.com/bettyblocks/cli/wiki/Components:Conventions)
   * [Tutorials](https://github.com/bettyblocks/cli/wiki/Components:Tutorials)

@@ -140,6 +140,44 @@ For more information about the available options you can also check the [JSON Sc
         "name": "record",
         "label": "Record",
         "meta": {
+          "type": "Record"
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({
+    selectedRecord: {
+      data: { id },
+    }
+}) => {}
+
+  export default exampleFunction;
+  ```
+</details>
+
+<details>
+  <summary>Example: Record with additional model data </summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
+    "options": [
+      {
+        "name": "record",
+        "label": "Record",
+        "meta": {
           "type": "Record",
           "additional": {
             "model": [

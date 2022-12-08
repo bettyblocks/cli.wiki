@@ -123,6 +123,47 @@ For more information about the available options you can also check the [JSON Sc
 </details>
 
 <details>
+  <summary>Example: Collection with additional model data</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
+    "options": [
+      {
+        "name": "collection",
+        "label": "Collection",
+        "meta": {
+          "type": "Collection",
+          "additional": {
+            "model": [
+              "name", { "properties": ["kind"] }
+            ]
+          },
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({ collection: { data: collection, model: { name, properties } }) => {
+    // e.g.: collection === [{id: 1, name: "John Doe"}, {id: 2, name: "Jane Doe"}]
+  }
+
+  export default exampleFunction;
+  ```
+</details>
+
+<details>
   <summary>Example: Record</summary>
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:
@@ -181,7 +222,7 @@ For more information about the available options you can also check the [JSON Sc
           "type": "Record",
           "additional": {
             "model": [
-              "name"
+              "name", { "properties": ["kind"] }
             ]
           },
         }
@@ -196,7 +237,7 @@ For more information about the available options you can also check the [JSON Sc
   const exampleFunction = async ({
     selectedRecord: {
       data: { id },
-      model: { name: modelName },
+      model: { name: modelName, properties },
     }
 }) => {}
 

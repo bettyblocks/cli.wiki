@@ -67,12 +67,12 @@ Where we will take care of the dependencies.
 An example which will use the package mentioned above.
 
 ```
-
 	const { Recharts } = dependencies;
-
+        ....
+        const { BarChart, Bar } = Recharts;
 ```
 
-You can decide to directly destructure the used components from the passed dependencies property like this:
+You can also decide to directly destructure the used components from the passed dependencies property like this:
 
 ```
 const {

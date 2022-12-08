@@ -39,6 +39,8 @@ The `package` should be properly formatted. It should have the format:
 ```
 registry:package-name@version
 ```
+For now, we only allow `npm` as registry.
+
 `Imports` is to define which components are used from the package. For now, we will only allow `["*"]`. This means the whole module is imported.
 
 **An example**

@@ -25,7 +25,7 @@ This example configures a heading Prefab containing a single `Heading` Component
 (function Prefab() {
   return {
     name: "Hello World",
-    icon: "HEADING_ICON",
+    icon: "TitleIcon",
     category: "CONTENT",
     structure: [
       {

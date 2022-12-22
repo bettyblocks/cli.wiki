@@ -298,7 +298,8 @@ For more information about the available options you can also check the [JSON Sc
         "name": "firstName",
         "label": "Firstname",
         "meta": {
-          "type": "Text"
+          "type": "Text",
+          "default": "John" // This is an optional value
         }
       }
     ],
@@ -334,7 +335,8 @@ For more information about the available options you can also check the [JSON Sc
         "name": "age",
         "label": "Age",
         "meta": {
-          "type": "Number"
+          "type": "Number",
+          "default": 18 // This is an optional value
         }
       }
     ],
@@ -370,7 +372,8 @@ For more information about the available options you can also check the [JSON Sc
         "name": "adult",
         "label": "Adult",
         "meta": {
-          "type": "Boolean"
+          "type": "Boolean",
+          "default": true // This is an optional value
         }
       }
     ],

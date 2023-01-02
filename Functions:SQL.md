@@ -11,6 +11,9 @@ interface DBCredentials {
   user: string;
   password: string;
   database: string;
+  options?: {
+    encrypt?: boolean;
+  }
 }
 
 interface Options {

@@ -14,6 +14,7 @@
     * [beforeCreate helpers](https://github.com/bettyblocks/cli/wiki/Components:beforecreate-helpers)
     * [Additional entities](https://github.com/bettyblocks/cli/wiki/Components:Additional-entities)
     * [Style names & overwrites](https://github.com/bettyblocks/cli/wiki/Components:Style-names-&-overwrites)
+    * [[wip] Reconfigure](https://github.com/bettyblocks/cli/wiki/%5Bwip%5D-Reconfigure)
   * [Components](https://github.com/bettyblocks/cli/wiki/Components:Components)
     * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Components:Component-Helpers)
     * [External Dependencies](https://github.com/bettyblocks/cli/wiki/Components:External-Dependencies)

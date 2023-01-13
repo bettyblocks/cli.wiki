@@ -41,7 +41,7 @@ First make sure that `addChild` is imported from the `@betty-blocks/component-sd
   import { addChild } from '@betty-blocks/component-sdk';
 ```
 
-And add the option like this:
+Then add the option like this:
 
 ```js
   addChild: addChild('Add Column', {
@@ -110,7 +110,7 @@ First make sure that `reconfigure` is imported from the `@betty-blocks/component
   import { reconfigure } from '@betty-blocks/component-sdk';
 ```
 
-And add the option like this:
+Then add the option like this:
 
 ```js
   reconfigure: reconfigure('Reconfigure', {

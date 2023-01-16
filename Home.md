@@ -7,10 +7,9 @@ This CLI lets you develop Page Builder Components & Interactions and Action Func
 ## Different features of the CLI
 
 With this CLI you can create different types of elements for the Betty Blocks platform.
-* Page Builder Components
-* Action Functions
+* [Page Builder Components](/bettyblocks/cli/wiki/Components:Home)
+* [Action Functions](/bettyblocks/cli/wiki/Functions:Commands)
 
-***
 ## Getting started
 
 ### Prerequisites

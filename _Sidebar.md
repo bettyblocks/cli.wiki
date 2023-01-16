@@ -3,7 +3,7 @@
 * [Getting started](https://github.com/bettyblocks/cli/wiki/Home)
 * [Page Builder Components](https://github.com/bettyblocks/cli/wiki/Components:Home)
   * [Usage](https://github.com/bettyblocks/cli/wiki/Components:Usage)
-  * [Betty Blocks Component System](https://github.com/bettyblocks/cli/wiki/Components:Component-System)
+  * [System](https://github.com/bettyblocks/cli/wiki/Components:Component-System)
   * [Basic Component](https://github.com/bettyblocks/cli/wiki/Components:Core-Concepts)
   * [Typescript Prefabs (Experimental)](https://github.com/bettyblocks/cli/wiki/Components:Prefabs-(Experimental))
   * [Prefabs](https://github.com/bettyblocks/cli/wiki/Components:Prefabs)

@@ -4,6 +4,12 @@ Welcome to the GitHub repository for the Betty Blocks command-line interface (CL
 
 This CLI lets you develop Page Builder Components & Interactions and Action Functions, for Betty Blocks, a no-code platform for business users. Not using Betty Blocks yet? Find out more at [https://www.bettyblocks.com](https://www.bettyblocks.com).
 
+## Different features of the CLI
+
+With this CLI you can create different types of elements for the Betty Blocks platform.
+* Page Builder Components
+* Action Functions
+
 ***
 ## Getting started
 

@@ -45,7 +45,7 @@
     * [SQL](/bettyblocks/cli/wiki/Functions:SQL)
     * [Generate Docx](/bettyblocks/cli/wiki/Functions:generateDocx)
     * [SMTP](/bettyblocks/cli/wiki/Functions:SMTP)
-  * [Block Store](/bettyblocks/cli/wiki/Functions:Block-Store)
+  * [Push Function to Block Store](/bettyblocks/cli/wiki/Functions:Block-Store)
   * [Packages](/bettyblocks/cli/wiki/Functions:Packages)
   * [Action Endpoint](https://github.com/bettyblocks/cli/wiki/Functions:Action-Endpoint)
   * [Frequently Asked Questions](/bettyblocks/cli/wiki/Functions:FAQ)

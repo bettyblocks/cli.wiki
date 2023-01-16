@@ -1,5 +1,5 @@
 The system consists of different data structures: 
-* [Component](https://github.com/bettyblocks/cli/wiki/Components:Components). 
+* [Component](https://github.com/bettyblocks/cli/wiki/Components:Components)
 * Prefab Structure
 * Prefab Reference
 * [Prefabs](https://github.com/bettyblocks/cli/wiki/Components:Prefabs)

@@ -42,7 +42,7 @@
     * [Generate Docx](/bettyblocks/cli/wiki/Functions:generateDocx)
     * [HTTP](/bettyblocks/cli/wiki/Functions:HTTP)
     * [Logging](https://github.com/bettyblocks/cli/wiki/Functions:Logging)
-    * [Run Action](/bettyblocks/cli/wiki/Functions:runAction)
+    * [Running actions](/bettyblocks/cli/wiki/Functions:runAction)
     * [SMTP](/bettyblocks/cli/wiki/Functions:SMTP)
     * [SQL](/bettyblocks/cli/wiki/Functions:SQL)
     * [Storing files](/bettyblocks/cli/wiki/Functions:storeFile)

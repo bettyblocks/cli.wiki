@@ -774,6 +774,7 @@ For more information about the available options you can also check the [JSON Sc
 
 <details>
   <summary>Example: Inherit</summary>
+  Inherit will dynamically set the output type based on the result value of an action. 
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
@@ -815,7 +816,7 @@ For more information about the available options you can also check the [JSON Sc
   const exampleFunction = async ({selectedModel}) => {
 
     return {
-      result: "Hello World!"
+      result: await runAction({ id, input }),
     }
   }
 

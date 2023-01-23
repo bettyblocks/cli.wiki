@@ -534,8 +534,8 @@ For more information about the available options you can also check the [JSON Sc
 
   `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
-  const exampleFunction = async ({model}) => {
-    // e.g.: model === {name: "User"}
+  const exampleFunction = async ({ model }) => {
+    // e.g.: model === "44af8404efab43d8b825529a4a92aa24"
   }
 
   export default exampleFunction;

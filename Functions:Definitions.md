@@ -580,7 +580,7 @@ For more information about the available options you can also check the [JSON Sc
   `cli-wiki/functions/exampleFunction/1.0/index.js`:
   ```javascript
   const exampleFunction = async ({selectedModel, propertyMapping}) => {
-    // e.g.: selectedModel === {name: "User"}
+    // e.g.: selectedModel === "44af8404efab43d8b825529a4a92aa24"
     // e.g.: propertyMapping === [{key: {name: "firstName"}, value: "Betty"}]
   }
 
@@ -625,6 +625,54 @@ For more information about the available options you can also check the [JSON Sc
 
   export default exampleFunction;
   ```
+</details>
+
+<details>
+  <summary>Example: InputVariableMap</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
+    "options": [
+      {
+        "name": "action",
+        "label": "Action",
+        "meta": {
+          "type": "Action"
+        }
+      },
+      {
+        "name": "input",
+        "label": "Input Variables",
+        "meta": {
+          "type": "InputVariableMap",
+          "action": "action"
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({action, input}) => {
+    // e.g.: action === "44af8404efab43d8b825529a4a92aa24"
+    // e.g.: input === [{key: {name: "firstName"}, value: "Betty"}]
+  }
+
+  export default exampleFunction;
+  ```
+
+  Note: The InputVariableMap requires you to set an "action" key, where the value refers to
+  an Action option. In this case, the "action" in the "InputVariableMap" option refers to the "Action" option named "action".
 </details>
 
 ### Output

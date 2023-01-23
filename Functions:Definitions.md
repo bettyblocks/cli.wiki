@@ -772,6 +772,59 @@ For more information about the available options you can also check the [JSON Sc
   Note: Output is not passed as an argument to your function. Instead, it's a key you have to set in the return object of your function.
 </details>
 
+<details>
+  <summary>Example: Inherit</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
+    "options": [
+      {
+        "name": "action",
+        "label": "Action",
+        "meta": {
+          "type": "Action"
+        }
+      },
+      {
+        "name": "result",
+        "label": "Result",
+        "meta": {
+          "type": "Output",
+          "output": {
+            "type": "Inherit",
+            "action": "action"
+          }
+        },
+
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({selectedModel}) => {
+
+    return {
+      result: "Hello World!"
+    }
+  }
+
+  export default exampleFunction;
+  ```
+
+  Note: Output is not passed as an argument to your function. Instead, it's a key you have to set in the return object of your function.
+</details>
+
 ### Validations
 <details>
   <summary>Example: Min/Max</summary>

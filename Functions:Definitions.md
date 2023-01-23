@@ -47,6 +47,43 @@ For more information about the available options you can also check the [JSON Sc
 ### Input
 
 <details>
+  <summary>Example: Action</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
+    "options": [
+      {
+        "name": "action",
+        "label": "Action",
+        "meta": {
+          "type": "Action"
+        }
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({ action }) => {
+    // e.g.: action === "44af8404efab43d8b825529a4a92aa24"
+  }
+
+  export default exampleFunction;
+  ```
+
+</details>
+
+<details>
   <summary>Example: AuthenticationProfile</summary>
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:

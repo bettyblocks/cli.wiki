@@ -29,6 +29,7 @@ In the meantime we will generate a javascript bundle with your extra dependencie
 
 ### How?
 Make sure you use the updated CLI version, 25.58.4 or newer.
+To use the [treeshaking](https://webpack.js.org/guides/tree-shaking/) feature, use CLI version 25.62.1 or newer. This means only the javascript which is used will be included inside the bundle and will create smaller bundles to improve performance.
 Add the field `dependencies` to the component structure.
 This field consists of a list of dependencies, so you can add multiple.
 A dependency consists of three fields: `label`, `package`, `imports`.
@@ -56,6 +57,31 @@ dependencies: [
 ```
 
 This means the bundle will serve version 2.1.4 of the NPM package `recharts` and will consist of all components exported in the `recharts` package.
+
+**An example with named imports (for treeshaking)**
+
+```
+dependencies: [
+	{
+		label: 'Recharts',
+		package: 'npm:recharts@2.1.14',
+		imports: [
+                  'BarChart',
+                  'Bar',
+                  'LineChart',
+                  'Line',
+                  'XAxis',
+                  'YAxis',
+                  'CartesianGrid',
+                  'Tooltip',
+                  'Legend',
+                  'ResponsiveContainer',
+                ],
+	},
+],
+```
+This means the bundle will serve version 2.1.4 of the NPM package `recharts` package. But it will only include the components mentioned in the `imports` field. This way you get the most out of the package and performance.
+
 
 In the component itself you can use the packages like this:
 

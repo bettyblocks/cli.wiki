@@ -116,3 +116,31 @@ const {
 	},
 } = dependencies;
 ```
+
+**Handling a default export**
+There are packages which don't have named exports, just a default or packages which export both default and named exports.
+We have seen examples of handling named exports above. When you want to use the default export from a package, you'll have to add `default` to your destructering. We export named as they are in the package, and we export the default export under the key `default`.
+For example the package `google-map-react` makes use of the default export.
+
+So, in the dependency key we mention this package and version:
+```
+dependencies: [
+    {
+      label: 'GoogleMap',
+      package: 'npm:google-map-react@2.2.0',
+      imports: ['*'],
+    },
+  ],
+```
+Then in the component JSX, you can use this default export like this:
+```
+const { GoogleMap } = dependencies;
+const { default: GoogleMapReact } = GoogleMap;
+```
+
+Or in 1 line:
+```
+const { GoogleMap: { default: GoogleMapReact } } = dependencies;
+
+```
+And the default is now available in the const `GoogleMapReact`. This is different from what you might have been used to.

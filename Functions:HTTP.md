@@ -33,3 +33,21 @@ const request = {
 
 const response = await fetch('https://example.com', request);
 ```
+
+### Proxy agent
+It's possible to use a proxy agent click [here](https://github.com/TooTallNate/node-https-proxy-agent) for more information and see the example below.
+
+Example:
+```javascript
+const request = {
+  method: 'POST',
+  headers: { 'X-Auth-Token': 'testKey' },
+  proxyAgent: {
+    host: "host.io",
+    port: 80,
+    auth: "username:password",
+  },
+};
+
+const response = await fetch('https://example.com', request);
+```

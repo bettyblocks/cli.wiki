@@ -41,7 +41,6 @@ Example:
 ```javascript
 const request = {
   method: 'POST',
-  headers: { 'X-Auth-Token': 'testKey' },
   proxyAgent: {
     host: "host.io",
     port: 80,

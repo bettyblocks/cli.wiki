@@ -27,7 +27,7 @@ Example:
 ```javascript
 const uploadFile = async ({
   model: { name: modelName },
-  propertyName,
+  property: [{ name: propertyName }],
   url,
 }) => {
   const headers = [{ key: 'X-Auth-Token', value: 'token' }];

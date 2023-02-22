@@ -12,7 +12,7 @@ const text = await response.text();
 ```
 
 ### Form data
-To send form data with the fetch helper, the fetch helper accepts an optional argument `formData` which is an array of objects `key, type (optional), value`. To send a file in the form data the value has to be an `ArrayBuffer` and there should be passed a type property with value `buffer`. If this structure is being received by the fetch helper, it will parse it to an actual file. If there is no type property inside the object, the value remains as it is.
+To send form data with the fetch helper, the fetch helper accepts an optional argument `formData` which is an array of objects `key, type (optional), value, fileName (optional)`. To send a file in the form data the value has to be an `ArrayBuffer` and there should be passed a type property with value `buffer`. If this structure is being received by the fetch helper, it will parse it to an actual file. If there is no type property inside the object, the value remains as it is. The optional `fileName` will be passed as the third argument in the form data body to support certain requests with files in the FormData. 
 
 Example:
 ```javascript
@@ -27,7 +27,7 @@ const request = {
   headers: { 'X-Auth-Token': 'testKey' },
   formData: [
     { key: 'text', value: 'Example text' },
-    { key: 'secondFile', type: 'buffer', value: buffer },
+    { key: 'secondFile', type: 'buffer', value: buffer, fileName: 'file.pdf' },
   ],
 };
 

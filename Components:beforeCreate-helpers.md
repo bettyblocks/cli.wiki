@@ -1053,6 +1053,7 @@ addModelAndProperties(
   properties // object array containing label and kind
 );
 ```
+**modelName has to be unique** otherwise you will encounter crashes
 The property kind can be any known type of property, to see a full list [click here](https://github.com/bettyblocks/component-sdk/blob/master/src/prefabs/types/property.ts)
 
 ```ts
@@ -1078,10 +1079,11 @@ Creates a new schema model with the given name and json object
 
 ```ts
 addSchemaModel(
-   name, // name of the schema model, **has to be unique** (string)
+   name, // name of the schema model (string)
    jsonSchema // Json object of the schema
 )
 ```
+**Name has to be unique** otherwise you will encounter crashes
 The json schema has to follow a specific structure.
 
 ```ts

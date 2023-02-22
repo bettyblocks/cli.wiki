@@ -45,7 +45,8 @@ The following props are available inside the beforeCreate component:
   - [useModelIdSelector](#useModelIdSelector)
   - [useActionIdSelector](#useActionIdSelector)
   - [usePrefabSelector](#usePrefabSelector)
-
+  - [addModelAndProperties](#addModelAndProperties)
+  - [addSchemaModel](#addSchemaModel)
 ## prefab
 
 An object which contains the original prefab.
@@ -1041,3 +1042,49 @@ In material-ui-component-set this helper can be used like that:
 ```
 const selectedPrefab = usePrefabSelector();
 ```
+
+# addModelAndProperties
+
+Creates a new model with the given properties
+
+```ts
+addModelAndProperties(
+  modelName, // name op the new model (string)
+  properties // object array containing label and kind
+);
+```
+The property kind can be any known type of property, to see a full list [click here](https://github.com/bettyblocks/component-sdk/blob/master/src/prefabs/types/property.ts)
+
+```ts
+addModelAndProperties('Customer', [
+  {
+    label: 'name',
+    kind: 'STRING',
+  },
+  {
+    label: 'dateOfBirth',
+    kind: 'DATE',
+  },
+  {
+    label: 'age',
+    kind: 'INTEGER',
+  },
+]);
+```
+
+# addSchemaModel
+
+Creates a new schema model with the given name and json object
+
+```ts
+addSchemaModel(
+   name, // name of the schema model (string)
+   jsonSchema // Json object of the schema
+)
+```
+The json schema has to follow a specific structure.
+
+```ts
+addSchemaModel('MyNewSchemaModel', {});
+```
+

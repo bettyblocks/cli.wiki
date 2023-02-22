@@ -1092,9 +1092,9 @@ addSchemaModel('MyNewSchemaModel', {
     title: "Question",
     type: "object",
     properties: {
-      score: {"type" => "integer"},
-      answer: {"type" => "string"},
-      uuid: {"type" => "string"}
+      score: 5,
+      answer: "Yes",
+      uuid: "0x000001"
     }
   });
 ```

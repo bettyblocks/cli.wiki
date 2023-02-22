@@ -1054,6 +1054,7 @@ addModelAndProperties(
 );
 ```
 **modelName has to be unique** otherwise you will encounter crashes
+
 The property kind can be any known type of property, to see a full list [click here](https://github.com/bettyblocks/component-sdk/blob/master/src/prefabs/types/property.ts)
 
 ```ts
@@ -1084,6 +1085,7 @@ addSchemaModel(
 )
 ```
 **Name has to be unique** otherwise you will encounter crashes
+
 The json schema has to follow a specific structure.
 
 ```ts

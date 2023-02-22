@@ -1049,7 +1049,7 @@ Creates a new model with the given properties
 
 ```ts
 addModelAndProperties(
-  modelName, // name op the new model (string)
+  modelName, // name op the new model, **has to be unique** (string)
   properties // object array containing label and kind
 );
 ```
@@ -1078,7 +1078,7 @@ Creates a new schema model with the given name and json object
 
 ```ts
 addSchemaModel(
-   name, // name of the schema model (string)
+   name, // name of the schema model, **has to be unique** (string)
    jsonSchema // Json object of the schema
 )
 ```

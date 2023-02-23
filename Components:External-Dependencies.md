@@ -42,7 +42,7 @@ registry:package-name@version
 ```
 For now, we only allow `npm` as registry.
 
-`Imports` is to define which components are used from the package. For now, we will only allow `["*"]`. This means the whole module is imported.
+`Imports` is to define which components are used from the package. When specified as `["*"]`, it means the whole module is imported. When specified as separate components i.e. `["Component-A", "Component-B"]`, it means only those mentioned components will be available in the generated bundle. And that bundle will then be an optimised version. Good for performance win.
 
 **An example**
 

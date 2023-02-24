@@ -1089,25 +1089,32 @@ addSchemaModel(
 The json schema has to follow a specific structure.
 
 ```ts
-addSchemaModel('MyNewSchemaModel',  "properties": {
-    "score": {
-      "type": "integer"
-    },
-    "answer": {
-      "type": "string"
-    },
-    "uuid": {
-      "type": "string"
-    },
-    "type": {
-      "type": "string"
-    },
-    "title": {
-      "type": "string"
-    },
-    "body": {
-    	"type": "string"
-    }
+addSchemaModel('MyNewSchemaModel',  {
+    id: "https://bettyblocks.com/question.schema.json",
+    schema: "https://json-schema.org/draft/2020-12/schema",
+    description: "BLA BLA BLA",
+    title: "Question",
+    type: "object",
+    "properties": {
+      "score": {
+        "type": "integer"
+      },
+      "answer": {
+        "type": "string"
+      },
+      "uuid": {
+        "type": "string"
+      },
+      "type": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "body": {
+     	 "type": "string"
+      }
+   }
   });
 ```
 

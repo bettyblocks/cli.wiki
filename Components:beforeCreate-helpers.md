@@ -1095,7 +1095,7 @@ addSchemaModel('MyNewSchemaModel',  {
     description: "BLA BLA BLA",
     title: "Question",
     type: "object",
-    "properties": {
+    properties: {
       "score": {
         "type": "integer"
       },

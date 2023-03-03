@@ -799,7 +799,7 @@ Use the `B.useLogic()` hook to convert the display logic value to a boolean.
 ```jsx
 // component
 const { useLogic } = B;
-const { displayLogic } = options; // this is an option of type displayLogic
+const { displayLogic } = options; // this is an option of type DISPLAY_LOGIC
 
 const logic = useLogic(displayLogic);
 ```

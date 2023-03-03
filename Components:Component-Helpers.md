@@ -28,6 +28,7 @@
 - [B.useEndpoint()](#buseendpoint)
 - [B.useFilter()](#busefilter)
 - [B.useFileUpload()](#busefileupload)
+- [B.useLogic()](#buselogic)
 - [useParams()](#useparams)
 - [useLocation()](#uselocation)
 - [useHistory()](#usehistory)
@@ -790,6 +791,20 @@ The returned value will be an array of objects with the keys `name` and `url`.
 When one of the files failed, the reason will be shown in the url field.
 
 **NOTE:** When the user is behind authentication the rate limiting and max file size is increased.
+
+## B.useLogic()
+
+Use the `B.useLogic()` hook to convert the display logic value to a boolean.
+
+```jsx
+// component
+const { useLogic } = B;
+const { displayLogic } = options;
+
+const logic = useLogic(displayLogic);
+```
+
+The return value will be a boolean.
 
 ## useParams()
 

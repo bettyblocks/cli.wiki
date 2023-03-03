@@ -1,6 +1,6 @@
 ## Generate PDF
 
-With the **generatePDF** helper you can generate pdf files. This helper uses the [prince package](https://www.npmjs.com/package/prince).
+With the **generatePDF** helper you can generate pdf files. This helper uses Prince version 12.5
 
 The **generatePDF** helper expects the following arguments: the HTML content, the model name, the property name you want to upload a file for (this should be a file property) and a filename. It returns a promise which, once resolved, results in the file reference as a string. This file reference can be used to assign it to a new / existing record.
 

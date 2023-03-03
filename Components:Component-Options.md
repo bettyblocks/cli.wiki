@@ -843,6 +843,20 @@ Type: `string`
 
 Output: `'€'`;
 
+## Display logic
+
+![Display logic option](https://user-images.githubusercontent.com/51707291/222731194-c863b22a-3f8d-4293-8b9c-d583940a4797.png)
+
+```javascript
+{
+ type: 'DISPLAY_LOGIC',
+ label: 'Display logic',
+ key: 'displayLogic',
+ value: {},
+}
+```
+
+
 ## Component option helpers
 
 An option styling helper is available to retrieve theme values from option data automagically.

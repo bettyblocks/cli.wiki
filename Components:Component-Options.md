@@ -31,6 +31,7 @@
   - [Custom model attribute](#custommodelattribute)
   - [Custom Dropdown](#custom-dropdown)
   - [Custom Buttongroup](#custom-buttongroup)
+  - [Display logic](#display-logic)
   - [Component option helpers](#component-option-helpers)
 
 Component options appear in the sidebar of Page Builder when a component has is on the canvas. Component options are in the prefab configuration of a component.
@@ -856,6 +857,13 @@ Output: `'€'`;
 }
 ```
 
+Type: `{
+        [group: string]: [[property: string]: {[operator: string] : string | number | {}}]
+       }`
+
+Output: `{
+          [_AND]: [{'097941e0b9894decb9e19f0e336632b9', {eq: 'green'}}]
+         }`
 
 ## Component option helpers
 

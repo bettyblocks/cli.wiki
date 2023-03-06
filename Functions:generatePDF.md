@@ -20,7 +20,7 @@ const generatePDF = async ({
 }: GeneratePDFOptions): Promise<string>
 ```
 
-It is also possible to inject variables into your HTML. To do this you can use the Map option to create variables and then use them in the HTML template to interpolate values like this: {{variable_name}}
+It is also possible to inject variables into your HTML. To do this you can use the Map option to create variables and then use them in the HTML template to interpolate values like this: `{{variable_name}}`
 
 Example function:
 ```js

@@ -544,6 +544,59 @@ For more information about the available options you can also check the [JSON Sc
 </details>
 
 <details>
+  <summary>Example: Model</summary>
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
+    "options": [
+      {
+      "meta": {
+        "allowedKinds": [
+          "FILE",
+          "IMAGE"
+        ],
+        "type": "Property",
+        "model": "model",
+        "validations": {
+          "required": true
+        }
+      },
+      "configuration": {
+        "dependsOn": [
+          {
+            "option": "model",
+            "action": "CLEAR"
+          }
+        ]
+      },
+      "name": "property",
+      "label": "Property"
+    },
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async ({ property: [{ name: propertyName }] }) => {
+    // e.g.: propertyName === "file"
+  }
+
+  export default exampleFunction;
+  ```
+
+</details>
+
+<details>
   <summary>Example: PropertyMap</summary>
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:

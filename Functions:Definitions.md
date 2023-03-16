@@ -42,11 +42,13 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 ***
 ## Function head
 
-Please note that the function needs to be asynchronous. The first argument your function receives are the (input) options as a named object (see [example](https://github.com/bettyblocks/native-functions/blob/master/functions/log/2.0/index.js)). 
+Please note that the function needs to be asynchronous.
+
+The first argument that your function receives are the (input) options as a named object (see [example](https://github.com/bettyblocks/native-functions/blob/master/functions/log/2.0/index.js)). 
 
 If your function yields child steps, the second argument is an asynchronous function you can invoke / await (see [example](https://github.com/bettyblocks/native-functions/blob/master/functions/loop/1.0/index.js)). 
 
-If your functions yields paths, you can await the `forEach` function of those paths (see [example](https://github.com/bettyblocks/native-functions/blob/master/functions/condition/3.0/index.js)).
+If your functions yields paths, the second argument is an object on which you can await the `forEach` function for executing each path (see [example](https://github.com/bettyblocks/native-functions/blob/master/functions/condition/3.0/index.js)).
 
 ## Options
 

@@ -40,15 +40,53 @@ The JSON Schema can be a bit intimidating at first sight, so we've added several
 </details>
 
 ***
-## Function head
+## Function setup
 
-Please note that the function needs to be asynchronous.
+Please note that the function needs to be asynchronous. Given that your function is named `sayHello` and it accepts no options, your function head could look like this:
 
-The first argument that your function receives are the (input) options as a named object (see [example](https://github.com/bettyblocks/native-functions/blob/master/functions/log/2.0/index.js)). 
+```javascript
+  const sayHello = async () => {
+```
 
-If your function yields child steps, the second argument is an asynchronous function you can invoke / await (see [example](https://github.com/bettyblocks/native-functions/blob/master/functions/loop/1.0/index.js)). 
+The return value should be a named object corresponding to the blueprint (`function.json`). Given that your function has an output option that is called `greet`:
 
-If your functions yields paths, the second argument is an object on which you can await the `forEach` function for executing each path (see [example](https://github.com/bettyblocks/native-functions/blob/master/functions/condition/3.0/index.js)).
+```javascript
+  return { greet: "Hello world!" };
+```
+
+You should export the function as default at the bottom of the file:
+
+```javascript
+  export default sayHello;
+```
+
+If your function has (input) options, then your function should receive a named object as a first argument. Given that your function accepts an input option called `name`:
+
+```javascript
+  const sayHello = async ({ name }) => {
+``` 
+
+If your function yields child steps, your function should receive a second argument that is an asynchronous function you can invoke / await:
+
+```javascript
+  const doSomethingWithChildSteps = async (_, steps) => {
+    await steps();
+```
+
+If your functions yields paths, the second argument will be an object on which you can await the `forEach` function for executing each path:
+
+```javascript
+  const condition = async (_, paths) => {
+    await paths.forEach(async ({ value, steps }, halt) => {
+      if (value) {
+        await steps();
+        halt();
+      }
+    });
+  };
+```
+
+See our [native functions](https://github.com/bettyblocks/native-functions/tree/master/functions) for all kinds of examples.
 
 ## Options
 

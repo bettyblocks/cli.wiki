@@ -191,6 +191,40 @@ The condition object consists of the following parts:
 - `comparator`, which at this moment can only be 'EQ.'
 - `value`, the value you want to compare.
 
+### allowPropertyName
+
+The allowPropertyName is by default false and can be enabled in order to select a properties label through the variable and  property selector.
+
+```javascript
+{
+  type: 'PROPERTY',
+  label: 'Property',
+  key: 'property',
+  value: '',
+  configuration: {
+    dependsOn: 'model',
+    allowPropertyName: true,
+  }
+}
+```
+
+### allowFormatting
+
+The allowFormatting is by default true and can be set on false in order to disable formatting on a date/time and number like property. a good usecase to disable formatting would be the example of this would be the Order-By option.
+
+```javascript
+{
+  type: 'PROPERTY',
+  label: 'Filter',
+  key: 'filter',
+  value: '',
+  configuration: {
+    dependsOn: 'model',
+    allowFormatting: false,
+  }
+}
+```
+
 ## Option reference
 
 Overview of all the options.

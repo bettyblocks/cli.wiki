@@ -4,6 +4,7 @@ The `parseToGqlFragment` returns a Gql fragment based on the PropertyMap option 
 
 Example:
 ```javascript
+// PropertyMap option
 const propertyMap = [
   {
     key: [
@@ -25,6 +26,7 @@ const propertyMap = [
   },
 ];
 
+// Model option
 const modelName = 'Task'
 
 const fragment = await parseToGqlFragment({

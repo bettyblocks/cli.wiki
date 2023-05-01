@@ -24,6 +24,7 @@ const propertyMap = [
     value: 'Doe',
   },
 ];
+
 const modelName = 'Task'
 
 const fragment = await parseToGqlFragment({

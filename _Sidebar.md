@@ -47,7 +47,7 @@
     * [SQL](/bettyblocks/cli/wiki/Functions:SQL)
     * [Storing files](/bettyblocks/cli/wiki/Functions:storeFile)
     * [Generate PDF](/bettyblocks/cli/wiki/Functions:generatePdf)
-    * [Parse to GQL Fragment](/bettyblocks/cli/wiki/Functions:parseToGqlFragment)
+    * [GQL Fragment](/bettyblocks/cli/wiki/Functions:parseToGqlFragment)
   * [Push Function to Block Store](/bettyblocks/cli/wiki/Functions:Block-Store)
   * [Packages](/bettyblocks/cli/wiki/Functions:Packages)
   * [Action Endpoint](https://github.com/bettyblocks/cli/wiki/Functions:Action-Endpoint)

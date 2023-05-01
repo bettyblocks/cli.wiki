@@ -1,6 +1,6 @@
 ## Parse to GQL Fragment
 
-This helper function will return a Gql fragment based on the PropertyMap option which can be used to query a record. This function expects the value of the PropertyMap option and a model name `{ propertyMap, modelName }` and will return an object containing `{ name, gql }`
+This helper function will return a Gql fragment based on the PropertyMap option which can be used to query a record. This function expects the value of the PropertyMap option and a model name and will return an object containing the information for the fragment.
 
 Example:
 ```javascript

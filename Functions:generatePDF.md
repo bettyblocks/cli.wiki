@@ -1,6 +1,6 @@
 ## Generate PDF
 
-With the **generatePDF** helper you can generate PDF files. This helper uses [Prince](https://www.princexml.com/doc/12/doc-prince/) version 12.5
+With the **generatePDF** helper you can generate PDF files. This helper uses [Prince](https://www.princexml.com/doc/) version 15.1
 
 The **generatePDF** helper expects the following arguments: the HTML content, the model name, the property name you want to upload a file for (this should be a file property), and a filename. It returns a promise which, once resolved, results in the file reference as a string. This file reference can be used to assign it to a new/existing record.
 

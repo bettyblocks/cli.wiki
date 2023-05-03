@@ -60,8 +60,6 @@ It is also possible to include other files or folders outside your function dire
 }
 ```
 
-Please note that the version of the dependency is **not** included as the CLI will use the version specified in the `package.json` file.
-
 ## Publishing blocks
 
 You can publish one or multiple blocks to the block store as follows: 

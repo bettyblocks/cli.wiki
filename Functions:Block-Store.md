@@ -28,7 +28,7 @@ This command will create a `blocks` folder in the root of your functions project
 ```
 
 ### dependencies
-If a function in your block is using external dependencies you also need to include them in your block. For example, if you use `lodash` you do this as follows:
+If a function in your block is using external dependencies you also need to include them in your block. For example, if you use `lodash` you do this as follows (there is no need to specify the version number because the CLI uses the version specified in the `package.json` file):
 ```JSON
 {
   "dependencies": ["lodash"],

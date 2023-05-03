@@ -1,6 +1,6 @@
 # Block Store
 
-Via the Block Store, you can share action functions between organizations and applications.
+Via the [Betty Block Store](https://my.bettyblocks.com/block-store), you can share action functions between organizations and applications.
 
 ## Introduction
 

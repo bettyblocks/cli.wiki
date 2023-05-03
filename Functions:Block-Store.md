@@ -32,7 +32,7 @@ If a function in your block is using external dependencies you also need to incl
 ```JSON
 {
   "dependencies": ["lodash"],
-  "functions": ["sayHello 1.0", "deleteMany 1.4"],
+  "functions": ["sayHello 1.0"],
   "includes": []
 }
 ```

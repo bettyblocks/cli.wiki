@@ -27,6 +27,16 @@ This command will create a `blocks` folder in the root of your functions project
 }
 ```
 
+### dependencies
+If a function in your block is using external dependencies you also need to include them in your block. For example, if you use `lodash` you do this as follows:
+```JSON
+{
+  "dependencies": ["lodash"],
+  "functions": ["sayHello 1.0", "deleteMany 1.4"],
+  "includes": []
+}
+```
+
 ### functions
 A function block can contain multiple functions. The `functions` key inside the JSON file will accept an array of string values that should trace back to the function names and versions in your project. If you have a folder structure like `functions/say-hello/1.0` you can use it as follows in your block:
 
@@ -47,16 +57,6 @@ It is also possible to include other files or folders outside your function dire
   "dependencies": ["lodash"],
   "functions": ["sayHello 1.0", "deleteMany 1.4"],
   "includes": ["./utils", "./helpers/parse-name.js"]
-}
-```
-
-### dependencies
-If a function in your block is using external dependencies you also need to include them in your block. For example, if you use `lodash` you do this as follows:
-```JSON
-{
-  "dependencies": ["lodash"],
-  "functions": ["sayHello 1.0", "deleteMany 1.4"],
-  "includes": []
 }
 ```
 

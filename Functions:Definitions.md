@@ -1192,6 +1192,22 @@ An example of this is the [condition](https://github.com/bettyblocks/native-func
 </details>
 
 ***
+## Advanced
+
+You can provide your action functions with advanced options:
+```json
+{
+  "meta": {
+    "type": "Boolean"
+  },
+  "advanced": true,
+  "name": "advancedOption",
+  "label": "Advanced Option",
+  "info": "This option will be rendered in the advanced options section"
+}
+```
+
+***
 ## Icons
 
 **Note:** _As of the 25th of October, 2022 we have changed the [JSON schema](https://github.com/bettyblocks/json-schema) requirement of the icon field from a string to an object._

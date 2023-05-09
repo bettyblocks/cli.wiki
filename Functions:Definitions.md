@@ -1194,7 +1194,7 @@ An example of this is the [condition](https://github.com/bettyblocks/native-func
 ***
 ## Advanced
 
-You can mark specific options with advanced `true`. This will hide your options by default and those can be found under an advanced section. This options is optional.
+You can mark specific options with advanced `true`. This will hide your options by default and those can be found under an advanced section. This option is optional.
 ```json
 {
   "meta": {

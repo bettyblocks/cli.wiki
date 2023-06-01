@@ -39,6 +39,7 @@
   * [Helper Functions](/bettyblocks/cli/wiki/Functions:Helper-Functions)
     * [DataAPI](/bettyblocks/cli/wiki/Functions:DataAPI)
       * [DataAPI Mutations](/bettyblocks/cli/wiki/Functions:DataAPI:Mutations)
+      * [Mass Mutations](/bettyblocks/cli/wiki/Mass-Mutations)
     * [Generate Docx](/bettyblocks/cli/wiki/Functions:generateDocx)
     * [HTTP](/bettyblocks/cli/wiki/Functions:HTTP)
     * [Logging](https://github.com/bettyblocks/cli/wiki/Functions:Logging)

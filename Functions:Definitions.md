@@ -531,6 +531,7 @@ For more information about the available options you can also check the [JSON Sc
         "label": "Language",
         "meta": {
           "type": "Select",
+          "default": "EN",
           "values": [
             {"label": "Dutch", "value": "NL"},
             {"label": "English", "value": "EN"},

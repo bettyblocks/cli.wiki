@@ -50,3 +50,18 @@ const request = {
 
 const response = await fetch('https://example.com', request);
 ```
+
+### HTTP(s) agent
+It's possible to use a httpAgent or httpsAgent click [here](https://nodejs.org/api/http.html#http_new_agent_options) for more information about the options and see the example below.
+
+Example:
+```javascript
+const request = {
+  method: 'POST',
+  httpsAgent: { 
+    keepAlive: true 
+  }
+};
+
+const response = await fetch('https://example.com', request);
+```

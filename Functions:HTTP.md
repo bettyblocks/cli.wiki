@@ -52,7 +52,7 @@ const response = await fetch('https://example.com', request);
 ```
 
 ### HTTP(s) agent
-HTTP(s) agents can be used by passing the options to the helper as shown in the example below. More information about the available options can be found [here](https://nodejs.org/api/http.html#http_new_agent_options).
+HTTP(s) agents can be used by passing the options to the helper as shown in the example below. More information about the available options can be found [here](https://nodejs.org/api/https.html#class-httpsagent).
 
 Example:
 ```javascript

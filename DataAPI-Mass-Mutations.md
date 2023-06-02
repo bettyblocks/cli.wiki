@@ -29,4 +29,4 @@ const massMutate = async (_, steps) => {
 export default massMutate;
 ```
 
-See our Block Store [massMutate](https://github.com/bettyblocks/block-store-action-functions/blob/main/functions/mass-mutate/1.0/index.js) function which does just that.
+See our Block Store `massMutate` ([Block at MyBB](https://my.bettyblocks.com/block-store/a3b38fe0-c5f1-4074-a313-8d3eec32c68d) and [Github repo](https://github.com/bettyblocks/block-store-action-functions/blob/main/functions/mass-mutate/1.0/index.js)) function which does just that.

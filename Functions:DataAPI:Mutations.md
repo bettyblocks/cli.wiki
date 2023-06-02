@@ -119,7 +119,29 @@ mutation {
 ​
 const { data, errors } = await gql(mutation, { where: { task: { eq: "Existing Task" } }, input: { task: "Updated Task" } });
 ```
+
+## Upsert a Task
 ​
+This mutation can be used to insert or update a Task. The $input expects Task data, without id property, and the $uniqueBy field expects a list of property names. 
+The properties on $uniqueBy will be used to identify if the record already exists, if it does, the record will be updated, otherwise a new record will be created.
+It is important to know that all fields used on $uniqueBy must also be included in the $input, so that we can check which value to use.
+
+Example use case:
+- After importing data, you want to update a field of a specific record, but you don't know if the record is already imported, you can then select this record based on a different unique field.
+​
+```javascript
+const mutation = `
+​
+mutation {
+  upsertTask(input: $input, uniqueBy: $uniqueBy) {
+    id
+  }
+}
+`
+​
+const { data, errors } = await gql(mutation, { input: { taskId: "unique:123", task: "Updated Task" }, uniqueBy: ["taskId"]});
+```​
+
 ## Upsert many Tasks
 ​
 This mutation can be used to update or insert multiple Tasks at the same time. The $input expects a list of Task data, each with its own id and properties. For each item in the list, the mutation will first check if there is already a record with the same id. If a record exists, it will be updated with the data from the item. If there is no record with this id, it will be created with the given input.

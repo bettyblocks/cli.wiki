@@ -8,7 +8,7 @@ Our DataAPI however does provide a `createMany` mutation (e.g. `createManyArticl
 
 Enter the `gql.buffer` helper function which yields child steps and intercepts DataAPI create mutations (e.g. `createArticle`) within that scope and buffers it in memory and once all its child steps have finished executing it will "mass mutate" data.
 
-In this case it executes a `createManyArticle` mutation (please note that at the time of writing **we only intercept `create` mutations** so all other GQL queries / mutations will hit the DataAPI / database. Intercepting update mutations are coming up next.
+In this case it executes a `createManyArticle` mutation (please note that at the time of writing **we only intercept `create` mutations** so all other GQL queries / mutations will hit the DataAPI / database still. Intercepting update mutations are coming up next.
 
 ## Example
 

@@ -2,7 +2,7 @@
 
 Actions are great to CRUD application data in a workflow. But until now, you were only able to create records one by one if using our Actions IDE. This means that whenever you are importing 30K records they will be created separately and thus the DataAPI / database will be called 30K times.
 
-Our DataAPI however does provide a `createMany` mutation (e.g. `createManyArticle`) but it was not possible to provide the input in a no-coders way. So the only solution was to write a very specific application function (with to much logic; hence bad practise) which executes the `createMany` mutation(s).
+Our DataAPI however does provide a `createMany` mutation (e.g. `createManyArticle`) but it was not possible to provide the input in a no-coders way. So the only solution was to write a very specific application function (with too much logic; hence bad practise and also quite the opposite of what we want to achieve as a platform) which executes the `createMany` mutation(s).
 
 ## Helper function gql.buffer()
 

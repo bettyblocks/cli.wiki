@@ -928,6 +928,53 @@ For more information about the available options you can also check the [JSON Sc
   Note: Output is not passed as an argument to your function. Instead, it's a key you have to set in the return object of your function.
 </details>
 
+<details>
+  <summary>Example: Array</summary>
+  You can set the Array output to type String or Integer.
+
+  `cli-wiki/functions/exampleFunction/1.0/function.json`:
+  ```json
+  {
+    "label": "Example Function",
+    "description": "Description",
+    "category": "Misc",
+    "icon": {
+     "name": "ActionsIcon",
+     "color": "Orange"
+    },
+    "options": [
+      {
+        "name": "result",
+        "label": "Result",
+        "meta": {
+          "type": "Output",
+          "output": {
+            "type": "Array",
+            "dataType": "STRING"
+          }
+        },
+
+      }
+    ],
+    "yields": "NONE"
+  }
+  ```
+
+  `cli-wiki/functions/exampleFunction/1.0/index.js`:
+  ```javascript
+  const exampleFunction = async () => {
+
+    return {
+      result: ["Apple", "Banana", "Orange"],
+    }
+  }
+
+  export default exampleFunction;
+  ```
+
+  Note: Output is not passed as an argument to your function. Instead, it's a key you have to set in the return object of your function.
+</details>
+
 ### Validations
 <details>
   <summary>Example: Min/Max</summary>

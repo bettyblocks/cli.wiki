@@ -930,7 +930,6 @@ For more information about the available options you can also check the [JSON Sc
 
 <details>
   <summary>Example: Array</summary>
-  You can set the Array output to type String or Integer.
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json

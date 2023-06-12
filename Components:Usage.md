@@ -45,6 +45,12 @@ Serving "hello-world" component set at http://localhost:5001
 // @TODO: The preview is not part of the CLI yet
 -->
 
+### Optional: increase build speed
+It is possible to use a faster build command: `npm run dev:fast`. This does not rebuild the entire component set, but only components or prefabs that have been modified. It is necessary to first run `npm run build` before using `npm run dev:fast`, because all created json files must be present for this. Once this is done `npm run dev:fast` can be used.
+
+**IMPORTANT:**
+This only works on files in the `src/components` and `src/prefabs` folders, not in folders outside of them or in the subfolders of `src/prefabs`. If you want to make a change outside of these two directories, `npm run build` must be executed, then the watcher `npm run dev:fast` can be used again.
+
 ### Preview Components in the Page Builder
 
 1. Create a new page in the Page Builder.

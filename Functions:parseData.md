@@ -1,6 +1,6 @@
 The parseData helper makes it easier to parse different datatypes in an Action.
 The function takes in an object with keys; `data` and `format`, and returns a `Promise` with a list objects.
-The `data` keys can be one of these: a string with the data, a url pointing to the data or a file property.
+The `data` keys can be one of these: a string with the data or a url pointing to the data.
 
 ```ts
 type JSONValue = string | number | boolean | null | JSONObject | JSONArray;

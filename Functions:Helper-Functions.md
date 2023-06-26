@@ -26,3 +26,6 @@ To still enable some of these functionalities, the runtime ships with a few glob
 
 ## Storing files
 * [storeFile](https://github.com/bettyblocks/cli/wiki/Functions:storeFile) Store files in the asset store
+
+## Parse data
+* [parseData](https://github.com/bettyblocks/cli/wiki/Functions:parseData) Parse different data formats

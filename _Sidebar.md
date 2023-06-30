@@ -17,6 +17,7 @@
     * [[wip] Reconfigure](https://github.com/bettyblocks/cli/wiki/%5Bwip%5D-Reconfigure)
   * [Components](https://github.com/bettyblocks/cli/wiki/Components:Components)
     * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Components:Component-Helpers)
+    * [Component Hooks](https://github.com/bettyblocks/cli/wiki/Components:Component-Hooks)
     * [External Dependencies](https://github.com/bettyblocks/cli/wiki/Components:External-Dependencies)
   * [Component Interactions](https://github.com/bettyblocks/cli/wiki/Components:Component-Interactions)
   * [Conventions](https://github.com/bettyblocks/cli/wiki/Components:Conventions)

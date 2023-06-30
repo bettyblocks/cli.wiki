@@ -22,4 +22,4 @@ const [stateValue, setStateValue] = usePageState('Hello world');
 **Reading from the state**  
 Once a component makes use of the `usePageState`-hook, it can be selected from other components in the IDE.
 
-[[./img/usePageState.png|alt=Select in IDE]]
+

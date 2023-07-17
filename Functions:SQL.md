@@ -56,6 +56,6 @@ const queryMsSQL = async () => {
   };
 };
 
-export default msSQLConnection;
+export default queryMsSQL;
 ```
 

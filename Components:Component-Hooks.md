@@ -22,4 +22,10 @@ const [stateValue, setStateValue] = usePageState('Hello world');
 **Reading from the state**  
 Once a component makes use of the `usePageState`-hook, it can be selected from other components in the IDE.
 
+**Resolving values**  
+The `usePageState` hook is also capable of resolving properties, variables & translations.
+
+> **Note**  
+> The `usePageState` hook does not maintain local state in the context of loops / lists.
+
 

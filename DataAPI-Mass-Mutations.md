@@ -15,14 +15,26 @@ In this case it executes a `createManyArticle` mutation (please note that at the
 Our `gql.buffer()` function accepts two arguments:
 
 * an options object which the key `steps` which should be an asynchronous function that execute GQL create mutations indirectly (so basically the child steps)
-* a callback function that receives an object of which the keys are the intercepted GQL mutations (e.g. `createArticle`) and as value an asynchronous function that does the actual `createMany` mutation (we left the responsibility to the pro-coder on to whether or not do the mass mutate)
+* a callback function that receives an array of objects of which the keys are the intercepted GQL mutations (e.g. `createArticle`) and as value an asynchronous function that does the actual `createMany` mutation (we left the responsibility to the pro-coder on to whether or not do the mass mutate)
+
+Please note that the second argument has changed because we want to group the intercepted GQL mutations by "CUD". This is the enforced order:
+
+1. `create`
+2. `update`
+3. `upsert`
+4. `delete`
 
 ```javascript
 const massMutate = async (_, steps) => {
-  await gql.buffer({ steps }, async (mutations) => {
-    await Promise.all(
-      Object.entries(mutations).map(async ([_mutation, execute]) => execute()),
+  const resolveMutationGroups = async (promise, mutations) => {
+    await promise;
+    return Promise.all(
+      Object.entries(mutations).map(async ([, execute]) => execute()),
     );
+  };
+
+  await gql.buffer({ steps }, async (mutationGroups) => {
+    await mutationGroups.reduce(resolveMutationGroups, Promise.resolve());
   });
 };
 

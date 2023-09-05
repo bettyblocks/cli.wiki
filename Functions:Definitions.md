@@ -876,7 +876,7 @@ For more information about the available options you can also check the [JSON Sc
 
 <details>
   <summary>Example: Inherit</summary>
-  Inherit will dynamically set the output type based on the result value of an action. 
+  Inherit will dynamically set the output type based on another input option. 
 
   `cli-wiki/functions/exampleFunction/1.0/function.json`:
   ```json
@@ -903,7 +903,7 @@ For more information about the available options you can also check the [JSON Sc
           "type": "Output",
           "output": {
             "type": "Inherit",
-            "action": "action"
+            "source": "action"
           }
         },
 

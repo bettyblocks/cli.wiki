@@ -117,32 +117,6 @@ In this instance, the function.json appears to be missing a `"category"` key in 
 It also appears to have a list of options of which the first instance (`[0]`) seems to be missing a `"label"` key.
 
 ***
-### bb functions autoversion
-Existing projects can be migrated to the new structure that supports versioning by the following command
-`bb functions autoversion`. This will create a `1.0` folder inside each function folder unless a version already exists.
-
-**Note:** Projects created with CLI version v25.25 or older need to migrate to this new structure.
-
-**NB:** If you use relative imports in your functions you should update those import lines manually. 
-
-For example: `import { fetchRecord } from '../utils';` should be updated to `import { fetchRecord } from '../../utils';`
-
-**Example:**
-```
-$ bb functions autoversion
-
-Checking for unversioned functions ...
-✔ Version: authenticateUser => authenticateUser/1.0
-✔ Version: condition => condition/1.0
-✔ Version: create => create/1.0
-✔ Version: deleteRecord => deleteRecord/1.0
-✔ Version: http => http/1.0
-✔ Version: log => log/1.0
-✔ Version: loop => loop/1.0
-✔ Version: update => update/1.0
-```
-
-***
 ### bb functions bump
 You can bump versions of existing functions from the root of your project with:
 `bb functions bump`

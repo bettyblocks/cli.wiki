@@ -65,6 +65,34 @@ interface GenerativeAIArguments {
       - `maxNewTokens`: This is a number that represents the maximum number of new tokens. The default value is 1024.
       - `temperature`: This is a number that represents the temperature for the AI model. The default value is 0.2.
 
+## Real life example
+
+In this example we want to translate text to French.
+
+```javascript
+const options = {
+  agent: 'text-to-text',
+  authorization: {
+    apiKey: 'your-api-key',
+  },
+  params: {
+    prompt: 'Translate the following English text to French: {{text_to_translate}}',
+    variables: {
+      text_to_translate: "Hello, how are you?"
+    }
+    model: {
+      model: 'gpt-4',
+      settings: {
+        maxNewTokens: 1024,
+        temperature: 0.5,
+      },
+    },
+  },
+};
+
+const { result } = await generativeAI(options);  
+```
+
 ## Returns
 
 The function returns a `Promise` that resolves to a `GenerativeAIResult` object.

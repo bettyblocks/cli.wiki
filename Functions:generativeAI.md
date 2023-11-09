@@ -5,8 +5,20 @@
 The `generativeAI` function is an asynchronous function that interacts with a Generative AI model.
 
 ## Parameters
+```typescript
+interface GenerativeAIArguments {
+  agent?: Agent;
+  authorization: GrimoireAuth;
+  params: {
+    variables?: Record<string, string>;
+    prompt: string;
+    model: Model;
+    choices?: Choice[];
+  };
+}
+```
 
-- `GenerativeAIArguments`: This is an object that contains the following properties:
+`GenerativeAIArguments`: This is an object that contains the following properties:
   - `agent`: This is a string that represents the type of agent. The default value is `text-to-text`.
   - `authorization`: This is an object that contains the `apiKey`. The default value is an empty string.
   - `params`: This is an object that contains the following properties:

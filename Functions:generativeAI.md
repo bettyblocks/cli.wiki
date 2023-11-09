@@ -22,9 +22,7 @@ type LargeLanguageModel = (typeof largeLanguageModels)[number];
 
 type Agent =
   | 'text-to-text'
-  | 'text-to-object'
-  | 'text-to-choice'
-  | 'text-to-array';
+  | 'text-to-choice';
 
 interface Choice {
   choice: string;

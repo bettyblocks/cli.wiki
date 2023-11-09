@@ -99,7 +99,8 @@ const options = {
   },
 };
 
-const { result } = await generativeAI(options);  
+const { result } = await generativeAI(options);
+// result:   
 ```
 
 ### Text to choice
@@ -136,7 +137,8 @@ const options = {
   },
 };
 
-const { result } = await generativeAI(options);  
+const { result } = await generativeAI(options);
+// result: Series  
 ```
 
 ## Note

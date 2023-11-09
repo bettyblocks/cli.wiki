@@ -83,7 +83,7 @@ The function throws an error if:
 
 ## Example
 
-In this example, we translate text into French.
+In this example, we translate English into French.
 
 ```javascript
 const options = {

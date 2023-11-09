@@ -65,9 +65,25 @@ interface GenerativeAIArguments {
       - `maxNewTokens`: This is a number that represents the maximum number of new tokens. The default value is 1024.
       - `temperature`: This is a number that represents the temperature for the AI model. The default value is 0.2.
 
-## Real life example
+## Returns
 
-In this example we want to translate text to French.
+The function returns a `Promise` that resolves to a `GenerativeAIResult` object.
+```typescript
+interface GenerativeAIResult {
+  result: string | null;
+}
+```
+
+## Errors
+
+The function throws an error if:
+- The provided model is not included in the `largeLanguageModels` array.
+- The provided agent is not a key in the `agents` object.
+- No API key is provided.
+
+## Example
+
+In this example, we translate text into French.
 
 ```javascript
 const options = {
@@ -91,45 +107,6 @@ const options = {
 };
 
 const { result } = await generativeAI(options);  
-```
-
-## Returns
-
-The function returns a `Promise` that resolves to a `GenerativeAIResult` object.
-```typescript
-interface GenerativeAIResult {
-  result: string | null;
-}
-```
-
-## Errors
-
-The function throws an error if:
-- The provided model is not included in the `largeLanguageModels` array.
-- The provided agent is not a key in the `agents` object.
-- No API key is provided.
-
-## Example
-
-```javascript
-const options = {
-  agent: 'text-to-text',
-  authorization: {
-    apiKey: 'your-api-key',
-  },
-  params: {
-    prompt: 'your-prompt',
-    model: {
-      model: 'your-model',
-      settings: {
-        maxNewTokens: 1024,
-        temperature: 0.2,
-      },
-    },
-  },
-};
-
-const { result } = await generativeAI(options)
 ```
 
 ## Note

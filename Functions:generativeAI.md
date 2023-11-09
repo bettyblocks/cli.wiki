@@ -103,7 +103,7 @@ const { result } = await generativeAI(options);
 ```
 
 ### Text to choice
-In this example, we ask a question and it should return one of the provided choices.
+In this example, we ask if a certain title is a movie or series the result will be based on the choices that are provided.
 
 ```javascript
 const options = {
@@ -114,7 +114,7 @@ const options = {
   params: {
     prompt: "Is {{title}} a movie or a series?",
     variables: {
-      text_to_translate: "Hello, how are you?",
+      title: "Game of Thrones",
     },
     choices: [
       {

@@ -2,7 +2,7 @@
 
 ## Description
 
-The `generativeAI` function is an asynchronous function that interacts with a Generative AI model.
+The `generativeAI` function is an asynchronous function that interacts with a Generative AI model and serves as a gateway to tap into the capabilities of generative AI, offering users the ability to leverage advanced algorithms for creative content generation, automation, and problem-solving within their applications. This documentation aims to provide a comprehensive guide on integrating and utilizing the generative AI function seamlessly in your projects.
 
 ## Parameters
 The helper function expects `GenerativeAIArguments` as an argument.

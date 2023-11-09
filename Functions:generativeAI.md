@@ -1,4 +1,4 @@
-# generativeAI Function
+# Generative AI
 
 ## Description
 

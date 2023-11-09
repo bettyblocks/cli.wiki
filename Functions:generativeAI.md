@@ -6,8 +6,6 @@ The `generativeAI` function is an asynchronous function that interacts with a Ge
 
 ## Parameters
 
-- `HelperFunctionContext`: This is an object that contains the `applicationId`.
-
 - `GenerativeAIArguments`: This is an object that contains the following properties:
   - `agent`: This is a string that represents the type of agent. The default value is `text-to-text`.
   - `authorization`: This is an object that contains the `apiKey`. The default value is an empty string.

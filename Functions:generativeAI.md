@@ -5,7 +5,44 @@
 The `generativeAI` function is an asynchronous function that interacts with a Generative AI model.
 
 ## Parameters
+The helper function expects `GenerativeAIArguments` as an argument.
 ```typescript
+const largeLanguageModels = [
+  'gpt-4',
+  'gpt-4-16k',
+  'gpt-3.5-turbo',
+  'gpt-3.5-turbo-16k',
+] as const;
+
+interface GrimoireAuth {
+  apiKey: string;
+}
+
+type LargeLanguageModel = (typeof largeLanguageModels)[number];
+
+type Agent =
+  | 'text-to-text'
+  | 'text-to-object'
+  | 'text-to-choice'
+  | 'text-to-array';
+
+interface Choice {
+  choice: string;
+  description: string;
+}
+
+interface Model {
+  model: LargeLanguageModel;
+  settings: {
+    maxNewTokens: number;
+    temperature: number;
+  };
+}
+
+interface GenerativeAIResult {
+  result: string | null;
+}
+
 interface GenerativeAIArguments {
   agent?: Agent;
   authorization: GrimoireAuth;
@@ -17,17 +54,15 @@ interface GenerativeAIArguments {
   };
 }
 ```
-
-`GenerativeAIArguments`: This is an object that contains the following properties:
-  - `agent`: This is a string that represents the type of agent. The default value is `text-to-text`.
-  - `authorization`: This is an object that contains the `apiKey`. The default value is an empty string.
-  - `params`: This is an object that contains the following properties:
-    - `prompt`: This is a string that represents the prompt for the AI model. The default value is an empty string.
-    - `model`: This is an object that contains the following properties:
-      - `model`: This is a string that represents the model to be used.
-      - `settings`: This is an object that contains the following properties:
-        - `maxNewTokens`: This is a number that represents the maximum number of new tokens. The default value is 1024.
-        - `temperature`: This is a number that represents the temperature for the AI model. The default value is 0.2.
+- `agent`: This is a string that represents the type of agent. The default value is `text-to-text`.
+- `authorization`: This is an object that contains the `apiKey`. The default value is an empty string.
+- `params`: This is an object that contains the following properties:
+  - `prompt`: This is a string that represents the prompt for the AI model. The default value is an empty string.
+  - `model`: This is an object that contains the following properties:
+    - `model`: This is a string that represents the model to be used.
+    - `settings`: This is an object that contains the following properties:
+      - `maxNewTokens`: This is a number that represents the maximum number of new tokens. The default value is 1024.
+      - `temperature`: This is a number that represents the temperature for the AI model. The default value is 0.2.
 
 ## Returns
 

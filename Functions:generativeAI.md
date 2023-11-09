@@ -58,6 +58,7 @@ interface GenerativeAIArguments {
 - `authorization`: This is an object that contains the `apiKey`. The default value is an empty string.
 - `params`: This is an object that contains the following properties:
   - `prompt`: This is a string that represents the prompt for the AI model. The default value is an empty string.
+  - `variables`: This is an object that represents the values that are used inside the prompt with `{{question}}`.
   - `model`: This is an object that contains the following properties:
     - `model`: This is a string that represents the model to be used.
     - `settings`: This is an object that contains the following properties:

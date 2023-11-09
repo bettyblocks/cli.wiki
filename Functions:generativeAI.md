@@ -57,6 +57,7 @@ interface GenerativeAIArguments {
 - `params`: This is an object that contains the following properties:
   - `prompt`: This is a string that represents the prompt for the AI model. This prompt can be improved by using [jinja templating](https://jinja.palletsprojects.com/en/latest/templates/) and the variables object. The default value is an empty string.
   - `variables`: This is an object that represents the values that are used inside the prompt with `{{question}}`.
+  - `choices`: This option is an array of `Choice` and needs to be provided when using the `text-to-choice` agent.  
   - `model`: This is an object that contains the following properties:
     - `model`: This is a string that represents the model to be used.
     - `settings`: This is an object that contains the following properties:

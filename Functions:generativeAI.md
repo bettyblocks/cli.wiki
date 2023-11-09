@@ -74,13 +74,6 @@ interface GenerativeAIResult {
 }
 ```
 
-## Errors
-
-The function throws an error if:
-- The provided model is not included in the `largeLanguageModels` array.
-- The provided agent is not a key in the `agents` object.
-- No API key is provided.
-
 ## Example
 
 In this example, we translate English into French.

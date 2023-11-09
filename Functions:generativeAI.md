@@ -73,8 +73,9 @@ interface GenerativeAIResult {
 }
 ```
 
-## Example
+## Examples
 
+### Text to text
 In this example, we translate English into French.
 
 ```javascript
@@ -87,9 +88,46 @@ const options = {
     prompt: 'Translate the following English text to French: {{text_to_translate}}',
     variables: {
       text_to_translate: "Hello, how are you?"
-    }
+    },
     model: {
       model: 'gpt-4',
+      settings: {
+        maxNewTokens: 1024,
+        temperature: 0.5,
+      },
+    },
+  },
+};
+
+const { result } = await generativeAI(options);  
+```
+
+### Text to choice
+In this example, we ask a question and it should return one of the provided choices.
+
+```javascript
+const options = {
+  agent: "text-to-choice",
+  authorization: {
+    apiKey: "your-api-key",
+  },
+  params: {
+    prompt: "Is {{title}} a movie or a series?",
+    variables: {
+      text_to_translate: "Hello, how are you?",
+    },
+    choices: [
+      {
+        choice: "Movie",
+        description: "movie",
+      },
+      {
+        choice: "Series",
+        description: "series",
+      },
+    ],
+    model: {
+      model: "gpt-4",
       settings: {
         maxNewTokens: 1024,
         temperature: 0.5,

@@ -100,7 +100,7 @@ const options = {
 };
 
 const { result } = await generativeAI(options);
-// result:   
+// result: Bonjour, comment ça va?  
 ```
 
 ### Text to choice

@@ -19,6 +19,9 @@ interface DocumentParserResult {
 
 ```
 
+#### Parser options
+The `parserOptions` have two optional options. Density specifies the image resolution. The higher the density, the better the quality of the output will be. However, higher density also means slower processing. Force image forces the document to be scanned as an image. Sometimes this can result in a better output.
+
 
 ### Returns
 A `Promise` that resolves to `DocumentParserResult` which is an object that contains the `result` which is the extracted text from the parsed document.

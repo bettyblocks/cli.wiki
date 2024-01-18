@@ -1,11 +1,24 @@
 ## Document Parser
 
 ### Description
-The `documentParser` function is an asynchronous function that takes in `DocumentParserArguments` as parameters and returns a `Promise` that resolves to `DocumentParserResult`. It is used to parse a document and extract the text content from it.
+The `documentParser` function is an asynchronous function that takes in `DocumentParserArguments` as a parameter and returns a `Promise` that resolves to `DocumentParserResult`. It is used to parse a document and extract the text content from it.
 
 ### Parameters
+```typescript
+interface DocumentParserArguments {
+  document: string;
+  parserOptions?: {
+    forceImage?: boolean;
+    density?: number;
+  };
+}
 
-- `DocumentParserArguments`: An object that contains the `document` to be parsed and `parserOptions` which is an optional parameter that can contain `forceImage` and `density`.
+interface DocumentParserResult {
+  result: string;
+}
+
+```
+
 
 ### Returns
 A `Promise` that resolves to `DocumentParserResult` which is an object that contains the `result` which is the extracted text from the parsed document.

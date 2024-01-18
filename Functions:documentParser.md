@@ -12,12 +12,20 @@ A `Promise` that resolves to `DocumentParserResult` which is an object that cont
 
 ### Example
 ```typescript
-const context = { applicationId: '123' };
-const args = { 
-  document: 'http://example.com/document.pdf', 
-  parserOptions: { forceImage: false, density: 300 } 
+const isFileProperty = (value) =>
+  value && typeof value === 'object' && 'url' in value;
+
+const parseDocument = async ({ document, density, forceImage }) => {
+  const url = isFileProperty(document) ? document?.url : document;
+
+  const { result } = await documentParser({
+    document: url,
+    parseOptions: { density, forceImage },
+  });
+
+  return {
+    result,
+  };
 };
 
-documentParser(context, args)
-  .then(result => console.log(result))
-  .catch(error => console.error(error));
+export default parseDocument;

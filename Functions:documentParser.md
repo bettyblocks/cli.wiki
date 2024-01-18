@@ -1,4 +1,4 @@
-## Function: documentParser
+## Document Parser
 
 ### Description
 The `documentParser` function is an asynchronous function that takes in `DocumentParserArguments` as parameters and returns a `Promise` that resolves to `DocumentParserResult`. It is used to parse a document and extract the text content from it.

@@ -6,7 +6,7 @@ The `documentParser` function is an asynchronous function that takes in `Documen
 ### Parameters
 ```typescript
 interface DocumentParserArguments {
-  document: string; // file URL
+  document: string; // document URL
   parserOptions?: {
     forceImage?: boolean;
     density?: number;

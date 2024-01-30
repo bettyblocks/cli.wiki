@@ -7,6 +7,7 @@ The searchCollection function simplifies the process of searching within a colle
     query,
     documents: collection?.data ?? [],
     fields: [propertyName],
+    prefilterThreshold: 0.0,
     chunk,
   });
 ```
@@ -31,6 +32,7 @@ The searchCollection function simplifies the process of searching within a colle
       query: "first",
       documents: collection.data,
       fields: ["content"],
+      prefilterThreshold: 0.0,
       chunk: false
     });
 

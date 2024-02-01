@@ -210,20 +210,85 @@ The allowPropertyName is by default false and can be enabled in order to select 
 
 ### allowFormatting
 
-The allowFormatting is by default true and can be set on false in order to disable formatting on a date/time and number like property. a good usecase to disable formatting would be the example of this would be the Order-By option.
+The allowFormatting is by default true and can be set to false in order to hide the formatting option in the split button. This would be usefull if you don't want the user to format a number for example.
 
 ```javascript
 {
-  type: 'PROPERTY',
-  label: 'Filter',
-  key: 'filter',
-  value: '',
+  type: 'VARIABLE',
+  label: 'Created at',
+  key: 'created_at',
+  value: [''],
   configuration: {
-    dependsOn: 'model',
-    allowFormatting: false,
+    allowFormatting: true,
   }
 }
 ```
+![image](https://github.com/bettyblocks/cli/assets/95226122/850bc879-5013-4a1c-b0c6-fc34180c7991)
+
+### allowedKinds
+
+When allowedKinds is defined in the configuration of an option, these property kinds will be available for the user to select in the property browser. 
+
+If allowedKinds is not defined, all the property kinds will be available.
+If allowedKinds is an empty array, all the property kinds will disabled.
+
+```javascript
+{
+  type: 'VARIABLE',
+  label: 'Value',
+  key: 'value',
+  value: [''],
+  configuration: {
+    allowedKinds: ['INTEGER', 'DECIMAL'],
+  }
+}
+```
+
+![image](https://github.com/bettyblocks/cli/assets/95226122/d76de87f-9a57-4c07-abe7-1daac83511bf)
+
+### allowedClickThroughKinds
+
+When allowedClickThroughKinds is defined in the configuration of an option, these kinds will be available for the user to click through in the property browser. 
+
+If allowedClickThroughKinds is not defined, all the the relational property kinds will be available to click through.
+If allowedClickThroughKinds is an empty array, all the relational property kinds have a disabled click through button.
+
+```javascript
+{
+  type: 'VARIABLE',
+  label: 'Value',
+  key: 'value',
+  value: [''],
+  configuration: {
+    allowedKinds: ['INTEGER', 'DECIMAL'],
+    allowedClickThroughKinds: ['BELONGS_TO'],
+  }
+}
+```
+
+![image](https://github.com/bettyblocks/cli/assets/95226122/9f928f74-fd2e-425d-bd52-b5d71b8b17fe)
+
+### allowedSplitButtonKinds
+
+When allowedSplitButtonKinds is defined in the configuration of an option, these property kinds will be available for the user. So that options like formatting value or use property name are available to select. 
+
+If allowedSplitButtonKinds is not defined, all property kinds are enabled to allow the use of the select split button options.
+If allowedSplitButtonKinds is an empty array, all property kinds have a disabled split button.
+
+```javascript
+{
+  type: 'VARIABLE',
+  label: 'Label',
+  key: 'label',
+  value: ['Number'],
+  configuration: {
+    allowedKinds: [],
+    allowedClickThroughKinds: ['BELONGS_TO'],
+    allowedSplitButtonKinds: ['INTEGER']
+  }
+}
+```
+![image](https://github.com/bettyblocks/cli/assets/95226122/1dbde658-8422-4787-8839-9b00a1de49bc)
 
 ## Option reference
 

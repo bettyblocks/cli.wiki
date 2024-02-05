@@ -17,7 +17,7 @@ The searchCollection function simplifies the process of searching within a colle
 * `documents`: The collection of documents to search in.
 * `fields`: The specific property name to focus the search on.
 * `chunk`: Whether to split a document into smaller chunks. This will improve the relevance of results.
-* `prefilterThreshold: The max discrepancy in scores between the top-scoring document and all other documents when employing a BM25 prefilter.
+* `prefilterThreshold`: The max difference in scores between the top-scoring document and all other documents when employing a BM25 prefilter.
 
 ## Example
 ```javascript

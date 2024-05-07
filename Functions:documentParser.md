@@ -6,7 +6,7 @@ The `documentParser` function is an asynchronous function that takes in `Documen
 ### Parameters
 ```typescript
 interface DocumentParserArguments {
-  document: string; // document URL
+  document: string | ArrayBuffer; // document URL or a Buffer containing a file
   parserOptions?: {
     forceImage?: boolean;
     density?: number;
@@ -26,8 +26,11 @@ The `parserOptions` have two optional options. Density specifies the image resol
 ### Returns
 A `Promise` that resolves to `DocumentParserResult` which is an object that contains the `result` which is the extracted text from the parsed document.
 
-### Example
-```typescript
+### Examples
+
+#### with url or file property
+
+```js
 const isFileProperty = (value) =>
   value && typeof value === 'object' && 'url' in value;
 
@@ -45,3 +48,30 @@ const parseDocument = async ({ document, density, forceImage }) => {
 };
 
 export default parseDocument;
+```
+
+#### with ArrayBuffer
+
+```js
+const customDocumentParser = async ({ document }) => {
+  const customOpts = {
+    // your custom fetch options
+  };
+
+  let response = await fetch(document, customOpts);
+
+  const { result } = await documentParser({
+    document: response.blob().buffer,
+    parseOptions: {
+      // same options are avaible as in the example above
+    },
+  });
+
+  return {
+    result,
+  };
+};
+
+export default customDocumentParser;
+
+```

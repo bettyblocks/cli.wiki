@@ -3,13 +3,13 @@
 An example configuration should look like the following JSON.
 ```
 {
-  "host": "https://ide-nl6.betty.services",
+  "host": "https://{{APP_IDENTIFIER}}.ide.{{BASE_DOMAIN}}",
   "applicationId": "11111111111111111111111111111111",
   "zone": "zone",
-  "fusionAuthUrl": "https://id.bettyblocks.com",
+  "fusionAuthUrl": "https://id.{{BASE_DOMAIN}}",
   "tenantId": "11111111-1111-1111-1111-111111111111",
-  "blockstoreApiUrl": "https://my.bettyblocks.com/block-store-api",
-  "schemaUrl": "https://raw.githubusercontent.com",
+  "blockstoreApiUrl": "https://my-bb.{{BASE_DOMAIN}}/block-store-api",
+  "schemaUrl": "https://json-schema.{{BASE_DOMAIN}}.com",
   "functionSchemaPath": "/bettyblocks/json-schema/master/schemas/actions/function.json",
   "builderApiUrl": "{HOST}/api/builder",
 }
@@ -20,7 +20,7 @@ An example configuration should look like the following JSON.
 * **zone:** You can leave this the same as the example configuration above.
 * **fusionAuthUrl:** This is the URL of the Betty Blocks login page. On the Betty Blocks login page, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). For example `https://id.bettyblocks.com`
 * **tenantId:** This is the unique identifier of the FusionAuth organization. You need to ask your system engineer to provide this for you.
-* **blockstoreApiUrl:** This is the domain of your block store service. The domain of My Betty Blocks can be found on the applications overview, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). After the domain you need to add the following endpoint `/block-store-api`. For example `https://my.bettyblocks.com/block-store-api`
+* **blockstoreApiUrl:** This is the domain of your block store service. The domain of My Betty Blocks can be found on the applications overview, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). After the domain you need to add the following endpoint `/block-store-api`. For example `https://my-bb.bettyblocks.com/block-store-api`
 * **schemaUrl:** This is the URL to the host domain where you have hosted your JSONSchema services. You need to ask your system engineer to provide this for you.
 * **functionSchemaPath:** This is the path to the schema definition of your actions. This JSON file checks if your actions are valid. You need to ask your system engineer to provide this for you.
 * **builderApiUrl:** You can leave this the same as the example configuration above. 

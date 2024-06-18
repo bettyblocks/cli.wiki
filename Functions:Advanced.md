@@ -1,4 +1,4 @@
-# On-premise configuration
+# On-premise block store function configuration
 
 An example configuration should look like the following JSON.
 ```

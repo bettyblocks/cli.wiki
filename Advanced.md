@@ -1,0 +1,29 @@
+# On-premise configuration
+
+An example configuration should look like the following JSON.
+```
+{
+  "host": "https://ide-nl6.betty.services",
+  "applicationId": "11111111111111111111111111111111",
+  "zone": "zone",
+  "fusionAuthUrl": "https://id.bettyblocks.com",
+  "tenantId": "11111111-1111-1111-1111-111111111111",
+  "blockstoreApiUrl": "https://my.bettyblocks.com/block-store-api",
+  "schemaUrl": "https://raw.githubusercontent.com",
+  "functionSchemaPath": "/bettyblocks/json-schema/master/schemas/actions/function.json",
+  "builderApiUrl": "{HOST}/api/builder",
+}
+```
+
+* Host: 
+* ApplicationId: This is the application to which the blocks are being published to. This can be found in the application settings underneath the options tab, it is shown on the bottom of the page.
+* zone: You can leave this the same as the example configuration above.
+* fusionAuthUrl: This is the URL of the Betty blocks login page. On the Betty blocks login page, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). For example `https://id.bettyblocks.com`
+* tenantId: This is the unique identifier of the fusion auth organization. You need to ask your system engineer to provide this for you.
+* blockstoreApiUrl: This is the domain of your block store service. You can find the My Betty Blocks domain applications overview. The domain of My Betty Blocks can be found on the applications overview, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). For example `https://my.bettyblocks.com/block-store-api`
+* schemaUrl: This is the URL to the host domain where you have hosted your JSONSchema services.
+* functionSchemaPath: This is the path to the schema definition of your actions. This JSON file checks if your actions are valid.
+* builderApiUrl: You can leave this the same as the example configuration above. 
+
+
+

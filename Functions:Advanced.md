@@ -18,8 +18,8 @@ An example configuration should look like the following JSON.
 * **Host:** 
 * **ApplicationId:** This is the application to which the blocks are being published to. This can be found in the application settings underneath the options tab, it is shown on the bottom of the page.
 * **zone:** You can leave this the same as the example configuration above.
-* **fusionAuthUrl:** This is the URL of the Betty blocks login page. On the Betty blocks login page, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). For example `https://id.bettyblocks.com`
-* **tenantId:** This is the unique identifier of the fusion auth organization. You need to ask your system engineer to provide this for you.
+* **fusionAuthUrl:** This is the URL of the Betty Blocks login page. On the Betty Blocks login page, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). For example `https://id.bettyblocks.com`
+* **tenantId:** This is the unique identifier of the FusionAuth organization. You need to ask your system engineer to provide this for you.
 * **blockstoreApiUrl:** This is the domain of your block store service. The domain of My Betty Blocks can be found on the applications overview, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). After the domain you need to add the following endpoint `/block-store-api`. For example `https://my.bettyblocks.com/block-store-api`
 * **schemaUrl:** This is the URL to the host domain where you have hosted your JSONSchema services. You need to ask your system engineer to provide this for you.
 * **functionSchemaPath:** This is the path to the schema definition of your actions. This JSON file checks if your actions are valid. You need to ask your system engineer to provide this for you.

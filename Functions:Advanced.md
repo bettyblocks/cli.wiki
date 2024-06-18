@@ -15,7 +15,7 @@ An example configuration should look like the following JSON.
 }
 ```
 
-* **Host:** This is the domain of the builder. If you're located in the dashboard of the builder, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). For example `https://ide-nl6.betty.services/`
+* **Host:** This is the domain of the builder. If you're located on the dashboard of the builder, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). For example `https://ide-nl6.betty.services/`
 * **ApplicationId:** This is the application to which the blocks are being published to. This can be found in the application settings underneath the options tab, it is shown on the bottom of the page.
 * **zone:** You can leave this the same as the example configuration above.
 * **fusionAuthUrl:** This is the URL of the Betty Blocks login page. On the Betty Blocks login page, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). For example `https://id.bettyblocks.com`

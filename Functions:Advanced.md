@@ -3,17 +3,18 @@
 An example configuration should look like the following JSON.
 ```
 {
-  "host": "https://{{APP_IDENTIFIER}}.ide.{{BASE_DOMAIN}}",
+  "host": "https://<<APP_IDENTIFIER>>.ide.<<BASE_DOMAIN>>",
   "applicationId": "11111111111111111111111111111111",
   "zone": "zone",
-  "fusionAuthUrl": "https://id.{{BASE_DOMAIN}}",
+  "fusionAuthUrl": "https://id.<<BASE_DOMAIN>>",
   "tenantId": "11111111-1111-1111-1111-111111111111",
-  "blockstoreApiUrl": "https://my-bb.{{BASE_DOMAIN}}/block-store-api",
-  "schemaUrl": "https://json-schema.{{BASE_DOMAIN}}.com",
+  "blockstoreApiUrl": "https://my-bb.<<BASE_DOMAIN>>/block-store-api",
+  "schemaUrl": "https://json-schema.<<BASE_DOMAIN>>.com",
   "functionSchemaPath": "/bettyblocks/json-schema/master/schemas/actions/function.json",
   "builderApiUrl": "{HOST}/api/builder",
 }
 ```
+**NOTE:** You need to change everything between `<<` and `>>` with your own values.
 
 * **Host:** This is the domain of the builder. If you're located on the dashboard of the builder, it will be the part of the URL from `https or http` until the sublevel domain (`.nl or .com`). For example `https://ide-nl6.betty.services/`
 * **ApplicationId:** This is the application to which the blocks are being published to. This can be found in the application settings underneath the options tab, it is shown on the bottom of the page.

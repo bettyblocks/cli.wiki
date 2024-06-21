@@ -10,7 +10,7 @@ An example configuration should look like the following JSON.
   "tenantId": "11111111-1111-1111-1111-111111111111",
   "blockstoreApiUrl": "https://my-bb.<<BASE_DOMAIN>>/block-store-api",
   "schemaUrl": "https://json-schema.<<BASE_DOMAIN>>.com",
-  "functionSchemaPath": "/bettyblocks/json-schema/master/schemas/actions/function.json",
+  "functionSchemaPath": "/schemas/actions/function.json",
   "builderApiUrl": "{HOST}/api/builder",
 }
 ```

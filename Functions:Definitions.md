@@ -1399,7 +1399,7 @@ You can provide your action functions with an icon and color as follows:
 }
 ```
 
-The available icons can be found [here](https://bettyblocks-core-icons.netlify.app/?path=/story/icons-icons--all) and
+The available icons can be found [here](https://bettyblocks-core-icons.netlify.app/?path=/docs/icons-all--docs) and
 the available colors are:
 
 - Yellow

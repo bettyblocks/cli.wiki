@@ -51,6 +51,12 @@ It is possible to use a faster build command: `npm run dev:fast`. This does not 
 **IMPORTANT:**
 This only works on files in the `src/components` and `src/prefabs` folders, not in folders outside of them or in the subfolders of `src/prefabs`. If you want to make a change outside of these two directories, `npm run build` must be executed, then the watcher `npm run dev:fast` can be used again.
 
+### Optional: offline mode
+When building components in an environment without internet access, use the `--offline` flag to improve the build speed (skips update checks and dependency checking). 
+
+Usage:
+`bb components build --offline`
+
 ### Preview Components in the Page Builder
 
 1. Create a new page in the Page Builder.

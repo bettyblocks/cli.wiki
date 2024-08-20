@@ -9,7 +9,7 @@ An example configuration should look like the following JSON.
   "fusionAuthUrl": "https://id.<<BASE_DOMAIN>>",
   "tenantId": "11111111-1111-1111-1111-111111111111",
   "blockstoreApiUrl": "https://my-bb.<<BASE_DOMAIN>>/block-store-api",
-  "schemaUrl": "https://json-schema.<<BASE_DOMAIN>>.com",
+  "schemaUrl": "https://json-schema.<<BASE_DOMAIN>>",
   "functionSchemaPath": "/schemas/actions/function.json",
   "builderApiUrl": "{HOST}/api/builder",
 }

@@ -29,7 +29,7 @@ An example configuration should look like the following JSON.
 # FAQ
 
 ## How do I solve a verify certificate error while publishing my functions?
-It is possible that you get an error while trying to publish your functions to your application. If the error shows the following reason: `reason: unable to verify the first certificate`, it is most likely that some services are hosted with a custom certificate. To fix this issue you need to add the certificate to Node. This can be done with the following command:
+It is possible that you get an error while trying to publish your functions to your application. If the error shows the following reason: `unable to verify the first certificate`, it is most likely that some services are hosted with a custom certificate. To fix this issue you need to add the certificate to Node. This can be done with the following command:
 ```
 export NODE_EXTRA_CA_CERTS=<<YOUR CA CERTIFICATE FILE PATH>>
 ```

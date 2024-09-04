@@ -16,7 +16,7 @@
     * [Style names & overwrites](https://github.com/bettyblocks/cli/wiki/Components:Style-names-&-overwrites)
     * [Reconfigure](https://github.com/bettyblocks/cli/wiki/Reconfigure)
     * [Add child](https://github.com/bettyblocks/cli/wiki/Add-child)
-    * [OptionRef](https://github.com/bettyblocks/cli/wiki/OptionRef)
+      * [OptionRef](https://github.com/bettyblocks/cli/wiki/OptionRef)
   * [Components](https://github.com/bettyblocks/cli/wiki/Components:Components)
     * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Components:Component-Helpers)
     * [Component Hooks](https://github.com/bettyblocks/cli/wiki/Components:Component-Hooks)

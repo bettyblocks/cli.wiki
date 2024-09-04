@@ -1,5 +1,3 @@
-## Add child
-
 With the add child option it is possible to define a set of prefabs (which can be added by the pagebuilder user) to a parent component.
 
 For example, a dataTableColumn (child) to a dataTable (parent)
@@ -52,20 +50,5 @@ Then add the option like this:
 
 An example of the addChild can be found in the material-ui-component-set datatable:
 `src/prefabs/structures/DataTable/options/index.ts`
-
----
-
-## AddChildWizardType
-
-The `addChildWizardType` determines what kind of modal should be opened. 
-Currently it is possible to use the `PropertySelector` or the `ChildSelector`.
-
-### PropertySelector
-This opens a modal with a property to select. 
-For this modal it's required to have a parent component with a model selected (datacontainer, datatable) or else you cannot select a property.
-
-### ChildSelector
-This opens a modal with options marked with the `showInAddChild` key. 
-Any option of the defined child can be shown here.
 
 ---

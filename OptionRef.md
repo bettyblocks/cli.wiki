@@ -97,9 +97,9 @@ Variable option:
 
 When you click the addChild button you only want to show a property select and save the property information to multiple components:  
 
-* The label to a text component to show which property it is
-* The value to another text component to show the value of the property
-* And the value again to a conditional component so that it only shows your components if the value is not empty
+* The property label to a text component to show which property it is
+* The property value to another text component to show the value of the property
+* And the property value again to a conditional component so that it only shows your components if the value is not empty
 
 Component tree:  
 ![image](https://github.com/user-attachments/assets/2feb5298-8b65-4226-8009-bbd430f0a486)

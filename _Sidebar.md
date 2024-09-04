@@ -18,6 +18,7 @@
     * [Add child](https://github.com/bettyblocks/cli/wiki/Add-child)
       * [optionRef](https://github.com/bettyblocks/cli/wiki/OptionRef)
       * [createAction](https://github.com/bettyblocks/cli/wiki/createAction)
+      * [createProperty](https://github.com/bettyblocks/cli/wiki/createProperty)
   * [Components](https://github.com/bettyblocks/cli/wiki/Components:Components)
     * [Component Helpers](https://github.com/bettyblocks/cli/wiki/Components:Component-Helpers)
     * [Component Hooks](https://github.com/bettyblocks/cli/wiki/Components:Component-Hooks)

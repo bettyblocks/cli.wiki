@@ -16,12 +16,13 @@ AddChild:
 Component in canvas:  
 ![image](https://github.com/user-attachments/assets/e2b59b3f-e6d4-4b24-b2eb-23c40a37aa5f)
 
-Component in runtime:
+Component in runtime:  
 ![image](https://github.com/user-attachments/assets/18b129ac-4fa8-43de-9d68-897e10001b1d)
 
 ## Component (with property selector)
 
-```Component(
+```
+Component(
   {
     options: {
       ...componentOptions,
@@ -35,7 +36,8 @@ Component in runtime:
     },
   },
   [],
-)```
+)
+```
 
 This component has:
 * A property option to select and save the property
@@ -44,7 +46,8 @@ This component has:
 
 ## Text component (to inherit the property label)
 
-```Text(
+```
+Text(
   {
     options: {
       ...textOptions,
@@ -58,7 +61,8 @@ This component has:
     }
   }, 
   []
-)```
+)
+```
 
 This component has:
 * A content option to store the label text
@@ -69,7 +73,8 @@ This component has:
 
 ## Text component (to inherit the property value)
 
-```Text(
+```
+Text(
   {
     options: {
       ...textOptions,
@@ -83,7 +88,8 @@ This component has:
     }
   }, 
   []
-)```
+)
+```
 
 This component has:
 * A content option to store the value
@@ -93,7 +99,8 @@ This component has:
 
 ## Conditional component (to inherit the property value)
 
-```Conditional(
+```
+Conditional(
   {
     options: {
       ...conditionalOptions,
@@ -120,18 +127,22 @@ This component has:
 Make sure that for every property you want to distribute, the id key is unique. 
 A good practice is to combine it like this `{component}{option}ref` and optionally add a unique id
 
-```optionRef: {
+```
+optionRef: {
   id: '#componentPropertyRef',
-},```
+},
+```
 
 # sourceId key
 The `sourceId` key is related to the id key where you want to inherit from.
 You can have multiple option with the same sourceId key, to inherit information from the same source
 
-```optionRef: {
+```
+optionRef: {
   sourceId: '#componentPropertyRef',
   inherit: 'label'
-}```
+}
+```
 
 # Inherit key
 

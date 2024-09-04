@@ -68,9 +68,9 @@ Screenshot id property:
 
 **Array with object**  
 
-This will set the value of an option to an array with an object and the keys `name`, `id` and `type`.  
+In case of a variable option, you want to set the value to an array with object, so it contains a nugget of the selected property. 
 
-`type: 'PROPERTY'`  
+`type: 'PROPERTY'`:  
 ```
 optionRef: {
   sourceId: '#componentPropertyRef',
@@ -81,7 +81,7 @@ In case of a variable option this will result in a nugget like this:
 ![image](https://github.com/user-attachments/assets/25c472e2-4438-4c44-9c76-628a979e295d)
 
 
-`type 'PROPERTY_LABEL'`   
+`type 'PROPERTY_LABEL'`:  
 ```
 optionRef: {
   sourceId: '#componentPropertyRef',

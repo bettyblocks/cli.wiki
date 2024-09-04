@@ -77,7 +77,7 @@ optionRef: {
   inherit: [{ name: '$name', id: '$id', type: 'PROPERTY' }]
 }
 ```  
-In case of a variable option this will result in a nugget like this:  
+Variable option:  
 ![image](https://github.com/user-attachments/assets/25c472e2-4438-4c44-9c76-628a979e295d)
 
 
@@ -88,7 +88,7 @@ optionRef: {
   inherit: [{ name: '$name', id: '$id', type: 'PROPERTY_LABEL' }]
 }
 ```  
-In case of a variable option this will result in a nugget like this:  
+Variable option:  
 ![image](https://github.com/user-attachments/assets/6725ed70-eac6-437a-a314-32c758f0a9ac)
 
 

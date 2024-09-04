@@ -30,6 +30,8 @@ optionRef: {
 
 The `inherit` key allows you to choose what to inherit from the selected property.  
 
+***
+
 **Name**  
 
 This will use the `database name` of the property.  
@@ -44,6 +46,8 @@ optionRef: {
 Screenshot id property:  
 ![image](https://github.com/user-attachments/assets/dda503b4-a704-4fee-9bba-e87de3177f0c)
 
+
+***
 
 **Label**  
 
@@ -60,6 +64,7 @@ optionRef: {
 Screenshot id property:  
 ![image](https://github.com/user-attachments/assets/733872bd-8277-4962-a932-4e16b5b0a141)
 
+***
 
 **Array with object**  
 

@@ -118,14 +118,14 @@ Conditional(
 )
 ```
 
-This component has:
+This component has:  
 * A variable option to store the property value
 * An optionRef with:
   * a sourceId with `#componentPropertyRef` to point to the Component property option
   * an inherit with an array to say that it should inherit the value of the property 
 
-# Id key
-Make sure that for every property you want to distribute, the id key is unique. 
+# Id key  
+Make sure that for every property you want to distribute, the id key is unique.  
 A good practice is to combine it like this `{component}{option}ref` and optionally add a unique id
 
 ```

@@ -2,6 +2,38 @@ The OptionRef allows you to inherit values/information from a property option vi
 
 This way you can configure your combined components (children) to distribute information of that property to multiple components.
 
+
+# Id key  
+Make sure that for every property you want to distribute, the id key is unique.  
+A good practice is to combine it like this `{component}{option}ref` and optionally add a unique id
+
+```
+optionRef: {
+  id: '#componentPropertyRef',
+},
+```
+
+# sourceId key
+The `sourceId` key is related to the id key where you want to inherit from.
+You can have multiple option with the same sourceId key, to inherit information from the same source
+
+```
+optionRef: {
+  sourceId: '#componentPropertyRef',
+  inherit: 'label'
+}
+```
+
+# Inherit key
+
+The `inherit` key can have different values:
+ - `name`: this will use the `database name` of the property. for example: In case of the id property, `id` will be set
+ - `label`: this will use the `name` of the model property. for example: In case of the id property, `Id` (with a capital letter) will be set
+ -  `[{ name: '$name', id: '$id', type: 'PROPERTY' }]`: This can be used for variable options to store the property value as an object instead of a hardcoded text.
+ -  `[{ name: '$name', id: '$id', type: 'PROPERTY_LABEL' }]`: This can be used for variable options to store the property label as an object instead of a hardcoded text.
+
+
+
 **For example:**  
 When you click the addChild button you only want to show a property select and save the property information to multiple components:  
 * The label to a text component to show which property it is
@@ -123,32 +155,3 @@ This component has:
 * An optionRef with:
   * a sourceId with `#componentPropertyRef` to point to the Component property option
   * an inherit with an array to say that it should inherit the value of the property 
-
-# Id key  
-Make sure that for every property you want to distribute, the id key is unique.  
-A good practice is to combine it like this `{component}{option}ref` and optionally add a unique id
-
-```
-optionRef: {
-  id: '#componentPropertyRef',
-},
-```
-
-# sourceId key
-The `sourceId` key is related to the id key where you want to inherit from.
-You can have multiple option with the same sourceId key, to inherit information from the same source
-
-```
-optionRef: {
-  sourceId: '#componentPropertyRef',
-  inherit: 'label'
-}
-```
-
-# Inherit key
-
-The `inherit` key can have different values:
- - `name`: this will use the `database name` of the property. for example: In case of the id property, `id` will be set
- - `label`: this will use the `name` of the model property. for example: In case of the id property, `Id` (with a capital letter) will be set
- -  `[{ name: '$name', id: '$id', type: 'PROPERTY' }]`: This can be used for variable options to store the property value as an object instead of a hardcoded text.
- -  `[{ name: '$name', id: '$id', type: 'PROPERTY_LABEL' }]`: This can be used for variable options to store the property label as an object instead of a hardcoded text.

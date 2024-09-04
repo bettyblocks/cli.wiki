@@ -1,8 +1,8 @@
-The OptionRef allows you to inherit values/information from a property option via the addChild/onDrop popup.
-This way you can configure your combined components (children) to have different information of that property.
+The OptionRef allows you to inherit values/information from a property option via the addChild/onDrop popup.  
+This way you can configure your combined components (children) to distribute information of that property to multiple components.
 
-**For example:**
-When you click the addChild button you only want to show a property select and save the property information to multiple components:
+**For example:**  
+When you click the addChild button you only want to show a property select and save the property information to multiple components:  
 * The label to a text component to show which property it is
 * The value to another text component to show the value of the property
 * And the value again to a conditional component so that it only shows your components if the value is not empty

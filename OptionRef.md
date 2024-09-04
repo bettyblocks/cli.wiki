@@ -42,7 +42,7 @@ Screenshot id property:
 ![image](https://github.com/user-attachments/assets/dda503b4-a704-4fee-9bba-e87de3177f0c)
 
 
-**Label ** 
+**Label**  
 This will use the `label` of the model property.  
 In case of the id property, `Id` (with a capital letter) will be set
 

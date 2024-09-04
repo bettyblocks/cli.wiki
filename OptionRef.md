@@ -3,7 +3,8 @@ The OptionRef allows you to inherit values/information from a property option vi
 This way you can configure your combined components (children) to distribute information of that property to multiple components.
 
 
-# Id key  
+# Id  
+
 Make sure that for every property you want to distribute, the id key is unique.  
 A good practice is to combine it like this `{component}{option}ref` and optionally add a unique id
 
@@ -13,7 +14,8 @@ optionRef: {
 },
 ```
 
-# sourceId key
+# sourceId  
+ 
 The `sourceId` key is related to the id key where you want to inherit from.
 You can have multiple option with the same sourceId key, to inherit information from the same source
 
@@ -24,7 +26,7 @@ optionRef: {
 }
 ```
 
-# Inherit key
+# Inherit  
 
 The `inherit` key allows you to choose what to inherit from the selected property.  
 

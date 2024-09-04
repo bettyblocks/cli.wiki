@@ -26,16 +26,67 @@ optionRef: {
 
 # Inherit key
 
-The `inherit` key can have different values:
- - `name`: this will use the `database name` of the property. for example: In case of the id property, `id` will be set
- - `label`: this will use the `name` of the model property. for example: In case of the id property, `Id` (with a capital letter) will be set
- -  `[{ name: '$name', id: '$id', type: 'PROPERTY' }]`: This can be used for variable options to store the property value as an object instead of a hardcoded text.
- -  `[{ name: '$name', id: '$id', type: 'PROPERTY_LABEL' }]`: This can be used for variable options to store the property label as an object instead of a hardcoded text.
+The `inherit` key allows you to choose what to inherit from the selected property.  
+
+## Name
+This will use the `database name` of the property.  
+In case of the id property, `id` (snake_case) will be set
+
+```
+optionRef: {
+  sourceId: '#componentPropertyRef',
+  inherit: 'name'
+}
+```  
+Screenshot id property:
+![image](https://github.com/user-attachments/assets/dda503b4-a704-4fee-9bba-e87de3177f0c)
+
+
+## Label  
+This will use the `label` of the model property.  
+In case of the id property, `Id` (with a capital letter) will be set
+
+```
+optionRef: {
+  sourceId: '#componentPropertyRef',
+  inherit: 'label'
+}
+```  
+
+Screenshot id property:
+![image](https://github.com/user-attachments/assets/733872bd-8277-4962-a932-4e16b5b0a141)
+
+
+## Array with object
+This will set the value of an option to an array with an object and the keys `name`, `id` and `type`.
+
+### type: 'PROPERTY'
+```
+optionRef: {
+  sourceId: '#componentPropertyRef',
+  inherit: [{ name: '$name', id: '$id', type: 'PROPERTY' }]
+}
+```  
+In case of a variable option this will result in a nugget like this:  
+![image](https://github.com/user-attachments/assets/25c472e2-4438-4c44-9c76-628a979e295d)
+
+
+### type 'PROPERTY_LABEL'
+```
+optionRef: {
+  sourceId: '#componentPropertyRef',
+  inherit: [{ name: '$name', id: '$id', type: 'PROPERTY_LABEL' }]
+}
+```  
+In case of a variable option this will result in a nugget like this:  
+![image](https://github.com/user-attachments/assets/6725ed70-eac6-437a-a314-32c758f0a9ac)
 
 
 
-**For example:**  
+# Use case  
+
 When you click the addChild button you only want to show a property select and save the property information to multiple components:  
+
 * The label to a text component to show which property it is
 * The value to another text component to show the value of the property
 * And the value again to a conditional component so that it only shows your components if the value is not empty

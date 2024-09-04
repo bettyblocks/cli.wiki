@@ -28,7 +28,7 @@ optionRef: {
 
 The `inherit` key allows you to choose what to inherit from the selected property.  
 
-## Name
+**Name**
 This will use the `database name` of the property.  
 In case of the id property, `id` (snake_case) will be set
 
@@ -38,11 +38,11 @@ optionRef: {
   inherit: 'name'
 }
 ```  
-Screenshot id property:
+Screenshot id property:  
 ![image](https://github.com/user-attachments/assets/dda503b4-a704-4fee-9bba-e87de3177f0c)
 
 
-## Label  
+**Label ** 
 This will use the `label` of the model property.  
 In case of the id property, `Id` (with a capital letter) will be set
 
@@ -53,14 +53,14 @@ optionRef: {
 }
 ```  
 
-Screenshot id property:
+Screenshot id property:  
 ![image](https://github.com/user-attachments/assets/733872bd-8277-4962-a932-4e16b5b0a141)
 
 
-## Array with object
-This will set the value of an option to an array with an object and the keys `name`, `id` and `type`.
+**Array with object**  
+This will set the value of an option to an array with an object and the keys `name`, `id` and `type`.  
 
-### type: 'PROPERTY'
+`type: 'PROPERTY'`  
 ```
 optionRef: {
   sourceId: '#componentPropertyRef',
@@ -71,7 +71,7 @@ In case of a variable option this will result in a nugget like this:
 ![image](https://github.com/user-attachments/assets/25c472e2-4438-4c44-9c76-628a979e295d)
 
 
-### type 'PROPERTY_LABEL'
+`type 'PROPERTY_LABEL'`  
 ```
 optionRef: {
   sourceId: '#componentPropertyRef',

@@ -7,13 +7,13 @@ When you click the addChild button you only want to show a property select and s
 * The value to another text component to show the value of the property
 * And the value again to a conditional component so that it only shows your components if the value is not empty
 
-Component tree:
+Component tree:  
 ![image](https://github.com/user-attachments/assets/2feb5298-8b65-4226-8009-bbd430f0a486)
 
-AddChild:
+AddChild:  
 ![image](https://github.com/user-attachments/assets/99dd1594-c70f-489a-a624-5114e97489b8)
 
-Component in canvas:
+Component in canvas:  
 ![image](https://github.com/user-attachments/assets/e2b59b3f-e6d4-4b24-b2eb-23c40a37aa5f)
 
 Component in runtime:

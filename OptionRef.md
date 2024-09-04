@@ -17,7 +17,7 @@ optionRef: {
 # sourceId  
  
 The `sourceId` key is related to the id key where you want to inherit from.
-You can have multiple option with the same sourceId key, to inherit information from the same source
+You can have multiple options with the same sourceId key, to inherit information from the same property
 
 ```
 optionRef: {

@@ -1,105 +1,150 @@
-The OptionRef allows you to inherit values/information from a property option via the addChild/onDrop popup.  
+The OptionRef allows you to **inherit** information from a **[property](https://github.com/bettyblocks/cli/wiki/Components:Component-Options#property) option** via the [addChild](https://github.com/bettyblocks/cli/wiki/Add-child) popup.  
+This way you can configure your components to distribute information of a property to multiple components.
 
-This way you can configure your components to distribute information of a property to multiple (children) components.
+## Source & Receiver
 
+When using the OptionRef, you need at least two components:
 
-# Id  
+1. A component with a property option (the source):
+
+   ```javascript
+   Component(
+     {
+       options: {
+         ...componentOptions,
+         property: property("Property", {
+           value: "",
+           showInAddChild: true,
+
+           // property optionRef with the id #componentPropertyRef
+           optionRef: {
+             id: "#componentPropertyRef",
+           },
+         }),
+       },
+     },
+     []
+   );
+   ```
+
+2. A component which receives property info (the receiver):
+
+   ```javascript
+   Text(
+     {
+       options: {
+         ...textOptions,
+         contentOption: variable("Content", {
+           value: [],
+
+           // inherit 'name' from the option with optionRef id #componentPropertyRef
+           optionRef: {
+             sourceId: "#componentPropertyRef",
+             inherit: "name",
+           },
+         }),
+       },
+     },
+     []
+   );
+   ```
+
+## Keys
+
+### id
 
 Make sure that for every property you want to distribute, the id key is unique.  
 A good practice is to combine it like this `{component}{option}ref` and optionally add a unique id
 
-```
+```javascript
 optionRef: {
   id: '#componentPropertyRef',
 },
 ```
 
-# sourceId  
- 
+<hr>
+
+### sourceId
+
 The `sourceId` key is related to the id key where you want to inherit from.
 You can have multiple options with the same sourceId key, to inherit information from the same property
 
-```
+```javascript
 optionRef: {
   sourceId: '#componentPropertyRef',
   inherit: 'label'
 }
 ```
 
-# Inherit  
+<hr>
+
+### Inherit
 
 The `inherit` key allows you to choose what to inherit from the selected property.  
+These are the current available inherit values you can use:
 
-***
+1. **Name**  
+   This will use the `database name` of the property.  
+   In case of the id property, `id` (snake_case) will be set
 
-**Name**  
+   ```javascript
+   optionRef: {
+     sourceId: '#componentPropertyRef',
+     inherit: 'name'
+   }
+   ```
 
-This will use the `database name` of the property.  
-In case of the id property, `id` (snake_case) will be set
+   Screenshot id property:  
+    ![image](https://github.com/user-attachments/assets/dda503b4-a704-4fee-9bba-e87de3177f0c)
 
-```
-optionRef: {
-  sourceId: '#componentPropertyRef',
-  inherit: 'name'
-}
-```  
-Screenshot id property:  
-![image](https://github.com/user-attachments/assets/dda503b4-a704-4fee-9bba-e87de3177f0c)
+2. **Label**  
+   This will use the `label` of the model property.  
+   In case of the id property, `Id` (with a capital letter) will be set
 
+   ```javascript
+   optionRef: {
+     sourceId: '#componentPropertyRef',
+     inherit: 'label'
+   }
+   ```
 
-***
+   Screenshot id property:  
+   ![image](https://github.com/user-attachments/assets/733872bd-8277-4962-a932-4e16b5b0a141)
 
-**Label**  
+3. **Array with object**  
+   In case of a variable option, you want to set the value to an array with an object, so it contains a nugget of the selected property.
 
-This will use the `label` of the model property.  
-In case of the id property, `Id` (with a capital letter) will be set
+   - `type: 'PROPERTY'`:
 
-```
-optionRef: {
-  sourceId: '#componentPropertyRef',
-  inherit: 'label'
-}
-```  
+     ```javascript
+     optionRef: {
+       sourceId: '#componentPropertyRef',
+       inherit: [{ name: '$name', id: '$id', type: 'PROPERTY' }]
+     }
+     ```
 
-Screenshot id property:  
-![image](https://github.com/user-attachments/assets/733872bd-8277-4962-a932-4e16b5b0a141)
+     This will create a nugget which inherits the property **value**:  
+     ![image](https://github.com/user-attachments/assets/25c472e2-4438-4c44-9c76-628a979e295d)
 
-***
+   - `type 'PROPERTY_LABEL'`:
 
-**Array with object**  
+     ```javascript
+     optionRef: {
+       sourceId: '#componentPropertyRef',
+       inherit: [{ name: '$name', id: '$id', type: 'PROPERTY_LABEL' }]
+     }
+     ```
 
-In case of a variable option, you want to set the value to an array with object, so it contains a nugget of the selected property. 
+     This will create a nugget which inherits the property **label**:  
+     ![image](https://github.com/user-attachments/assets/6725ed70-eac6-437a-a314-32c758f0a9ac)
 
-`type: 'PROPERTY'`:  
-```
-optionRef: {
-  sourceId: '#componentPropertyRef',
-  inherit: [{ name: '$name', id: '$id', type: 'PROPERTY' }]
-}
-```  
-Variable option:  
-![image](https://github.com/user-attachments/assets/25c472e2-4438-4c44-9c76-628a979e295d)
+## Use case
 
+When you click the addChild button you only want to show a property select and save the property information to multiple components:
 
-`type 'PROPERTY_LABEL'`:  
-```
-optionRef: {
-  sourceId: '#componentPropertyRef',
-  inherit: [{ name: '$name', id: '$id', type: 'PROPERTY_LABEL' }]
-}
-```  
-Variable option:  
-![image](https://github.com/user-attachments/assets/6725ed70-eac6-437a-a314-32c758f0a9ac)
-
-
-
-# Use case  
-
-When you click the addChild button you only want to show a property select and save the property information to multiple components:  
-
-* The property label to a text component to show which property it is
-* The property value to another text component to show the value of the property
-* And the property value again to a conditional component so that it only shows your components if the value is not empty
+- The property label to a text component to show which property it is
+- The property value to another text component to show the value of the property
+- And the property value again to a conditional component so that it only shows your components if the value is not empty
 
 Component tree:  
 ![image](https://github.com/user-attachments/assets/2feb5298-8b65-4226-8009-bbd430f0a486)
@@ -115,104 +160,107 @@ Component in runtime:
 
 ## Component (with property selector)
 
-```
+```javascript
 Component(
   {
     options: {
       ...componentOptions,
-      property: property('Property', {
-        value: '',
+      property: property("Property", {
+        value: "",
         showInAddChild: true,
         optionRef: {
-          id: '#componentPropertyRef',
+          id: "#componentPropertyRef",
         },
       }),
     },
   },
-  [],
-)
+  []
+);
 ```
 
 This component has:
-* A property option to select and save the property
-* A showInAddChild key to show the property selector in the addChild popup
-* An optionRef key with the id `#componentPropertyRef` to identify the information source
+
+- A property option to select and save the property
+- A showInAddChild key to show the property selector in the addChild popup
+- An optionRef key with the id `#componentPropertyRef` to identify the information source
 
 ## Text component (to inherit the property label)
 
-```
+```javascript
 Text(
   {
     options: {
       ...textOptions,
-      content: variable('Content', { 
+      content: variable("Content", {
         value: [],
         optionRef: {
-          sourceId: '#componentPropertyRef',
-          inherit: [{ name: '$name', id: '$id', type: 'PROPERTY_LABEL' }],
+          sourceId: "#componentPropertyRef",
+          inherit: [{ name: "$name", id: "$id", type: "PROPERTY_LABEL" }],
         },
       }),
-    }
-  }, 
+    },
+  },
   []
-)
+);
 ```
 
 This component has:
-* A content option to store the label text
-* An optionRef with:
-  * a sourceId with `#componentPropertyRef` to point to the Component property option
-  * an inherit with an array to say that it should inherit the label of the property 
 
+- A content option to store the label text
+- An optionRef with:
+  - a sourceId with `#componentPropertyRef` to point to the Component property option
+  - an inherit with an array to say that it should inherit the label of the property
 
 ## Text component (to inherit the property value)
 
-```
+```javascript
 Text(
   {
     options: {
       ...textOptions,
-      content: variable('Content', { 
+      content: variable("Content", {
         value: [],
         optionRef: {
-          sourceId: '#componentPropertyRef',
-          inherit: [{ name: '$name', id: '$id', type: 'PROPERTY' }],
+          sourceId: "#componentPropertyRef",
+          inherit: [{ name: "$name", id: "$id", type: "PROPERTY" }],
         },
       }),
-    }
-  }, 
+    },
+  },
   []
-)
+);
 ```
 
 This component has:
-* A content option to store the value
-* An optionRef with:
-  * a sourceId with `#componentPropertyRef` to point to the Component property option
-  * an inherit with an array to say that it should inherit the value of the property 
+
+- A content option to store the value
+- An optionRef with:
+  - a sourceId with `#componentPropertyRef` to point to the Component property option
+  - an inherit with an array to say that it should inherit the value of the property
 
 ## Conditional component (to inherit the property value)
 
-```
+```javascript
 Conditional(
   {
     options: {
       ...conditionalOptions,
-      left: variable('Conditional property', {
+      left: variable("Conditional property", {
         value: [],
         optionRef: {
-          sourceId: '#componentPropertyRef',
-          inherit: [{ name: '$name', id: '$id', type: 'PROPERTY' }],
+          sourceId: "#componentPropertyRef",
+          inherit: [{ name: "$name", id: "$id", type: "PROPERTY" }],
         },
       }),
-    }
-  }, 
-  [],
-)
+    },
+  },
+  []
+);
 ```
 
-This component has:  
-* A variable option to store the property value
-* An optionRef with:
-  * a sourceId with `#componentPropertyRef` to point to the Component property option
-  * an inherit with an array to say that it should inherit the value of the property 
+This component has:
+
+- A variable option to store the property value
+- An optionRef with:
+  - a sourceId with `#componentPropertyRef` to point to the Component property option
+  - an inherit with an array to say that it should inherit the value of the property

@@ -1,4 +1,4 @@
-The OptionRef allows you to **inherit** information from a **[property](https://github.com/bettyblocks/cli/wiki/Components:Component-Options#property) option** via the [addChild](https://github.com/bettyblocks/cli/wiki/Add-child) popup.  
+The OptionRef allows you to **inherit** information from a **[property option](https://github.com/bettyblocks/cli/wiki/Components:Component-Options#property)** via the [addChild](https://github.com/bettyblocks/cli/wiki/Add-child) popup.  
 This way you can configure your components to distribute information of a property to multiple components.
 
 ## Source & Receiver
@@ -112,7 +112,7 @@ These are the current available inherit values you can use:
    ![image](https://github.com/user-attachments/assets/733872bd-8277-4962-a932-4e16b5b0a141)
 
 3. **Array with object**  
-   In case of a variable option, you want to set the value to an array with an object, so it contains a nugget of the selected property.
+   In case of a [variable option](https://github.com/bettyblocks/cli/wiki/Components:Component-Options#variable), you want to set the value to an array with an object, so it contains a nugget of the selected property.
 
    - `type: 'PROPERTY'`:
 

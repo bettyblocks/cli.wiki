@@ -1,6 +1,6 @@
 ## DataAPI
 
-In order to work with application data in functions, the runtime exposes the `gql` helper, which connects with the [DataAPI](https://academy.bettyblocks.com/documentation/api/data-api/getting-started-with-the-data-api-338036).
+In order to work with application data in functions, the runtime exposes the `gql` helper, which connects with the [DataAPI](https://docs.bettyblocks.com/en/articles/5775378-getting-started-with-the-data-api).
 All of the queries available in the DataAPI are available with the gql helper. 
 Next to this, we also supported mutations to create, update and delete data. 
 

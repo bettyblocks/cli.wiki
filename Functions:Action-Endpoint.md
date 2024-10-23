@@ -6,6 +6,8 @@ This makes it possible to call an action using normal HTTP methods (GET/POST/PUT
 
 Normally actions can be called using a GraphQL request, however sometimes it can be handier/necessary to call these using standard HTTP methods. For instance callbacks for authentication. This also makes it possible to change the behaviour of the request itself. For instance setting some headers / changing the http status code.
 
+For 'simple' use-cases it is possible to not use custom functions. [This block](https://my.bettyblocks.com/block-store/01022068-32f9-4e71-983f-ea3dc365d013) makes it possible to format the output of an action using the action builder.
+
 ## Restrictions
 
 Currently it is not possible to do a request containing non-text bodies. 

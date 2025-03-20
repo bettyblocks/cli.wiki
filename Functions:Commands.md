@@ -37,7 +37,7 @@ Publishing can be done with:
 `bb functions publish`
 
 **Note:** The first time you publish your functions for your application, you will be asked for your application's ID.
-See [this post](https://docs.bettyblocks.com/en/articles/5598064-betty-blocks-application-id-uuid) on how to find your application-id
+See [this post](https://docs.bettyblocks.com/locating-your-betty-blocks-application-id-uuid) on how to find your application-id
 
 Example:
 ```

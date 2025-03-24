@@ -139,7 +139,8 @@ mutation {
 }
 `
 ​
-const { data, errors } = await gql(mutation, { input: { taskId: "unique:123", task: "Updated Task" }, uniqueBy: ["taskId"]});
+// externalId is a property on the Task model, for instance an identifier from an external system/service
+const { data, errors } = await gql(mutation, { input: { externalId: "unique:123", task: "Updated Task" }, uniqueBy: ["externalId"]});
 ```
 ​
 ## Upsert many Tasks

@@ -147,8 +147,9 @@ const { data, errors } = await gql(mutation, { input: { externalId: "unique:123"
 ​
 This mutation can be used to update or insert multiple Tasks at the same time. The $input expects a list of Task data, each with its own id and properties. For each item in the list, the mutation will first check if there is already a record with the same id. If a record exists, it will be updated with the data from the item. If there is no record with this id, it will be created with the given input.
 ​
-Example use case:
-​
+
+Example use cases:
+
 1. Fetch records from your inventory which the status "old" or "unprocessed"
 2. Process inventory items and set the new status
 3. Update the entire inventory in one mutation, using upsertMany
@@ -169,6 +170,8 @@ const { data, errors } = await gql(mutation, { input: [
     { id: 3, task: "Build todo application" },
 ]});
 ```
+
+Upsert many can also have a uniqueBy argument just like the single upsert mutation.
 ​
 ## Changing relationships
 ​

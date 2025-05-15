@@ -1,7 +1,7 @@
 # On-premise block store function configuration
 
 An example configuration should look like the following JSON.
-```
+```json
 {
   "host": "https://<<APP_IDENTIFIER>>.ide.<<BASE_DOMAIN>>",
   "applicationId": "11111111111111111111111111111111",
@@ -33,4 +33,13 @@ It is possible that you get an error while trying to publish your functions to y
 ```
 export NODE_EXTRA_CA_CERTS=<<YOUR CA CERTIFICATE FILE PATH>>
 ```
+
+Or by adding the key `agentOptions` to your config.json with the value:
+
+```json
+{
+    "ca": "<<YOUR CA CERTIFICATE FILE PATH>>"
+}
+```
+
 

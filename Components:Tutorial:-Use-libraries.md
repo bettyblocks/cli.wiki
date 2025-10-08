@@ -5,10 +5,10 @@ The easiest way to use libraries is to bundle them yourself. You can use the `bb
 ```bash
 $ bb bundle init hello-world
 Bundle succesfully initialized in directory 'hello-world'.
-$ cd hello-world/ && yarn
+$ cd hello-world/ && bun i
 ```
 
-Now you're all set to start bundling your own dependencies. The project that has been set up is just a regular webpack project. You can use `yarn build` to create your dist file, the output is located in `dist/bundle.umd.js`.
+Now you're all set to start bundling your own dependencies. The project that has been set up is just a regular webpack project. You can use `bun run build` to create your dist file, the output is located in `dist/bundle.umd.js`.
 
 ## Installing a React component library
 
@@ -24,7 +24,7 @@ In this example we're going to install the [Grommet](https://www.npmjs.com/packa
 Install the Grommet library:
 
 ```bash
-$ yarn add grommet styled-components
+$ bun add grommet styled-components
 ```
 
 Include Grommet in `src/index.js` by adding the following code:
@@ -38,7 +38,7 @@ window.Grommet = Grommet;
 Run the build command:
 
 ```bash
-$ yarn build
+$ bun run build
 ```
 
 Upload the Grommet bundle located in `dist/bundle.umd.js` by following the steps below. You can now use Grommet inside your components 🎉:

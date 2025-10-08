@@ -4,7 +4,7 @@ Find out from [this tutorial](https://github.com/bettyblocks/cli/wiki/Components
 
 ## Why don't Components I drag onto the canvas reflect my changes?
 
-You need to rebuild your Component Set with `bb components build`, or better yet, enable hot-reloading with `yarn dev`. This way you're serving code that include your changes. If this still doesn't work, disable/clear your browser cache.
+You need to rebuild your Component Set with `bb components build`, or better yet, enable hot-reloading with `bun run dev`. This way you're serving code that include your changes. If this still doesn't work, disable/clear your browser cache.
 
 ## How do I link to another Page in my Application?
 
@@ -24,6 +24,6 @@ $ bb --version
 In your shell:
 
 ```bash
-$ yarn global upgrade @betty-blocks/cli
+$ npm update -g @betty-blocks/cli
 ...
 ```

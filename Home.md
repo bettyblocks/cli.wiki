@@ -14,38 +14,25 @@ With this CLI you can create two different types of elements for the Betty Block
 
 ### Prerequisites
 
-As of version `25.29.0`, you will need to install the [requirements for IsolatedVM](https://www.npmjs.com/package/isolated-vm#requirements) which include:
+As of version `26`, you will need to install the following requirements
 
-* make
-
-* g++
-
-* python
+* [bun](https://bun.com/)
 
 
 ### Installation
 
-To install the CLI globally you will need [a recent version of Node.js](https://nodejs.org/en/).
+To install the CLI globally, use the following command:
 
 ```bash
 $ npm install -g @betty-blocks/cli
 ```
 
-To install the CLI without optional dependencies (isolated-vm)
+### Updating
 
-```bash
-$ npm install -g @betty-blocks/cli --no-optional
-```
-### Update
+To update the CLI globally, use the following command:
 
 ```bash
 $ npm update -g @betty-blocks/cli
-```
-
-To update the CLI without optional dependencies (isolated-vm)
-
-```bash
-$ npm update -g @betty-blocks/cli --no-optional
 ```
 
 ### Version
@@ -57,8 +44,7 @@ $ bb --version
 Go to the folder where you're developing a component and start the server.
 
 ```bash
-$ npm run dev
-
+$ bun run dev
 ```
 
 ### Usage
@@ -78,11 +64,11 @@ Options:
   -h, --help          output usage information
 
 Commands:
-  components [cmd]    manage your component sets
-  functions [cmd]     manage your custom functions
-  interactions [cmd]  manage your interactions
-  bundle [cmd]        manage your vendor bundle
-  help [cmd]          display help for [cmd]
+  components [cmd]  manage your component sets
+  blocks [cmd]      manage your blocks
+  functions [cmd]   manage your custom functions
+  bundle [cmd]      manage your vendor bundle
+  help [command]    display help for command
 ```
 
 * To get started with `components` visit this [link](https://github.com/bettyblocks/cli/wiki/Components:Home)
